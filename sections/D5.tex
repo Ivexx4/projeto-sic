@@ -1,0 +1,15 @@
+\subsection*{Escolha}
+Leaderboard como merge insensível à ordem de chegada sobre a chave \texttt{(ride\_id, rev)}.
+
+\subsection*{Alternativas consideradas}
+\begin{enumerate}
+  \item Aplicar pontuações estritamente na ordem de chegada no tópico.
+  \item Manter apenas a última revisão recebida, ignorando revisões antigas.
+  \item Recalcular o leaderboard completo a cada nova pontuação.
+\end{enumerate}
+
+\subsection*{Justificação}
+Revisões de uma mesma corrida podem ultrapassar-se no rede (a revisão 2 pode chegar antes da revisão 1). O merge precisa de três propriedades algébricas: \emph{comutatividade} (a ordem não altera o resultado), \emph{associatividade} (agrupamento não altera o resultado) e \emph{idempotência} (aplicar a mesma revisão duas vezes tem o mesmo efeito que aplicar uma vez). Assim, independentemente da ordem de chegada, o estado final do leaderboard é determinista e correto.
+
+\subsection*{Evidência de que funciona}
+No \texttt{verify}, I3 confirma que o leaderboard no InfluxDB mostra a última linha por atleta, correta face às revisões e corridas anuladas (status \emph{void} conta como zero).

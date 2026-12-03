@@ -1,0 +1,15 @@
+\subsection*{Escolha}
+Dashboard Grafana com 4 painéis: (1) tabela leaderboard, (2) série temporal de batimento cardíaco do atleta a01, (3) série temporal de altura de onda da boia b01, (4) estatística de alertas por severidade. Todos com consultas \texttt{rawSql} contra a fonte de dados \texttt{nazare-influxdb} (uid \texttt{nazare-influxdb}, dashboard uid \texttt{nazare-heat}).
+
+\subsection*{Alternativas consideradas}
+\begin{enumerate}
+  \item Um painel único com todas as métricas.
+  \item Um painel por atleta (muitos painéis, difícil manutenção).
+  \item Consultas Flux/InfluxQL em vez de \texttt{rawSql}.
+\end{enumerate}
+
+\subsection*{Justificação}
+Quatro painéis cobrem as quatro dimensões exigidas sem sobrecarregar o ecrã: classificação geral, saúde do atleta, condições do mar e estado dos alarmes. Um painel por atleta escalaria mal e um painel único seria ilegível. O \texttt{rawSql} é a consulta nativa do InfluxDB 3 (SQL sobre as medições) e simplifica agregações (contagem de alertas, última linha por atleta para o leaderboard).
+
+\subsection*{Evidência de que funciona}
+No \texttt{verify}, G1 confirma 4 painéis com consulta ativa, e I1--I3 confirmam que leaderboard, estatísticas de desempenho e alarmes aparecem corretamente no InfluxDB, disponíveis para consulta pelo Grafana.

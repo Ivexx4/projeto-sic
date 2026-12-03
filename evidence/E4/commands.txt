@@ -1,0 +1,26 @@
+# E4 — Parar o Kafka brevemente durante o heat (~30 s) e verificar que o scoring-engine se reconecta e não perde dados
+# Executado a partir da pasta student/
+
+# 0. Levantar a stack do zero
+docker compose down -v
+docker compose up -d --build
+
+# 1. Confirmar serviços
+docker compose ps
+
+# 2. Iniciar o heat de referência (10 min, speedup 4)
+docker compose --profile run run --rm simulator --heat-minutes 10 --speedup 4
+
+# 3. Perturbação: parar o Kafka durante o heat (~30 s)
+docker compose stop kafka
+sleep 30
+docker compose start kafka
+
+# 4. Aguardar o scoring-engine reprocessar e reconectar (ver logs até stats estabilizar)
+
+# 5. Captura de logs
+docker compose logs --tail=300 scoring-engine > evidence/E4/logs_scoring-engine.txt 2>&1
+docker compose logs --tail=100 kafka > evidence/E4/logs_kafka.txt 2>&1
+
+# 6. Verificação após o heat
+docker compose --profile tools run --rm verify --seed 2026 --json > evidence/E4/verify.json 2>&1

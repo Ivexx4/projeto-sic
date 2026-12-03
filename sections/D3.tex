@@ -1,0 +1,15 @@
+\subsection*{Escolha}
+Janelas tumbling de 30 s em tempo de evento (\emph{event time}), com \emph{allowed lateness} de 20 s e side output para leituras que chegam após o fecho da janela.
+
+\subsection*{Alternativas consideradas}
+\begin{enumerate}
+  \item Janelas em tempo de processamento (\emph{processing time}).
+  \item Janelas sem tolerância a atraso (descartar leituras que chegam tarde).
+  \item Incluir leituras atrasadas na janela (sem side output).
+\end{enumerate}
+
+\subsection*{Justificação}
+O tempo de processamento depende do relógio do consumidor, que não reflete o momento em que o dispositivo capturou a leitura; com atrasos na rede, uma leitura capturada às 10:00:00 pode ser processada às 10:01:00, distorcendo as janelas. O tempo de evento usa o carimbo do dispositivo, sendo imune a atrasos de rede. Uma allowed lateness maior aceita leituras mais atrasadas mas retém estado por mais tempo, aumentando o uso de memória. O side output preserva leituras atrasadas em vez de descartá-las, permitindo análise posterior e auditoria de qualidade dos dados.
+
+\subsection*{Evidência de que funciona}
+No \texttt{verify}, K3 confirma que as 52 leituras atrasadas foram corretamente identificadas e encaminhadas para o tópico \emph{nazare.telemetry.late}, com diferença simétrica nula face à referência.

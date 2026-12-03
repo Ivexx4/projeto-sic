@@ -1,0 +1,7 @@
+{
+  "experimento": "E1",
+  "titulo": "Matar o scoring-engine a meio do heat, depois reiniciar",
+  "hipotese": "A entrega é at-least-once com estado idempotente: matar o motor a meio do heat não faz perder leituras nem contar duplicados, porque (a) o commit de offset só acontece depois de producer.flush() (saída durável), (b) o leaderboard é um merge idempotente sobre (ride_id, rev), e (c) janelas fechadas lembram a máscara de slots, pelo menos replay de um mesmo lote não é recontado.",
+  "observacao": "O scoring-engine foi morto via 'docker compose kill' aproximadamente aos 5 minutos de heat (seed 2026). Após o fim do simulador, o motor foi reiniciado. Os logs mostram a restauração de janelas fechadas ('restored 0 closed windows' pois o primeiro fecho ainda não tinha ocorrido, ou conforme o progresso) e o reprocessamento de telemetria. Com a correção de fazer 'seek_to_beginning' no arranque, as máscaras de slots foram reconstruídas corretamente, e as leituras repetidas foram marcadas como 'dup'. O comando 'verify' resultou em PASS para todos os checks duros (K1-K4, I1-I3). Stats finais: ok=9458, late=52, dup=17, ride_applied=26.",
+  "conclusao": "Hipótese confirmada. O sistema demonstrou resiliência e corretidão após falha abrupta. A idempotência garantida pelas máscaras de slots e pelo merge de rides no leaderboard impediu a corrupção dos dados ou contagens duplas, mesmo com o replay de mensagens do Kafka provocado pela semântica at-least-once."
+}

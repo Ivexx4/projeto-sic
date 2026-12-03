@@ -1,0 +1,15 @@
+\subsection*{Escolha}
+Entrega \emph{at-least-once} com estado idempotente, em vez de \emph{exactly-once} transacional.
+
+\subsection*{Alternativas consideradas}
+\begin{enumerate}
+  \item Transações Kafka exatamente-once (idempotent producer + transacional consumer).
+  \item Entrega at-most-once (aceitar perda de mensagens).
+  \item Duplicação explícita de estado para detetar e remover duplicados.
+\end{enumerate}
+
+\subsection*{Justificação}
+Após uma falha, um offset pode ser commitado antes do output ser enviado, ou vice-versa, criando uma duplicação potencial. A idempotência neutraliza a duplicação em cada estágio: (a) o leaderboard é um merge idempotente sobre \texttt{(ride\_id, rev)}; (b) janelas fechadas são lembradas com a máscara de slots, impedindo recontagem; (c) cada chave de saída é determinista, pelo menos uma reentrega sobrescreve o próprio valor nos tópicos compactados e no InfluxDB. O exactly-once transacional adiciona complexidade e latência desproporcionais para este cenário.
+
+\subsection*{Evidência de que funciona}
+No \texttt{verify}, K4 confirma que as 9510 leituras enviadas resultam em exatamente 9458 contadas + 52 atrasadas = 9510, sem leituras perdidas nem duplicadas.

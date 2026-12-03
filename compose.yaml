@@ -1,0 +1,299 @@
+# Nazare big-wave telemetry - STUDENT STARTER (SIC 2026/27)
+#
+# Provided: Kafka (KRaft), topic creation, InfluxDB 3 Core, Explorer, webhook receiver, simulator, probe, verify.
+# YOUR job (search for TODO):
+#   TODO 1  split the single default network into the three zones of your design and attach each service
+#           only to the zones it needs (section 5, decisions D8 and D9)
+#   TODO 2  add the scoring-engine service (build ./scoring_engine)
+#   TODO 3  add telegraf-ingest and telegraf-edge (configs in ./telegraf)
+#   TODO 4  understand the all compose since it is the basis for your design and implementation, and its understanding must be validated in the defence.
+#   TODO 5  in scripts/setup/setup.sh: create the three alarm triggers (Part D)
+#   TODO 6  in dashboard/nazare.json: the four panels of section 4.6, exported from Grafana (Part D)
+#
+#   The solution is SELF-CONTAINED: after the one-off token, ONE command starts everything, including the
+#   database, the tables, the alarms and the Grafana dashboard. No step is performed by hand in a user interface.
+#
+#   Token:   docker run --rm -v "${PWD}:/work" -w /work python:3.12-slim python scripts/make_token.py   (PowerShell)
+#            docker run --rm -v "$PWD:/work"   -w /work python:3.12-slim python scripts/make_token.py   (macOS / Linux)
+#   Start:   docker compose up -d --build
+#   Open:    Grafana http://localhost:3000 (dashboard "Nazare heat - live"), Explorer http://localhost:8888 (ad-hoc queries)
+#   Heat:    docker compose --profile run run --rm simulator --heat-minutes 10 --speedup 4
+#   Probe:   docker compose --profile tools run --rm probe
+#   Verify:  docker compose --profile tools run --rm verify --seed 2026
+#   Stop:    docker compose down            (add -v to delete ALL data volumes)
+
+name: nazare
+
+services:
+  kafka:
+    image: bitnamilegacy/kafka:4.0.0-debian-12-r10
+    container_name: nazare-kafka
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:9094:9094"
+    environment:
+      ALLOW_PLAINTEXT_LISTENER: "yes"
+      KAFKA_HEAP_OPTS: "-Xms512m -Xmx512m"
+      KAFKA_CFG_PROCESS_ROLES: broker,controller
+      KAFKA_CFG_NODE_ID: "1"
+      KAFKA_CFG_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CFG_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CFG_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,CLIENT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CFG_LISTENERS: CLIENT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+      KAFKA_CFG_ADVERTISED_LISTENERS: CLIENT://kafka:9092,EXTERNAL://localhost:9094
+      KAFKA_CFG_INTER_BROKER_LISTENER_NAME: CLIENT
+      KAFKA_CFG_OFFSETS_TOPIC_REPLICATION_FACTOR: "1"
+      KAFKA_CFG_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: "1"
+      KAFKA_CFG_TRANSACTION_STATE_LOG_MIN_ISR: "1"
+      KAFKA_CFG_GROUP_INITIAL_REBALANCE_DELAY_MS: "0"
+    volumes:
+      - kafka-data:/bitnami/kafka
+    networks: [field, stream]
+    healthcheck:
+      test: ["CMD-SHELL", "kafka-topics.sh --bootstrap-server kafka:9092 --list > /dev/null"]
+      start_period: 30s
+      interval: 15s
+      timeout: 20s
+      retries: 10
+
+  # One-shot job: create every topic with the partition count and cleanup policy the design needs.
+  kafka-init:
+    image: bitnamilegacy/kafka:4.0.0-debian-12-r10
+    restart: "no"
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        set -e
+        T="kafka-topics.sh --bootstrap-server kafka:9092 --create --if-not-exists --replication-factor 1"
+        C="--config cleanup.policy=compact --config segment.ms=60000 --config min.cleanable.dirty.ratio=0.01"
+        $$T --topic nazare.athlete.telemetry --partitions 4
+        $$T --topic nazare.buoy.conditions   --partitions 1
+        $$T --topic nazare.ride.events       --partitions 2
+        $$T --topic nazare.heat.control      --partitions 1
+        $$T --topic nazare.platform.metrics  --partitions 1
+        $$T --topic nazare.metrics.window    --partitions 4 $$C
+        $$T --topic nazare.telemetry.late    --partitions 1 $$C
+        $$T --topic nazare.leaderboard       --partitions 1 $$C
+        kafka-topics.sh --bootstrap-server kafka:9092 --list
+    networks: [stream]
+    depends_on:
+      kafka:
+        condition: service_healthy
+
+  # TODO 2: scoring-engine
+  scoring-engine:
+    build: ./scoring_engine
+    image: nazare-scoring-engine:1.0
+    profiles: ["run"]
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+    networks: [stream]
+    depends_on:
+      kafka-init:
+        condition: service_completed_successfully
+
+  # TODO 3: telegraf-ingest (consumes the eight topics, writes to InfluxDB) and telegraf-edge (platform metrics -> Kafka)
+  telegraf-ingest:
+    image: telegraf:1.40
+    profiles: ["run"]
+    volumes:
+      - ./telegraf/ingest.conf:/etc/telegraf/telegraf.conf:ro
+    env_file:
+      - token.env
+    environment:
+      INFLUX_URL: http://influxdb3-core:8181
+      INFLUX_DATABASE: nazare
+    networks: [stream, storage]
+    depends_on:
+      influxdb3-init:
+        condition: service_completed_successfully
+      kafka:
+        condition: service_healthy
+
+  telegraf-edge:
+    image: telegraf:1.40
+    profiles: ["run"]
+    volumes:
+      - ./telegraf/edge.conf:/etc/telegraf/telegraf.conf:ro
+    networks: [stream]
+    depends_on:
+      kafka:
+        condition: service_healthy
+
+  simulator:
+    build: ./simulator
+    image: nazare-simulator:1.0
+    profiles: ["run"]
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      SEED: "2026"
+      HEAT_MINUTES: "10"
+    networks: [field]
+    depends_on:
+      kafka-init:
+        condition: service_completed_successfully
+
+  influxdb3-core:
+    image: influxdb:3.12-core
+    container_name: nazare-influxdb3
+    restart: unless-stopped
+    command:
+      - influxdb3
+      - serve
+      - --node-id=nazare
+      - --object-store=file
+      - --data-dir=/var/lib/influxdb3/data
+      - --plugin-dir=/plugins
+      - --admin-token-file=/run/secrets/admin-token
+      - --disable-authz=health,ping
+    secrets:
+      - admin-token
+    env_file:
+      - token.env
+    ports:
+      - "127.0.0.1:8181:8181"
+    volumes:
+      - influxdb3-data:/var/lib/influxdb3
+      - influxdb3-plugins:/plugins
+    networks: [storage]
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8181/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  influxdb3-explorer:
+    image: influxdata/influxdb3-ui:1.11.0
+    container_name: nazare-explorer
+    restart: unless-stopped
+    command: ["--mode=admin"]
+    ports:
+      - "127.0.0.1:8888:8080"
+    environment:
+      SESSION_SECRET_KEY: "sic-nazare-explorer-session-key-0123456789"
+    volumes:
+      - explorer-db:/db
+      - ./explorer/config:/app-root/config:ro
+    networks: [storage]
+    depends_on:
+      influxdb3-core:
+        condition: service_healthy
+
+  # One-shot job 1: create the database and the tables the alarm triggers watch (scripts/setup/setup.sh db).
+  # telegraf-ingest (TODO 3) must wait for it: add  influxdb3-init: condition: service_completed_successfully
+  influxdb3-init:
+    image: influxdb:3.12-core
+    restart: "no"
+    entrypoint: ["bash", "/setup/setup.sh", "db"]
+    env_file:
+      - token.env
+    environment:
+      INFLUXDB3_HOST_URL: http://influxdb3-core:8181
+      INFLUX_DATABASE: nazare
+    volumes:
+      - ./scripts/setup/setup.sh:/setup/setup.sh:ro
+    networks: [storage]
+    depends_on:
+      influxdb3-core:
+        condition: service_healthy
+
+  # One-shot job 2: plugin packages and Processing Engine triggers (scripts/setup/setup.sh alarms, TODO 5).
+  # Needs internet access (GitHub and PyPI). If it fails, the rest of the platform still works.
+  alarms-init:
+    image: influxdb:3.12-core
+    restart: "no"
+    entrypoint: ["bash", "/setup/setup.sh", "alarms"]
+    env_file:
+      - token.env
+    environment:
+      INFLUXDB3_HOST_URL: http://influxdb3-core:8181
+      INFLUX_DATABASE: nazare
+      WEBHOOK_URL: http://webhook:8080/alert
+    volumes:
+      - ./scripts/setup/setup.sh:/setup/setup.sh:ro
+    networks: [storage]
+    depends_on:
+      influxdb3-init:
+        condition: service_completed_successfully
+
+  # Dashboards as code: data source and dashboard are provisioned from files (grafana/ and dashboard/).
+  grafana:
+    image: grafana/grafana-oss:12.4.3
+    container_name: nazare-grafana
+    restart: unless-stopped
+    env_file:
+      - token.env          # provides INFLUX3_TOKEN to the data source file; see grafana/provisioning/datasources
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-nazare-lab}   # lab value; override it in the shell if you wish
+      GF_AUTH_ANONYMOUS_ENABLED: "true"          # read-only access without login, on localhost only
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/nazare.json
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./dashboard:/var/lib/grafana/dashboards:ro
+    networks: [storage]
+    depends_on:
+      influxdb3-core:
+        condition: service_healthy
+
+  webhook:
+    build: ./webhook
+    image: nazare-webhook:1.0
+    container_name: nazare-webhook
+    restart: unless-stopped
+    volumes:
+      - alerts:/data
+    networks: [storage]
+
+  # Isolation probe: a throw-away container in the FIELD zone that tries to reach every other service.
+  probe:
+    build: ./scripts/probe
+    image: nazare-probe:1.0
+    profiles: ["tools"]
+    networks: [field]
+
+  # Verification job: compares Kafka, InfluxDB and the webhook with the reference results.
+  verify:
+    build:
+      context: .
+      dockerfile: scripts/verify/Dockerfile
+    image: nazare-verify:1.0
+    profiles: ["tools"]
+    env_file:
+      - token.env
+    environment:
+      KAFKA_BOOTSTRAP: kafka:9092
+      INFLUX_URL: http://influxdb3-core:8181
+      INFLUX_DATABASE: nazare
+      WEBHOOK_URL: http://webhook:8080/alerts
+      GRAFANA_URL: http://grafana:3000
+    networks: [stream, storage]
+
+secrets:
+  admin-token:
+    file: ./secrets/admin-token.json
+
+volumes:
+  kafka-data:
+    name: nazare-kafka-data
+  influxdb3-data:
+    name: nazare-influxdb3-data
+  influxdb3-plugins:
+    name: nazare-influxdb3-plugins
+  explorer-db:
+    name: nazare-explorer-db
+  grafana-data:
+    name: nazare-grafana-data
+  alerts:
+    name: nazare-alerts
+
+networks:
+  field:
+  stream:
+  storage:

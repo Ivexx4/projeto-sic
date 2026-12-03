@@ -1,0 +1,69 @@
+{
+  "uid": "nazare-heat",
+  "title": "Nazare heat - live",
+  "tags": ["nazare", "sic"],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5s",
+  "time": { "from": "now-15m", "to": "now" },
+  "templating": { "list": [] },
+  "panels": [
+    {
+      "id": 1,
+      "title": "Current leaderboard",
+      "type": "table",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 },
+      "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+          "rawSql": "SELECT athlete_id, heat_id, pos, total_x10, best_x10, rides_counted FROM leaderboard WHERE ts >= now() - interval '15 minutes' ORDER BY pos"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Heart rate — selected athlete",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+          "rawSql": "SELECT ts, hr_bpm FROM athlete_telemetry WHERE athlete_id = 'a01' AND ts >= now() - interval '15 minutes' ORDER BY ts"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Significant wave height (buoy b01)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 8 },
+      "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+          "rawSql": "SELECT ts, hs_m FROM buoy_conditions WHERE buoy_id = 'b01' AND ts >= now() - interval '15 minutes' ORDER BY ts"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Late events per athlete",
+      "type": "stat",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 },
+      "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+          "rawSql": "SELECT athlete_id, COUNT(*) AS late_count FROM late_event GROUP BY athlete_id ORDER BY late_count DESC"
+        }
+      ]
+    }
+  ]
+}

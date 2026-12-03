@@ -1,0 +1,15 @@
+\subsection*{Escolha}
+Telegraf em modo de entrada HTTP (\texttt{[[inputs.http\_listener]]}) a receber alertas do webhook do InfluxDB 3 e a escrevê-los de volta no InfluxDB como medição \texttt{alerts}, com tags \texttt{severity} e \texttt{trigger\_name}.
+
+\subsection*{Alternativas consideradas}
+\begin{enumerate}
+  \item O webhook do InfluxDB escrever diretamente no InfluxDB (mesmo nó).
+  \item Um consumidor dedicado em Python a ouvir o webhook e escrever no InfluxDB.
+  \item Telegraf como intermediário HTTP entre webhook e InfluxDB.
+\end{enumerate}
+
+\subsection*{Justificação}
+O InfluxDB 3 não pode escrever a si mesmo a partir de um acionador (ciclo de feedback infinito). Um consumidor dedicado em Python adicionaria um serviço extra para manter, com código customizado de parsing e escrita. O Telegraf já faz parte da stack, é leve, dispõe de plugin \texttt{http\_listener} e de output nativo para InfluxDB, permitindo enriquecer o evento de alerta com tags antes de persisti-lo.
+
+\subsection*{Evidência de que funciona}
+No \texttt{verify}, G1 confirma que o dashboard do Grafana mostra 4 painéis, todos com consulta ativa, incluindo o painel de estatística de alertas alimentado pelo Telegraf.

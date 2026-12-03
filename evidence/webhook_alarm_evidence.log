@@ -1,0 +1,11 @@
+nazare-webhook  | Webhook receiver listening on :8080
+nazare-webhook  | [2026-11-26T01:34:26+00:00] ALERT on /alert
+nazare-webhook  | {
+nazare-webhook  |   "message": "[CRITICAL] InfluxDB 3 alert triggered. Condition hr_bpm > 185 matched 10 times(193.0) — matched in row athlete_telemetry:hr_bpm:CRITICAL:athlete_id=a01:heat_id=H1:phase=wipeout."
+nazare-webhook  | }
+nazare-webhook  | 
+nazare-webhook  | [2026-11-26T01:34:26+00:00] ALERT on /alert
+nazare-webhook  | {
+nazare-webhook  |   "message": "[CRITICAL] InfluxDB 3 alert triggered. Condition hr_bpm > 185 matched 10 times(191.3) — matched in row athlete_telemetry:hr_bpm:CRITICAL:athlete_id=a01:heat_id=H1:phase=wipeout."
+nazare-webhook  | }
+nazare-webhook  | 

@@ -1,0 +1,7 @@
+{
+  "experimento": "E2",
+  "titulo": "Parar o influxdb3-core durante ~60 s, depois reatar",
+  "hipotese": "Parar o InfluxDB por cerca de 60 s durante um heat não causa perda de dados no InfluxDB. Enquanto o InfluxDB estiver abaixo, o Telegraf bufferiza as métricas em memória e tenta entregar novamente quando o serviço voltar; os ACKs de Kafka não são afetados.",
+  "observacao": "Durante o heat, o container influxdb3-core foi parado por aproximadamente 60 segundos. O Telegraf reportou erros de conexão ('dial tcp: lookup influxdb3-core... no such host') nos logs, indicando bufferização e tentativas de entrega. Após reiniciar o serviço, o Telegraf reconectou. No entanto, o 'verify' resultou em falhas nos checks K2-K4 e I1-I2, indicando uma divergência no número de janelas e leituras contadas (17154 linhas no DB vs 9510 esperadas).",
+  "conclusao": "Hipótese refutada. Embora o Kafka tenha funcionado corretamente, a paragem do InfluxDB causou inconsistências, sugerindo que o Telegraf pode ter reenviado métricas duplicadas ao recuperar, ou que a configuração de bufferização do Telegraf (ou a forma como o InfluxDB processa re-entregas) não é perfeitamente idempotente para este cenário, causando contagens infladas."
+}

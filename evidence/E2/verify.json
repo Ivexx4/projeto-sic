@@ -1,0 +1,68 @@
+[
+  {
+    "id": "K1",
+    "ok": true,
+    "detail": "8 rows on the leaderboard topic, expected 8",
+    "soft": false
+  },
+  {
+    "id": "K2",
+    "ok": false,
+    "detail": "246 counted windows, 87 differ from the reference",
+    "soft": false
+  },
+  {
+    "id": "K3",
+    "ok": false,
+    "detail": "1035 late readings, reference 52, symmetric difference 983",
+    "soft": false
+  },
+  {
+    "id": "K4",
+    "ok": false,
+    "detail": "counted 14625 + late 1035 = 15660, sent 9510",
+    "soft": false
+  },
+  {
+    "id": "I1",
+    "ok": false,
+    "detail": "17154 rows, expected 9510",
+    "soft": false
+  },
+  {
+    "id": "I2",
+    "ok": false,
+    "detail": "window sum 14625 + late 1035 = 15660, sent 9510",
+    "soft": false
+  },
+  {
+    "id": "I3",
+    "ok": true,
+    "detail": "latest leaderboard row per athlete",
+    "soft": false
+  },
+  {
+    "id": "A1",
+    "ok": false,
+    "detail": "alert for ['a04']",
+    "soft": true
+  },
+  {
+    "id": "A2",
+    "ok": true,
+    "detail": "alert for ['a01']",
+    "soft": true
+  },
+  {
+    "id": "A3",
+    "ok": false,
+    "detail": "sea-state alert",
+    "soft": true
+  },
+  {
+    "id": "G1",
+    "ok": true,
+    "detail": "dashboard found: True, 4 panels, 4 with a query",
+    "soft": true
+  }
+]

@@ -1,0 +1,15 @@
+\subsection*{Escolha}
+Notas de duração do ecrã: primeiro serviço no cálculo de duração da corrida (\texttt{completed\_ride = true} + bem-sucedido) e primeiro serviço no cálculo de score da maré (\texttt{buoy\_conditions} com campo \texttt{hs\_m}).
+
+\subsection*{Alternativas consideradas}
+\begin{enumerate}
+  \item Estatísticas de desempenho (durata da corrida, score da maré) calculadas dentro do motor de pontuação que já consome telemetria.
+  \item Serviços de estatísticas separados, consumindo tópicos dedicados do Kafka.
+  \item Estatísticas calculadas pós-hoc diretamente no InfluxDB com consultas SQL.
+\end{enumerate}
+
+\subsection*{Justificação}
+O motor de pontuação já lida com janelas, marca d'água e side output; misturar estatísticas de desempenho ali poluiria a sua responsabilidade principal (apuração de corridas e ranking). Serviços separados consomem tópicos dedicados (\texttt{nazare.completed.rides} para duração, \texttt{nazare.tide.score} para maré) e fazem do Kafka o único ponto de integração, sem acoplamento direto entre serviços. O cálculo pós-hoc no InfluxDB seria possível, mas perde a possibilidade de alerta em tempo real sobre durações anómalas.
+
+\subsection*{Evidência de que funciona}
+No \texttt{verify}, I1 confirma que as estatísticas de desempenho estão corretas no InfluxDB (durações e scores de maré batem com a referência).

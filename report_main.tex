@@ -1,0 +1,103 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Codificação e idioma ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{textcomp}
+
+% ---------- Margens e layout ----------
+\usepackage[margin=1.3cm,top=1.1cm,bottom=1.1cm]{geometry}
+\usepackage{setspace}
+\setstretch{0.85}
+
+% ---------- Tipografia ----------
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% ---------- Hiperligações ----------
+\usepackage[hidelinks,colorlinks=true,linkcolor=black,urlcolor=black,citecolor=black]{hyperref}
+
+% ---------- Cabeçalho / rodapé ----------
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Registro de Decisões de Design — Nazaré}
+\fancyhead[R]{\small SIC PL — Trabalho Prático}
+\fancyfoot[C]{\small \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% ---------- Títulos ----------
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.8em}{}
+
+\begin{document}
+
+% ========================================================================
+% CAPA
+% ========================================================================
+\begin{titlepage}
+  \centering
+  {\scshape\large Instituto Politécnico de Leiria \\ Escola Superior de Tecnologia e Gestão de Leiria\par}
+  \vspace{0.8cm}
+  {\huge\bfseries Registro de Decisões de Design\par}
+  \vspace{0.3cm}
+  {\Large Plataforma de Telemetria em Tempo Real — Nazaré\par}
+  \vspace{0.8cm}
+  {\normalsize Respostas às perguntas D1--D13\par}
+  \vspace{1cm}
+  {\normalsize Disciplina: Sistemas de Informação e Comunicação — Plataformas (PL)\par}
+  {\normalsize Ano letivo: 2026/2027\par}
+  \vfill
+  {\normalsize Data: \today\par}
+\end{titlepage}
+
+% ========================================================================
+% DDR — RESPOSTAS D1 A D13
+% ========================================================================
+\section{Registro de Decisões de Design (DDR)}
+\label{sec:ddr}
+
+Cada resposta segue a estrutura: \textbf{Escolha} – \textbf{Alternativas consideradas} – \textbf{Justificação} – \textbf{Evidência de que funciona}.
+
+\subsection{D1 — Um log (Kafka) entre produtores e consumidores}
+\input{sections/D1.tex}
+
+\subsection{D2 — Chaves de mensagem e contagens de partições}
+\input{sections/D2.tex}
+
+\subsection{D3 — Janelas event-time com allowed lateness e side output para leituras atrasadas}
+\input{sections/D3.tex}
+
+\subsection{D4 — Marca d'água a partir do progresso por partição}
+\input{sections/D4.tex}
+
+\subsection{D5 — Leaderboard como merge insensível à ordem sobre (ride\_id, rev)}
+\input{sections/D5.tex}
+
+\subsection{D6 — At-least-once com estado idempotente em vez de exatamente-once transacional}
+\input{sections/D6.tex}
+
+\subsection{D7 — Tópicos compactados para estado derivado}
+\input{sections/D7.tex}
+
+\subsection{D8 — Três zonas de rede}
+\input{sections/D8.tex}
+
+\subsection{D9 — Identidade de ponto, timestamps e escolha de tags no InfluxDB}
+\input{sections/D9.tex}
+
+\subsection{D10 — Um grupo de consumidores Telegraf por tópico; \texttt{max\_undelivered\_messages}}
+\input{sections/D10.tex}
+
+\subsection{D11 — Alarmes, em particular o atleta silencioso}
+\input{report_D11.tex}
+
+\subsection{D12 — Aritmética inteira para estatísticas de janela}
+\input{sections/D12.tex}
+
+\subsection{D13 — Containers, imagens fixas, segredos e plataforma como código}
+\input{sections/D13.tex}
+
+\end{document}

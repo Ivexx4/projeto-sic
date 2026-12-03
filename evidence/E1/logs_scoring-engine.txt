@@ -1,0 +1,85 @@
+scoring-engine-1  | 2026-11-25 23:13:18,750 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-11-25 23:13:18,755 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-11-25 23:13:18,756 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-11-25 23:13:18,758 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-11-25 23:13:18,760 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-11-25 23:13:18,760 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-11-25 23:13:18,762 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-11-25 23:13:18,764 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-11-25 23:13:18,764 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-11-25 23:13:18,767 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-11-25 23:13:18,767 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-11-25 23:13:18,767 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=3) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=2) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=1) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=0) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:18,870 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-11-25 23:13:18,870 scoring-engine restored 0 closed windows from nazare.metrics.window
+scoring-engine-1  | 2026-11-25 23:13:18,872 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-11-25 23:13:18,872 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-11-25 23:13:18,872 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-11-25 23:13:18,989 kafka.cluster Coordinator for group/scoring-engine is BrokerMetadata(nodeId='coordinator-1', host='kafka', port=9092, rack=None)
+scoring-engine-1  | 2026-11-25 23:13:18,989 kafka.coordinator Discovered coordinator coordinator-1 for group scoring-engine
+scoring-engine-1  | 2026-11-25 23:13:18,990 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-11-25 23:13:18,990 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-11-25 23:13:19,110 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=3) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=1) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=2) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:19,871 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+scoring-engine-1  | 2026-11-25 23:13:19,871 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=3) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=1) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=2) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
+scoring-engine-1  | 2026-11-25 23:13:50,121 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:14:20,125 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:14:50,128 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:15:20,610 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:15:51,098 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:16:21,577 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:16:52,040 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:17:22,512 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:17:52,992 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:18:18,761 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-11-25 23:18:18,761 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-11-25 23:18:18,761 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-11-25 23:18:23,449 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:18:53,941 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:19:24,399 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:19:54,861 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:20:25,336 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:20:55,796 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:21:26,291 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:21:56,773 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:22:27,264 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:22:57,734 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:23:28,204 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:23:58,686 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:24:29,155 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:24:59,621 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:25:30,099 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:26:00,571 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:26:31,053 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:27:01,518 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:27:32,516 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:28:02,539 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:28:33,022 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:29:03,526 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:29:34,022 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
+scoring-engine-1  | 2026-11-25 23:30:04,101 scoring-engine stats {'ok': 109, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=1795649435000 open_windows=8
+scoring-engine-1  | 2026-11-25 23:30:34,152 scoring-engine stats {'ok': 2016, 'late': 5, 'dup': 6, 'ride_applied': 3, 'ride_ignored': 0} watermark=1795649555000 open_windows=16
+scoring-engine-1  | 2026-11-25 23:31:04,219 scoring-engine stats {'ok': 3931, 'late': 17, 'dup': 7, 'ride_applied': 9, 'ride_ignored': 1} watermark=1795649675000 open_windows=16
+scoring-engine-1  | 2026-11-25 23:31:34,230 scoring-engine stats {'ok': 5750, 'late': 31, 'dup': 11, 'ride_applied': 16, 'ride_ignored': 1} watermark=1795649795000 open_windows=16
+scoring-engine-1  | 2026-11-25 23:32:04,344 scoring-engine stats {'ok': 7673, 'late': 38, 'dup': 14, 'ride_applied': 21, 'ride_ignored': 3} watermark=1795649915000 open_windows=16
+scoring-engine-1  | 2026-11-25 23:32:34,608 scoring-engine stats {'ok': 9458, 'late': 47, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650029500 open_windows=8
+scoring-engine-1  | 2026-11-25 23:33:05,021 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
+scoring-engine-1  | 2026-11-25 23:33:35,464 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
+scoring-engine-1  | 2026-11-25 23:34:05,468 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0

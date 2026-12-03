@@ -1,0 +1,27 @@
+\section{Alarmes, em particular o atleta silencioso (D11)}
+
+\subsection*{Escolha}
+Configurámos três triggers do Motor de Processamento do InfluxDB 3, entregues através do plugin notificador ao webhook:
+\begin{itemize}
+    \item \textbf{hr\_critical}: \texttt{field\_conditions=hr\_bpm>185-CRITICAL}, \texttt{trigger\_count=10}, sobre a medição \texttt{athlete\_telemetry} --- frequência cardíaca acima de 185 bpm durante dez leituras consecutivas de um mesmo atleta.
+    \item \textbf{signal\_lost}: \texttt{field\_conditions=count<20-WARNING}, \texttt{trigger\_count=1}, sobre a medição \texttt{athlete\_window} --- menos de 20 leituras contadas numa janela de 30 s, o que deteta o atleta cujo dispositivo ficou em silêncio.
+    \item \textbf{hs\_advisory}: \texttt{field\_conditions=hs\_m>8-WARNING}, \texttt{trigger\_count=3}, sobre a medição \texttt{buoy\_conditions} --- altura significativa de onda acima de 8 m durante três leituras consecutivas da boia.
+\end{itemize}
+
+\subsection*{Alternativas consideradas}
+\begin{enumerate}
+    \item Uma única regra deadman sobre todas as medições (alertar quando deixam de chegar dados). Rejeitada: o deadman apenas deteta silêncio total numa tabela; não distingue ``o atleta a04 parou'' de ``a plataforma inteira caiu'', nem consegue expressar uma condição por atleta.
+    \item Depender apenas de regras de limite acionadas por escrita sobre \texttt{athlete\_telemetry} para o \textbf{signal\_lost}. Rejeitada: uma regra acionada por escrita só é avaliada quando chega uma linha. Se o dispositivo do atleta para de enviar, não ocorre escrita, pelo menos uma condição do tipo \texttt{hr\_bpm>185} nunca é avaliada --- a ausência de dados é invisível a essas regras.
+    \item Um tópico de pulsação (heartbeat) medido em tempo de processamento. Rejeitada: a secção 4.3 já prevê que o motor de pontuação publique uma janela vazia (\texttt{count = 0}) para cada atleta registado em cada janela de 30 s, incluindo os silenciosos. Reutilizar esse sinal existente evita adicionar outro pipeline.
+\end{enumerate}
+
+\subsection*{Justificação}
+Uma regra de limite acionada por escrita nunca pode disparar quando os dados param, porque a regra só é avaliada a cada linha que chega; sem linha, não há avaliação. A janela vazia resolve isto: o motor de pontuação escreve linhas de \texttt{athlete\_window} com \texttt{count = 0} para um atleta silencioso (secção 4.3, Figura 3b). O trigger \textbf{signal\_lost} vê então \texttt{count < 20} em \texttt{athlete\_window} e dispara mesmo sem telemetria ter chegado para esse atleta.
+
+Os níveis de severidade foram escolhidos assim: \textbf{hr\_critical} é \texttt{CRITICAL} (uma frequência cardíaca sustentada acima de 185 bpm é um risco para a segurança, daí a atenção da equipa de segurança); \textbf{signal\_lost} e \textbf{hs\_advisory} são \texttt{WARNING} (o atleta pode recuperar, e ondas altas são um aviso de estado do mar e não uma emergência individual). O \texttt{trigger\_count=10} do hr\_critical evita que uma leitura espúria levante um falso alarme; o \texttt{trigger\_count=3} do hs\_advisory suaviza o ruído da boia; o \texttt{trigger\_count=1} do signal\_lost porque uma única janela vazia já significa 30 s de silêncio.
+
+\subsection*{Custo}
+O mecanismo da janela vazia duplica o volume de escrita em \texttt{athlete\_window} para atletas silenciosos (uma linha por janela de 30 s em vez de nenhuma), e o \textbf{signal\_lost} dispara 30 s depois de o silêncio começar, em vez de instantaneamente --- aceitável para um aviso de segurança, mas não para um desligamento de emergência ao nível de milissegundos.
+
+\subsection*{Evidência}
+Com a semente 2026, a ferramenta \texttt{verify} reporta A1 (\textbf{signal\_lost} para o atleta \texttt{a04}, cujo dispositivo perdeu o sinal durante 45 s) e A2 (sustento de frequência cardíaca para o atleta \texttt{a01}, acima de 185 bpm durante um wipeout), e A3 (\textbf{hs\_advisory} a partir de leituras da boia) --- todos entregues ao webhook em \texttt{http://webhook:8080/alerts}.
