@@ -4,10 +4,30 @@
   "tags": ["nazare", "sic"],
   "timezone": "browser",
   "schemaVersion": 39,
-  "version": 1,
-  "refresh": "5s",
+  "version": 11,
+  "refresh": "2s",
+  "timepicker": {
+    "refresh_intervals": ["2s", "5s", "10s", "30s", "1m", "5m", "15m", "30m", "1h", "2h", "1d"]
+  },
   "time": { "from": "now-15m", "to": "now" },
-  "templating": { "list": [] },
+  "templating": {
+    "list": [
+      {
+        "name": "athlete",
+        "label": "Atleta(s)",
+        "type": "query",
+        "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+        "definition": "SELECT DISTINCT athlete_id FROM athlete_telemetry ORDER BY athlete_id",
+        "query": "SELECT DISTINCT athlete_id FROM athlete_telemetry ORDER BY athlete_id",
+        "refresh": 1,
+        "multi": true,
+        "includeAll": true,
+        "current": { "selected": true, "text": "All", "value": "$__all" },
+        "options": [],
+        "hide": 0
+      }
+    ]
+  },
   "panels": [
     {
       "id": 1,
@@ -18,14 +38,16 @@
       "targets": [
         {
           "refId": "A",
+          "format": "table",
           "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
-          "rawSql": "SELECT athlete_id, heat_id, pos, total_x10, best_x10, rides_counted FROM leaderboard WHERE ts >= now() - interval '15 minutes' ORDER BY pos"
+          "rawSql": "SELECT athlete_id, heat_id, pos, total_x10, best_x10, rides_counted FROM (SELECT athlete_id, heat_id, pos, total_x10, best_x10, rides_counted, ROW_NUMBER() OVER (PARTITION BY athlete_id ORDER BY time DESC) AS row_num FROM leaderboard) WHERE row_num = 1 ORDER BY pos"
         }
       ]
     },
     {
       "id": 2,
-      "title": "Heart rate — selected athlete",
+      "title": "Heart rate — 30-reading moving average by athlete",
+      "description": "Each point is the average of the latest 30 heart-rate readings for that athlete, including the current reading.",
       "type": "timeseries",
       "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
       "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
@@ -33,7 +55,7 @@
         {
           "refId": "A",
           "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
-          "rawSql": "SELECT ts, hr_bpm FROM athlete_telemetry WHERE athlete_id = 'a01' AND ts >= now() - interval '15 minutes' ORDER BY ts"
+          "rawSql": "SELECT time, athlete_id, AVG(hr_bpm) OVER (PARTITION BY athlete_id ORDER BY time ROWS BETWEEN 29 PRECEDING AND CURRENT ROW) AS hr_avg_30 FROM athlete_telemetry WHERE time >= now() - interval '15 minutes' AND athlete_id IN (${athlete:sqlstring}) ORDER BY time"
         }
       ]
     },
@@ -47,21 +69,39 @@
         {
           "refId": "A",
           "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
-          "rawSql": "SELECT ts, hs_m FROM buoy_conditions WHERE buoy_id = 'b01' AND ts >= now() - interval '15 minutes' ORDER BY ts"
+          "rawSql": "SELECT time, hs_m FROM buoy_conditions WHERE buoy_id = 'b01' AND time >= now() - interval '15 minutes' ORDER BY time"
         }
       ]
     },
     {
       "id": 4,
-      "title": "Late events per athlete",
-      "type": "stat",
+      "title": "Late-event alerts (last hour)",
+      "description": "Each row is one telemetry reading that arrived after its 30-second event-time window had closed (watermark plus 20-second allowed lateness). These readings are sent to the late-event stream and are excluded from window statistics. The time shown is the reading's event time; the panel refreshes every 2 seconds.",
+      "type": "table",
       "gridPos": { "h": 8, "w": 12, "x": 12, "y": 8 },
       "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
       "targets": [
         {
           "refId": "A",
+          "format": "table",
           "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
-          "rawSql": "SELECT athlete_id, COUNT(*) AS late_count FROM late_event GROUP BY athlete_id ORDER BY late_count DESC"
+          "rawSql": "SELECT time, athlete_id, heat_id, reason FROM late_event WHERE time >= now() - interval '1 hour' ORDER BY time DESC LIMIT 100"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Wave register by athlete",
+      "description": "One row per ride, showing its latest scoring revision, wave height, score and status. Uses the athlete selector above.",
+      "type": "table",
+      "gridPos": { "h": 10, "w": 24, "x": 0, "y": 16 },
+      "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+      "targets": [
+        {
+          "refId": "A",
+          "format": "table",
+          "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+          "rawSql": "SELECT time, athlete_id, ride_id, score_x10 / 10.0 AS score, wave_height_m, status, rev FROM (SELECT time, athlete_id, ride_id, score_x10, wave_height_m, status, rev, ROW_NUMBER() OVER (PARTITION BY athlete_id, ride_id ORDER BY rev DESC, time DESC) AS revision_rank FROM ride_score WHERE time >= now() - interval '24 hours' AND athlete_id IN (${athlete:sqlstring})) WHERE revision_rank = 1 ORDER BY time DESC LIMIT 100"
         }
       ]
     }
