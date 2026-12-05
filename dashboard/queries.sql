@@ -14,7 +14,7 @@ WHERE row_num = 1
 ORDER BY pos;
 
 -- Panel 2: Moving average of the latest 30 heart-rate readings by selected athlete(s).
--- ${athlete:sqlstring} defaults to All.
+-- ${athlete:sqlstring} is one or more selected athletes; All is disabled.
 SELECT time,
        athlete_id,
        AVG(hr_bpm) OVER (
@@ -34,37 +34,9 @@ WHERE buoy_id = 'b01'
   AND time >= now() - interval '15 minutes'
 ORDER BY time;
 
--- Panel 4: Recent late-event alerts (one row per reading, not an aggregate count).
-SELECT time, athlete_id, heat_id, reason
+-- Panel 4: Number of recent late events per athlete.
+SELECT athlete_id, COUNT(*) AS late_events
 FROM late_event
 WHERE time >= now() - interval '1 hour'
-ORDER BY time DESC
-LIMIT 100;
-
--- Panel 5: Latest scored wave per athlete and ride.
-SELECT time,
-       athlete_id,
-       ride_id,
-       score_x10 / 10.0 AS score,
-       wave_height_m,
-       status,
-       rev
-FROM (
-    SELECT time,
-           athlete_id,
-           ride_id,
-           score_x10,
-           wave_height_m,
-           status,
-           rev,
-           ROW_NUMBER() OVER (
-               PARTITION BY athlete_id, ride_id
-               ORDER BY rev DESC, time DESC
-           ) AS revision_rank
-    FROM ride_score
-    WHERE time >= now() - interval '24 hours'
-      AND athlete_id IN (${athlete:sqlstring})
-)
-WHERE revision_rank = 1
-ORDER BY time DESC
-LIMIT 100;
+GROUP BY athlete_id
+ORDER BY late_events DESC, athlete_id;
