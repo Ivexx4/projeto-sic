@@ -260,9 +260,9 @@ O script cria `evidence/E<id>/commands.txt`, `evidence/E<id>/logs_<serviço>.txt
 
 | Experimento | Ficheiro | Hipótese | Resultado |
 |-------------|----------|----------|-----------|
-| E1 | `evidence/E1/E1.json` | at-least-once idempotente, sem duplicados | confirmada (todos os checks duros K1-K4/I1-I3 passam) |
-| E2 | `evidence/E2/E2.json` | sem perda no InfluxDB após paragem de 60 s | refutada (paragem do InfluxDB causou re-entrega duplicada no Telegraf, inflacionou contagens) |
-| E3 | `evidence/E3/E3.json` | replay do início dá igual resultado | confirmada (idêntico ao baseline: ok=9495, late=15, dup=17) |
-| E4 | `evidence/E4/E4.json` | (própria) | parcialmente refutada (reconexão ao Kafka OK, mas offset reset causou reprocessamento duplicado: dup 17→10962, K2/K3/K4/I1/I2 falham) |
+| E1 | `evidence/E1/E1.json` | replay após crash não perde nem reconta leituras | K1–K4/I1–I3 passaram; 40 janelas restauradas e replay classificado como duplicado |
+| E2 | `evidence/E2/E2.json` | indisponibilidade de InfluxDB por 60 s não perde métricas observáveis | K1–K4/I1–I3 passaram; Telegraf registou falhas de flush durante a paragem |
+| E3 | `evidence/E3/E3.json` | replay integral desde earliest equivale ao baseline | checks duros do baseline e replay iguais; reset confirmou offset 0 nas quatro partições |
+| E4 | `evidence/E4/E4.json` | paragem de Kafka por 30 s não altera o resultado | K1–K4/I1–I3 passaram; logs mostram falhas transitórias de ligação/DNS |
 
-Colar aqui as saídas de `verify` e os excertos relevantes dos logs depois de executar cada experimento.
+As provas E1–E4 foram executadas antes da consolidação final do dashboard; por isso os respetivos JSON registam cinco painéis. A prova clean-start final guarda a configuração entregue (quatro painéis) e voltou a passar A1–A3 e G1.

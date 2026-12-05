@@ -1,0 +1,2 @@
+ Container nazare-influxdb3 Starting 
+ Container nazare-influxdb3 Started 

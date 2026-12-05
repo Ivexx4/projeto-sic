@@ -1,0 +1,5 @@
+docker compose down -v
+docker run --rm -v "C:\Users\ivoro\OneDrive\Ambiente de Trabalho\LECD\3º Ano\SIC\2026_2027_PL_Assignment_Nazare_surf_competition\student:/work" -w /work python:3.12-slim python scripts/make_token.py --force
+docker compose up -d --build
+docker compose --profile run run --rm simulator --heat-minutes 10 --speedup 4
+docker compose --profile tools run --rm verify --seed 2026 --json

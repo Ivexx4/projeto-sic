@@ -1,5 +1,3 @@
- Container nazare-verify-run-9ef1346c3753 Creating 
- Container nazare-verify-run-9ef1346c3753 Created 
 [
   {
     "id": "K1",
@@ -45,7 +43,7 @@
   },
   {
     "id": "A1",
-    "ok": false,
+    "ok": true,
     "detail": "alert for ['a04']",
     "soft": true
   },
@@ -57,14 +55,14 @@
   },
   {
     "id": "A3",
-    "ok": false,
+    "ok": true,
     "detail": "sea-state alert",
     "soft": true
   },
   {
     "id": "G1",
     "ok": true,
-    "detail": "dashboard found: True, 4 panels, 4 with a query",
+    "detail": "dashboard found: True, 5 panels, 5 with a query",
     "soft": true
   }
 ]

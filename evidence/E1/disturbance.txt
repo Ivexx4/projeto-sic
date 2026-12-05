@@ -1,0 +1,2 @@
+ Container nazare-scoring-engine-1 Killing 
+ Container nazare-scoring-engine-1 Killed 

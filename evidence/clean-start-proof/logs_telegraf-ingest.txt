@@ -1,0 +1,15 @@
+telegraf-ingest-1  | 2026-12-05T19:37:27Z W! Strict environment variable handling is the new default starting with v1.38.0! If your configuration does not work with strict handling please explicitly add the --non-strict-env-handling flag to switch to the previous behavior!
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Loading config: /etc/telegraf/telegraf.conf
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Starting Telegraf 1.40.3 brought to you by InfluxData the makers of InfluxDB
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Available plugins: 244 inputs, 9 aggregators, 35 processors, 26 parsers, 68 outputs, 8 secret stores
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Loaded inputs: kafka_consumer (7x)
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Loaded aggregators:
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Loaded processors:
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Loaded secretstores:
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Loaded outputs: influxdb_v3
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! Tags enabled:
+telegraf-ingest-1  | 2026-12-05T19:37:27Z I! [agent] Config: Interval:10s, Quiet:false, Hostname:"", Flush Interval:2s
+telegraf-ingest-1  | 2026-12-05T19:37:27Z W! [agent] The default value of 'skip_processors_after_aggregators' will change to 'true' with Telegraf v1.41.0! If you need the current default behavior, please explicitly set the option to 'false'!
+telegraf-ingest-1  | 2026-12-05T19:37:28Z E! [inputs.kafka_consumer::athlete_window] Error in plugin: consume: nazare.metrics.window: kafka server: Request was for a topic or partition that does not exist on this broker
+telegraf-ingest-1  | 2026-12-05T19:37:28Z E! [inputs.kafka_consumer::late_event] Error in plugin: consume: nazare.telemetry.late: kafka server: Request was for a topic or partition that does not exist on this broker
+telegraf-ingest-1  | 2026-12-05T19:37:28Z E! [inputs.kafka_consumer::leaderboard] Error in plugin: consume: nazare.leaderboard: kafka server: Request was for a topic or partition that does not exist on this broker

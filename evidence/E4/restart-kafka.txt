@@ -1,0 +1,2 @@
+ Container nazare-kafka Starting 
+ Container nazare-kafka Started 

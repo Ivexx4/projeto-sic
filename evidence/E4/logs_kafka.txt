@@ -1,100 +1,500 @@
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-44 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-23 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-19 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-32 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-28 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-7 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-40 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-3 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-36 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,829] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-47 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-14 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-43 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-10 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-22 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-18 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-31 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-27 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-39 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-6 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,830] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-35 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,831] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-2 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,851] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-0 with epoch 2 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,851] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-13 with epoch 2 in 5ms where 5ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,851] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-43 with epoch 2 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,851] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-9 with epoch 2 in 5ms where 5ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,851] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-35 with epoch 2 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-15 with epoch 2 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-29 with epoch 2 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-2 with epoch 2 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-46 with epoch 2 in 5ms where 4ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-42 with epoch 2 in 3ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-26 with epoch 2 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-12 with epoch 2 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,852] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-33 with epoch 2 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-19 with epoch 2 in 31ms where 31ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-10 with epoch 2 in 30ms where 30ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-1 with epoch 2 in 31ms where 31ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-28 with epoch 2 in 31ms where 31ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-48 with epoch 2 in 30ms where 30ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-11 with epoch 2 in 30ms where 30ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-41 with epoch 2 in 31ms where 31ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-23 with epoch 2 in 30ms where 30ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-45 with epoch 2 in 30ms where 30ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Loaded classic group nazare-ingest-buoy with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,876] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-22 with epoch 2 in 31ms where 31ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,877] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-34 with epoch 2 in 30ms where 1ms was spent in the scheduler. Loaded 140 records which total to 20129 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,883] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Loaded classic group nazare-ingest-ride-score with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,883] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-27 with epoch 2 in 37ms where 37ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,883] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Loaded classic group nazare-ingest-late-event with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,883] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-17 with epoch 2 in 37ms where 37ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,883] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-30 with epoch 2 in 37ms where 30ms was spent in the scheduler. Loaded 71 records which total to 10551 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,889] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Loaded classic group nazare-ingest-leaderboard with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,889] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-8 with epoch 2 in 43ms where 43ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,894] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-40 with epoch 2 in 42ms where 42ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,894] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-14 with epoch 2 in 42ms where 37ms was spent in the scheduler. Loaded 4 records which total to 693 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,894] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-7 with epoch 2 in 42ms where 42ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,894] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-3 with epoch 2 in 42ms where 42ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,895] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-24 with epoch 2 in 43ms where 43ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,895] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-5 with epoch 2 in 42ms where 42ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,895] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-6 with epoch 2 in 43ms where 43ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,895] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-32 with epoch 2 in 42ms where 42ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,896] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Loaded classic group nazare-ingest-athlete-window with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-20 with epoch 2 in 49ms where 49ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-25 with epoch 2 in 49ms where 42ms was spent in the scheduler. Loaded 13 records which total to 2085 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,901] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Loaded classic group nazare-ingest-telemetry with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-18 with epoch 2 in 54ms where 54ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-37 with epoch 2 in 53ms where 53ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-21 with epoch 2 in 53ms where 53ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-36 with epoch 2 in 53ms where 49ms was spent in the scheduler. Loaded 132 records which total to 19909 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,903] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Loaded classic group nazare-ingest-platform-metrics with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,907] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-44 with epoch 2 in 52ms where 50ms was spent in the scheduler. Loaded 68 records which total to 10779 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=4] Loaded classic group scoring-engine with 0 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-39 with epoch 2 in 67ms where 67ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-47 with epoch 2 in 67ms where 67ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-16 with epoch 2 in 67ms where 67ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-4 with epoch 2 in 66ms where 51ms was spent in the scheduler. Loaded 2993 records which total to 327765 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-49 with epoch 2 in 67ms where 67ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-31 with epoch 2 in 67ms where 67ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:11,919] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-38 with epoch 2 in 67ms where 67ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
-nazare-kafka  | [2026-11-25 23:55:13,477] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Preparing to rebalance group nazare-ingest-telemetry in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-ef0e4f76-9975-4af9-8254-8e35c4a5befb re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:13,479] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Stabilized group nazare-ingest-telemetry generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:13,485] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Assignment received from leader Telegraf-ef0e4f76-9975-4af9-8254-8e35c4a5befb for group nazare-ingest-telemetry for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,195] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Preparing to rebalance group nazare-ingest-platform-metrics in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-2d7080b4-422e-4154-a32e-9f66d9f69930 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,195] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Stabilized group nazare-ingest-platform-metrics generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,197] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Assignment received from leader Telegraf-2d7080b4-422e-4154-a32e-9f66d9f69930 for group nazare-ingest-platform-metrics for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Preparing to rebalance group nazare-ingest-leaderboard in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-eb627f0b-ffe8-4856-afef-58752c0034e0 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Preparing to rebalance group nazare-ingest-athlete-window in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-587634ac-0dd8-4f9f-bf24-8953c2e2a86b re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Preparing to rebalance group nazare-ingest-late-event in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-6124bce3-a5d4-4e7b-aca4-0363550d96e1 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Stabilized group nazare-ingest-leaderboard generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Stabilized group nazare-ingest-athlete-window generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Stabilized group nazare-ingest-late-event generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,966] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Assignment received from leader Telegraf-6124bce3-a5d4-4e7b-aca4-0363550d96e1 for group nazare-ingest-late-event for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,966] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Assignment received from leader Telegraf-eb627f0b-ffe8-4856-afef-58752c0034e0 for group nazare-ingest-leaderboard for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:14,966] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Assignment received from leader Telegraf-587634ac-0dd8-4f9f-bf24-8953c2e2a86b for group nazare-ingest-athlete-window for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:15,380] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Preparing to rebalance group nazare-ingest-buoy in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-03c8049e-90d0-450e-a1ee-b3b88629c992 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:15,380] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Stabilized group nazare-ingest-buoy generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:15,384] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Assignment received from leader Telegraf-03c8049e-90d0-450e-a1ee-b3b88629c992 for group nazare-ingest-buoy for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:15,399] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Preparing to rebalance group nazare-ingest-ride-score in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-e2fc73c9-3b19-4e67-87e6-d770be133481 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:15,399] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Stabilized group nazare-ingest-ride-score generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
-nazare-kafka  | [2026-11-25 23:55:15,401] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Assignment received from leader Telegraf-e2fc73c9-3b19-4e67-87e6-d770be133481 for group nazare-ingest-ride-score for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:15,156] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-7 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,156] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-28 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,156] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-32 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,156] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-7 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-40 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-3 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-40 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-36 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-47 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-3 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-36 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-14 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-47 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-43 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-14 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-43 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-10 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-22 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-10 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-18 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-22 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-31 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-18 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-27 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,157] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-31 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-39 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-27 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-6 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-39 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-35 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-6 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-2 with epoch OptionalInt[1] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-35 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,158] INFO [GroupCoordinator id=1] Ignored unloading metadata for __consumer_offsets-2 in epoch OptionalInt[1] since metadata was never loaded. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:15,163] INFO [DynamicConfigPublisher broker id=1] Updating topic __consumer_offsets with new configuration : compression.type -> producer,cleanup.policy -> compact,segment.bytes -> 104857600 (kafka.server.metadata.DynamicConfigPublisher)
+nazare-kafka  | [2026-12-05 19:22:15,170] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing BrokerRegistrationTracker(id=1) with a snapshot at offset 355 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 19:22:15,319] INFO [BrokerLifecycleManager id=1] Unable to register broker 1 because the controller returned error DUPLICATE_BROKER_REGISTRATION (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 19:22:16,136] INFO [BrokerLifecycleManager id=1] Unable to register broker 1 because the controller returned error DUPLICATE_BROKER_REGISTRATION (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 19:22:17,732] INFO [BrokerLifecycleManager id=1] Unable to register broker 1 because the controller returned error DUPLICATE_BROKER_REGISTRATION (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 19:22:20,874] INFO [BrokerLifecycleManager id=1] Unable to register broker 1 because the controller returned error DUPLICATE_BROKER_REGISTRATION (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 19:22:25,390] INFO [BrokerLifecycleManager id=1] Successfully registered broker 1 with broker epoch 378 (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 19:22:25,397] INFO [BrokerLifecycleManager id=1] The broker has caught up. Transitioning from STARTING to RECOVERY. (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 19:22:25,397] INFO [BrokerServer id=1] Finished waiting for the controller to acknowledge that we are caught up (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,398] INFO [BrokerServer id=1] Waiting for the initial broker metadata update to be published (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,398] INFO [BrokerServer id=1] Finished waiting for the initial broker metadata update to be published (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,398] INFO KafkaConfig values: 
+nazare-kafka  | 	add.partitions.to.txn.retry.backoff.max.ms = 100
+nazare-kafka  | 	add.partitions.to.txn.retry.backoff.ms = 20
+nazare-kafka  | 	advertised.listeners = CLIENT://kafka:9092,EXTERNAL://localhost:9094
+nazare-kafka  | 	alter.config.policy.class.name = null
+nazare-kafka  | 	alter.log.dirs.replication.quota.window.num = 11
+nazare-kafka  | 	alter.log.dirs.replication.quota.window.size.seconds = 1
+nazare-kafka  | 	authorizer.class.name = 
+nazare-kafka  | 	auto.create.topics.enable = true
+nazare-kafka  | 	auto.leader.rebalance.enable = true
+nazare-kafka  | 	background.threads = 10
+nazare-kafka  | 	broker.heartbeat.interval.ms = 2000
+nazare-kafka  | 	broker.id = 1
+nazare-kafka  | 	broker.rack = null
+nazare-kafka  | 	broker.session.timeout.ms = 9000
+nazare-kafka  | 	client.quota.callback.class = null
+nazare-kafka  | 	compression.gzip.level = -1
+nazare-kafka  | 	compression.lz4.level = 9
+nazare-kafka  | 	compression.type = producer
+nazare-kafka  | 	compression.zstd.level = 3
+nazare-kafka  | 	connection.failed.authentication.delay.ms = 100
+nazare-kafka  | 	connections.max.idle.ms = 600000
+nazare-kafka  | 	connections.max.reauth.ms = 0
+nazare-kafka  | 	controlled.shutdown.enable = true
+nazare-kafka  | 	controller.listener.names = CONTROLLER
+nazare-kafka  | 	controller.performance.always.log.threshold.ms = 2000
+nazare-kafka  | 	controller.performance.sample.period.ms = 60000
+nazare-kafka  | 	controller.quorum.append.linger.ms = 25
+nazare-kafka  | 	controller.quorum.bootstrap.servers = []
+nazare-kafka  | 	controller.quorum.election.backoff.max.ms = 1000
+nazare-kafka  | 	controller.quorum.election.timeout.ms = 1000
+nazare-kafka  | 	controller.quorum.fetch.timeout.ms = 2000
+nazare-kafka  | 	controller.quorum.request.timeout.ms = 2000
+nazare-kafka  | 	controller.quorum.retry.backoff.ms = 20
+nazare-kafka  | 	controller.quorum.voters = [1@kafka:9093]
+nazare-kafka  | 	controller.quota.window.num = 11
+nazare-kafka  | 	controller.quota.window.size.seconds = 1
+nazare-kafka  | 	controller.socket.timeout.ms = 30000
+nazare-kafka  | 	create.topic.policy.class.name = null
+nazare-kafka  | 	default.replication.factor = 1
+nazare-kafka  | 	delegation.token.expiry.check.interval.ms = 3600000
+nazare-kafka  | 	delegation.token.expiry.time.ms = 86400000
+nazare-kafka  | 	delegation.token.max.lifetime.ms = 604800000
+nazare-kafka  | 	delegation.token.secret.key = null
+nazare-kafka  | 	delete.records.purgatory.purge.interval.requests = 1
+nazare-kafka  | 	delete.topic.enable = true
+nazare-kafka  | 	early.start.listeners = null
+nazare-kafka  | 	fetch.max.bytes = 57671680
+nazare-kafka  | 	fetch.purgatory.purge.interval.requests = 1000
+nazare-kafka  | 	group.consumer.assignors = [uniform, range]
+nazare-kafka  | 	group.consumer.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.consumer.max.heartbeat.interval.ms = 15000
+nazare-kafka  | 	group.consumer.max.session.timeout.ms = 60000
+nazare-kafka  | 	group.consumer.max.size = 2147483647
+nazare-kafka  | 	group.consumer.migration.policy = bidirectional
+nazare-kafka  | 	group.consumer.min.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.consumer.min.session.timeout.ms = 45000
+nazare-kafka  | 	group.consumer.session.timeout.ms = 45000
+nazare-kafka  | 	group.coordinator.append.linger.ms = 5
+nazare-kafka  | 	group.coordinator.new.enable = true
+nazare-kafka  | 	group.coordinator.rebalance.protocols = [classic, consumer]
+nazare-kafka  | 	group.coordinator.threads = 4
+nazare-kafka  | 	group.initial.rebalance.delay.ms = 0
+nazare-kafka  | 	group.max.session.timeout.ms = 1800000
+nazare-kafka  | 	group.max.size = 2147483647
+nazare-kafka  | 	group.min.session.timeout.ms = 6000
+nazare-kafka  | 	group.share.delivery.count.limit = 5
+nazare-kafka  | 	group.share.enable = false
+nazare-kafka  | 	group.share.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.share.max.groups = 10
+nazare-kafka  | 	group.share.max.heartbeat.interval.ms = 15000
+nazare-kafka  | 	group.share.max.record.lock.duration.ms = 60000
+nazare-kafka  | 	group.share.max.session.timeout.ms = 60000
+nazare-kafka  | 	group.share.max.size = 200
+nazare-kafka  | 	group.share.min.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.share.min.record.lock.duration.ms = 15000
+nazare-kafka  | 	group.share.min.session.timeout.ms = 45000
+nazare-kafka  | 	group.share.partition.max.record.locks = 200
+nazare-kafka  | 	group.share.persister.class.name = org.apache.kafka.server.share.persister.DefaultStatePersister
+nazare-kafka  | 	group.share.record.lock.duration.ms = 30000
+nazare-kafka  | 	group.share.session.timeout.ms = 45000
+nazare-kafka  | 	initial.broker.registration.timeout.ms = 60000
+nazare-kafka  | 	inter.broker.listener.name = CLIENT
+nazare-kafka  | 	kafka.metrics.polling.interval.secs = 10
+nazare-kafka  | 	kafka.metrics.reporters = []
+nazare-kafka  | 	leader.imbalance.check.interval.seconds = 300
+nazare-kafka  | 	listener.security.protocol.map = CONTROLLER:PLAINTEXT,CLIENT:PLAINTEXT,EXTERNAL:PLAINTEXT
+nazare-kafka  | 	listeners = CLIENT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+nazare-kafka  | 	log.cleaner.backoff.ms = 15000
+nazare-kafka  | 	log.cleaner.dedupe.buffer.size = 134217728
+nazare-kafka  | 	log.cleaner.delete.retention.ms = 86400000
+nazare-kafka  | 	log.cleaner.enable = true
+nazare-kafka  | 	log.cleaner.io.buffer.load.factor = 0.9
+nazare-kafka  | 	log.cleaner.io.buffer.size = 524288
+nazare-kafka  | 	log.cleaner.io.max.bytes.per.second = 1.7976931348623157E308
+nazare-kafka  | 	log.cleaner.max.compaction.lag.ms = 9223372036854775807
+nazare-kafka  | 	log.cleaner.min.cleanable.ratio = 0.5
+nazare-kafka  | 	log.cleaner.min.compaction.lag.ms = 0
+nazare-kafka  | 	log.cleaner.threads = 1
+nazare-kafka  | 	log.cleanup.policy = [delete]
+nazare-kafka  | 	log.dir = /tmp/kafka-logs
+nazare-kafka  | 	log.dir.failure.timeout.ms = 30000
+nazare-kafka  | 	log.dirs = /bitnami/kafka/data
+nazare-kafka  | 	log.flush.interval.messages = 9223372036854775807
+nazare-kafka  | 	log.flush.interval.ms = null
+nazare-kafka  | 	log.flush.offset.checkpoint.interval.ms = 60000
+nazare-kafka  | 	log.flush.scheduler.interval.ms = 9223372036854775807
+nazare-kafka  | 	log.flush.start.offset.checkpoint.interval.ms = 60000
+nazare-kafka  | 	log.index.interval.bytes = 4096
+nazare-kafka  | 	log.index.size.max.bytes = 10485760
+nazare-kafka  | 	log.initial.task.delay.ms = 30000
+nazare-kafka  | 	log.local.retention.bytes = -2
+nazare-kafka  | 	log.local.retention.ms = -2
+nazare-kafka  | 	log.message.timestamp.after.max.ms = 3600000
+nazare-kafka  | 	log.message.timestamp.before.max.ms = 9223372036854775807
+nazare-kafka  | 	log.message.timestamp.type = CreateTime
+nazare-kafka  | 	log.preallocate = false
+nazare-kafka  | 	log.retention.bytes = -1
+nazare-kafka  | 	log.retention.check.interval.ms = 300000
+nazare-kafka  | 	log.retention.hours = 168
+nazare-kafka  | 	log.retention.minutes = null
+nazare-kafka  | 	log.retention.ms = null
+nazare-kafka  | 	log.roll.hours = 168
+nazare-kafka  | 	log.roll.jitter.hours = 0
+nazare-kafka  | 	log.roll.jitter.ms = null
+nazare-kafka  | 	log.roll.ms = null
+nazare-kafka  | 	log.segment.bytes = 1073741824
+nazare-kafka  | 	log.segment.delete.delay.ms = 60000
+nazare-kafka  | 	max.connection.creation.rate = 2147483647
+nazare-kafka  | 	max.connections = 2147483647
+nazare-kafka  | 	max.connections.per.ip = 2147483647
+nazare-kafka  | 	max.connections.per.ip.overrides = 
+nazare-kafka  | 	max.incremental.fetch.session.cache.slots = 1000
+nazare-kafka  | 	max.request.partition.size.limit = 2000
+nazare-kafka  | 	message.max.bytes = 1048588
+nazare-kafka  | 	metadata.log.dir = null
+nazare-kafka  | 	metadata.log.max.record.bytes.between.snapshots = 20971520
+nazare-kafka  | 	metadata.log.max.snapshot.interval.ms = 3600000
+nazare-kafka  | 	metadata.log.segment.bytes = 1073741824
+nazare-kafka  | 	metadata.log.segment.min.bytes = 8388608
+nazare-kafka  | 	metadata.log.segment.ms = 604800000
+nazare-kafka  | 	metadata.max.idle.interval.ms = 500
+nazare-kafka  | 	metadata.max.retention.bytes = 104857600
+nazare-kafka  | 	metadata.max.retention.ms = 604800000
+nazare-kafka  | 	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+nazare-kafka  | 	metrics.num.samples = 2
+nazare-kafka  | 	metrics.recording.level = INFO
+nazare-kafka  | 	metrics.sample.window.ms = 30000
+nazare-kafka  | 	min.insync.replicas = 1
+nazare-kafka  | 	node.id = 1
+nazare-kafka  | 	num.io.threads = 8
+nazare-kafka  | 	num.network.threads = 3
+nazare-kafka  | 	num.partitions = 1
+nazare-kafka  | 	num.recovery.threads.per.data.dir = 1
+nazare-kafka  | 	num.replica.alter.log.dirs.threads = null
+nazare-kafka  | 	num.replica.fetchers = 1
+nazare-kafka  | 	offset.metadata.max.bytes = 4096
+nazare-kafka  | 	offsets.commit.timeout.ms = 5000
+nazare-kafka  | 	offsets.load.buffer.size = 5242880
+nazare-kafka  | 	offsets.retention.check.interval.ms = 600000
+nazare-kafka  | 	offsets.retention.minutes = 10080
+nazare-kafka  | 	offsets.topic.compression.codec = 0
+nazare-kafka  | 	offsets.topic.num.partitions = 50
+nazare-kafka  | 	offsets.topic.replication.factor = 1
+nazare-kafka  | 	offsets.topic.segment.bytes = 104857600
+nazare-kafka  | 	principal.builder.class = class org.apache.kafka.common.security.authenticator.DefaultKafkaPrincipalBuilder
+nazare-kafka  | 	process.roles = [broker, controller]
+nazare-kafka  | 	producer.id.expiration.check.interval.ms = 600000
+nazare-kafka  | 	producer.id.expiration.ms = 86400000
+nazare-kafka  | 	producer.purgatory.purge.interval.requests = 1000
+nazare-kafka  | 	queued.max.request.bytes = -1
+nazare-kafka  | 	queued.max.requests = 500
+nazare-kafka  | 	quota.window.num = 11
+nazare-kafka  | 	quota.window.size.seconds = 1
+nazare-kafka  | 	remote.fetch.max.wait.ms = 500
+nazare-kafka  | 	remote.list.offsets.request.timeout.ms = 30000
+nazare-kafka  | 	remote.log.index.file.cache.total.size.bytes = 1073741824
+nazare-kafka  | 	remote.log.manager.copier.thread.pool.size = 10
+nazare-kafka  | 	remote.log.manager.copy.max.bytes.per.second = 9223372036854775807
+nazare-kafka  | 	remote.log.manager.copy.quota.window.num = 11
+nazare-kafka  | 	remote.log.manager.copy.quota.window.size.seconds = 1
+nazare-kafka  | 	remote.log.manager.expiration.thread.pool.size = 10
+nazare-kafka  | 	remote.log.manager.fetch.max.bytes.per.second = 9223372036854775807
+nazare-kafka  | 	remote.log.manager.fetch.quota.window.num = 11
+nazare-kafka  | 	remote.log.manager.fetch.quota.window.size.seconds = 1
+nazare-kafka  | 	remote.log.manager.task.interval.ms = 30000
+nazare-kafka  | 	remote.log.manager.task.retry.backoff.max.ms = 30000
+nazare-kafka  | 	remote.log.manager.task.retry.backoff.ms = 500
+nazare-kafka  | 	remote.log.manager.task.retry.jitter = 0.2
+nazare-kafka  | 	remote.log.manager.thread.pool.size = 2
+nazare-kafka  | 	remote.log.metadata.custom.metadata.max.bytes = 128
+nazare-kafka  | 	remote.log.metadata.manager.class.name = org.apache.kafka.server.log.remote.metadata.storage.TopicBasedRemoteLogMetadataManager
+nazare-kafka  | 	remote.log.metadata.manager.class.path = null
+nazare-kafka  | 	remote.log.metadata.manager.impl.prefix = rlmm.config.
+nazare-kafka  | 	remote.log.metadata.manager.listener.name = null
+nazare-kafka  | 	remote.log.reader.max.pending.tasks = 100
+nazare-kafka  | 	remote.log.reader.threads = 10
+nazare-kafka  | 	remote.log.storage.manager.class.name = null
+nazare-kafka  | 	remote.log.storage.manager.class.path = null
+nazare-kafka  | 	remote.log.storage.manager.impl.prefix = rsm.config.
+nazare-kafka  | 	remote.log.storage.system.enable = false
+nazare-kafka  | 	replica.fetch.backoff.ms = 1000
+nazare-kafka  | 	replica.fetch.max.bytes = 1048576
+nazare-kafka  | 	replica.fetch.min.bytes = 1
+nazare-kafka  | 	replica.fetch.response.max.bytes = 10485760
+nazare-kafka  | 	replica.fetch.wait.max.ms = 500
+nazare-kafka  | 	replica.high.watermark.checkpoint.interval.ms = 5000
+nazare-kafka  | 	replica.lag.time.max.ms = 30000
+nazare-kafka  | 	replica.selector.class = null
+nazare-kafka  | 	replica.socket.receive.buffer.bytes = 65536
+nazare-kafka  | 	replica.socket.timeout.ms = 30000
+nazare-kafka  | 	replication.quota.window.num = 11
+nazare-kafka  | 	replication.quota.window.size.seconds = 1
+nazare-kafka  | 	request.timeout.ms = 30000
+nazare-kafka  | 	sasl.client.callback.handler.class = null
+nazare-kafka  | 	sasl.enabled.mechanisms = [PLAIN, SCRAM-SHA-256, SCRAM-SHA-512]
+nazare-kafka  | 	sasl.jaas.config = null
+nazare-kafka  | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+nazare-kafka  | 	sasl.kerberos.min.time.before.relogin = 60000
+nazare-kafka  | 	sasl.kerberos.principal.to.local.rules = [DEFAULT]
+nazare-kafka  | 	sasl.kerberos.service.name = null
+nazare-kafka  | 	sasl.kerberos.ticket.renew.jitter = 0.05
+nazare-kafka  | 	sasl.kerberos.ticket.renew.window.factor = 0.8
+nazare-kafka  | 	sasl.login.callback.handler.class = null
+nazare-kafka  | 	sasl.login.class = null
+nazare-kafka  | 	sasl.login.connect.timeout.ms = null
+nazare-kafka  | 	sasl.login.read.timeout.ms = null
+nazare-kafka  | 	sasl.login.refresh.buffer.seconds = 300
+nazare-kafka  | 	sasl.login.refresh.min.period.seconds = 60
+nazare-kafka  | 	sasl.login.refresh.window.factor = 0.8
+nazare-kafka  | 	sasl.login.refresh.window.jitter = 0.05
+nazare-kafka  | 	sasl.login.retry.backoff.max.ms = 10000
+nazare-kafka  | 	sasl.login.retry.backoff.ms = 100
+nazare-kafka  | 	sasl.mechanism.controller.protocol = GSSAPI
+nazare-kafka  | 	sasl.mechanism.inter.broker.protocol = GSSAPI
+nazare-kafka  | 	sasl.oauthbearer.clock.skew.seconds = 30
+nazare-kafka  | 	sasl.oauthbearer.expected.audience = null
+nazare-kafka  | 	sasl.oauthbearer.expected.issuer = null
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.url = null
+nazare-kafka  | 	sasl.oauthbearer.scope.claim.name = scope
+nazare-kafka  | 	sasl.oauthbearer.sub.claim.name = sub
+nazare-kafka  | 	sasl.oauthbearer.token.endpoint.url = null
+nazare-kafka  | 	sasl.server.callback.handler.class = null
+nazare-kafka  | 	sasl.server.max.receive.size = 524288
+nazare-kafka  | 	security.inter.broker.protocol = PLAINTEXT
+nazare-kafka  | 	security.providers = null
+nazare-kafka  | 	server.max.startup.time.ms = 9223372036854775807
+nazare-kafka  | 	share.coordinator.append.linger.ms = 10
+nazare-kafka  | 	share.coordinator.load.buffer.size = 5242880
+nazare-kafka  | 	share.coordinator.snapshot.update.records.per.snapshot = 500
+nazare-kafka  | 	share.coordinator.state.topic.compression.codec = 0
+nazare-kafka  | 	share.coordinator.state.topic.min.isr = 1
+nazare-kafka  | 	share.coordinator.state.topic.num.partitions = 50
+nazare-kafka  | 	share.coordinator.state.topic.prune.interval.ms = 300000
+nazare-kafka  | 	share.coordinator.state.topic.replication.factor = 1
+nazare-kafka  | 	share.coordinator.state.topic.segment.bytes = 104857600
+nazare-kafka  | 	share.coordinator.threads = 1
+nazare-kafka  | 	share.coordinator.write.timeout.ms = 5000
+nazare-kafka  | 	share.fetch.max.fetch.records = 2147483647
+nazare-kafka  | 	share.fetch.purgatory.purge.interval.requests = 1000
+nazare-kafka  | 	socket.connection.setup.timeout.max.ms = 30000
+nazare-kafka  | 	socket.connection.setup.timeout.ms = 10000
+nazare-kafka  | 	socket.listen.backlog.size = 50
+nazare-kafka  | 	socket.receive.buffer.bytes = 102400
+nazare-kafka  | 	socket.request.max.bytes = 104857600
+nazare-kafka  | 	socket.send.buffer.bytes = 102400
+nazare-kafka  | 	ssl.allow.dn.changes = false
+nazare-kafka  | 	ssl.allow.san.changes = false
+nazare-kafka  | 	ssl.cipher.suites = []
+nazare-kafka  | 	ssl.client.auth = none
+nazare-kafka  | 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+nazare-kafka  | 	ssl.endpoint.identification.algorithm = https
+nazare-kafka  | 	ssl.engine.factory.class = null
+nazare-kafka  | 	ssl.key.password = null
+nazare-kafka  | 	ssl.keymanager.algorithm = SunX509
+nazare-kafka  | 	ssl.keystore.certificate.chain = null
+nazare-kafka  | 	ssl.keystore.key = null
+nazare-kafka  | 	ssl.keystore.location = null
+nazare-kafka  | 	ssl.keystore.password = null
+nazare-kafka  | 	ssl.keystore.type = JKS
+nazare-kafka  | 	ssl.principal.mapping.rules = DEFAULT
+nazare-kafka  | 	ssl.protocol = TLSv1.3
+nazare-kafka  | 	ssl.provider = null
+nazare-kafka  | 	ssl.secure.random.implementation = null
+nazare-kafka  | 	ssl.trustmanager.algorithm = PKIX
+nazare-kafka  | 	ssl.truststore.certificates = null
+nazare-kafka  | 	ssl.truststore.location = null
+nazare-kafka  | 	ssl.truststore.password = null
+nazare-kafka  | 	ssl.truststore.type = JKS
+nazare-kafka  | 	telemetry.max.bytes = 1048576
+nazare-kafka  | 	transaction.abort.timed.out.transaction.cleanup.interval.ms = 10000
+nazare-kafka  | 	transaction.max.timeout.ms = 900000
+nazare-kafka  | 	transaction.partition.verification.enable = true
+nazare-kafka  | 	transaction.remove.expired.transaction.cleanup.interval.ms = 3600000
+nazare-kafka  | 	transaction.state.log.load.buffer.size = 5242880
+nazare-kafka  | 	transaction.state.log.min.isr = 1
+nazare-kafka  | 	transaction.state.log.num.partitions = 50
+nazare-kafka  | 	transaction.state.log.replication.factor = 1
+nazare-kafka  | 	transaction.state.log.segment.bytes = 104857600
+nazare-kafka  | 	transactional.id.expiration.ms = 604800000
+nazare-kafka  | 	unclean.leader.election.enable = false
+nazare-kafka  | 	unclean.leader.election.interval.ms = 300000
+nazare-kafka  | 	unstable.api.versions.enable = false
+nazare-kafka  | 	unstable.feature.versions.enable = false
+nazare-kafka  |  (org.apache.kafka.common.config.AbstractConfig)
+nazare-kafka  | [2026-12-05 19:22:25,402] INFO [BrokerServer id=1] Waiting for the broker to be unfenced (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,424] INFO [BrokerLifecycleManager id=1] The broker has been unfenced. Transitioning from RECOVERY to RUNNING. (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 19:22:25,425] INFO [BrokerServer id=1] Finished waiting for the broker to be unfenced (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,425] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(__consumer_offsets-13, __consumer_offsets-46, __consumer_offsets-9, __consumer_offsets-42, __consumer_offsets-21, nazare.ride.events-1, __consumer_offsets-17, __consumer_offsets-30, __consumer_offsets-26, nazare.athlete.telemetry-2, __consumer_offsets-5, __consumer_offsets-38, __consumer_offsets-1, __consumer_offsets-34, __consumer_offsets-16, nazare.platform.metrics-0, __consumer_offsets-45, __consumer_offsets-12, __consumer_offsets-41, __consumer_offsets-24, __consumer_offsets-20, __consumer_offsets-49, __consumer_offsets-0, __consumer_offsets-29, nazare.telemetry.late-0, __consumer_offsets-25, nazare.athlete.telemetry-1, __consumer_offsets-8, __consumer_offsets-37, __consumer_offsets-4, __consumer_offsets-33, nazare.metrics.window-0, __consumer_offsets-15, __consumer_offsets-48, __consumer_offsets-11, __consumer_offsets-44, __consumer_offsets-23, __consumer_offsets-19, __consumer_offsets-32, __consumer_offsets-28, __consumer_offsets-7, __consumer_offsets-40, nazare.athlete.telemetry-0, __consumer_offsets-3, __consumer_offsets-36, __consumer_offsets-47, nazare.buoy.conditions-0, __consumer_offsets-14, __consumer_offsets-43, __consumer_offsets-10, __consumer_offsets-22, nazare.ride.events-0, __consumer_offsets-18, __consumer_offsets-31, __consumer_offsets-27, nazare.athlete.telemetry-3, __consumer_offsets-39, __consumer_offsets-6, __consumer_offsets-35, nazare.heat.control-0, nazare.leaderboard-0, __consumer_offsets-2) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 19:22:25,426] INFO authorizerStart completed for endpoint CLIENT. Endpoint is now READY. (org.apache.kafka.server.network.EndpointReadyFutures)
+nazare-kafka  | [2026-12-05 19:22:25,426] INFO authorizerStart completed for endpoint EXTERNAL. Endpoint is now READY. (org.apache.kafka.server.network.EndpointReadyFutures)
+nazare-kafka  | [2026-12-05 19:22:25,426] INFO [SocketServer listenerType=BROKER, nodeId=1] Enabling request processing. (kafka.network.SocketServer)
+nazare-kafka  | [2026-12-05 19:22:25,427] INFO Awaiting socket connections on 0.0.0.0:9092. (kafka.network.DataPlaneAcceptor)
+nazare-kafka  | [2026-12-05 19:22:25,428] INFO Awaiting socket connections on 0.0.0.0:9094. (kafka.network.DataPlaneAcceptor)
+nazare-kafka  | [2026-12-05 19:22:25,430] INFO [BrokerServer id=1] Waiting for all of the authorizer futures to be completed (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,431] INFO [BrokerServer id=1] Finished waiting for all of the authorizer futures to be completed (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,431] INFO [BrokerServer id=1] Waiting for all of the SocketServer Acceptors to be started (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,431] INFO [BrokerServer id=1] Finished waiting for all of the SocketServer Acceptors to be started (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,431] INFO [BrokerServer id=1] Transition from STARTING to STARTED (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 19:22:25,431] INFO Kafka version: 4.0.0 (org.apache.kafka.common.utils.AppInfoParser)
+nazare-kafka  | [2026-12-05 19:22:25,431] INFO Kafka commitId: 985bc99521dd22bb (org.apache.kafka.common.utils.AppInfoParser)
+nazare-kafka  | [2026-12-05 19:22:25,431] INFO Kafka startTimeMs: 1796498545431 (org.apache.kafka.common.utils.AppInfoParser)
+nazare-kafka  | [2026-12-05 19:22:25,432] INFO [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)
+nazare-kafka  | [2026-12-05 19:22:25,819] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-13 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,822] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-46 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,823] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-9 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,823] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-42 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,823] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-21 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,823] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-17 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-30 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-26 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-5 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-38 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-1 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-34 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-16 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-45 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-12 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-41 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-24 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,824] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-20 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-49 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-0 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-29 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-25 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-8 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-37 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-4 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,825] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-33 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,826] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-15 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,826] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-48 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,826] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-11 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,826] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-44 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,826] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-23 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-19 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-32 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-28 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-7 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-40 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-3 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-36 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-47 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,827] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-14 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-43 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-10 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-22 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-18 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-31 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-27 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-39 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-6 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-35 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,828] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-2 with epoch 2 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,841] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-42 with epoch 2 in 3ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,841] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-46 with epoch 2 in 3ms where 3ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,841] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-13 with epoch 2 in 3ms where 3ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,841] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-9 with epoch 2 in 3ms where 3ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,858] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-26 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,858] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Loaded classic group nazare-ingest-ride-score with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,858] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-12 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,858] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-7 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,858] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-45 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,858] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-23 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,859] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-39 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,859] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-43 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,859] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-0 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,859] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-21 with epoch 2 in 20ms where 20ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,859] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-5 with epoch 2 in 21ms where 21ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,861] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Loaded classic group nazare-ingest-late-event with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,861] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-30 with epoch 2 in 21ms where 0ms was spent in the scheduler. Loaded 20 records which total to 3277 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,882] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-3 with epoch 2 in 44ms where 44ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,882] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=4] Loaded classic group scoring-engine with 0 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,882] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-4 with epoch 2 in 43ms where 20ms was spent in the scheduler. Loaded 2335 records which total to 214353 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,889] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Loaded classic group nazare-ingest-telemetry with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,889] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-47 with epoch 2 in 51ms where 51ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,889] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-36 with epoch 2 in 51ms where 44ms was spent in the scheduler. Loaded 102 records which total to 10846 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,889] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-20 with epoch 2 in 51ms where 51ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,889] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-19 with epoch 2 in 51ms where 51ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,889] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-31 with epoch 2 in 51ms where 51ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,890] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-37 with epoch 2 in 51ms where 51ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Loaded classic group nazare-ingest-platform-metrics with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-44 with epoch 2 in 58ms where 51ms was spent in the scheduler. Loaded 9 records which total to 1575 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-40 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-29 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-18 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-11 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-33 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-49 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-15 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,896] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-38 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,898] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Loaded classic group nazare-ingest-athlete-window with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,898] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-25 with epoch 2 in 60ms where 58ms was spent in the scheduler. Loaded 7 records which total to 1234 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,898] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-16 with epoch 2 in 60ms where 60ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,898] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-10 with epoch 2 in 60ms where 60ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,898] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-17 with epoch 2 in 60ms where 60ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,899] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-27 with epoch 2 in 60ms where 60ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,899] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-22 with epoch 2 in 60ms where 60ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,900] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Loaded classic group nazare-ingest-buoy with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,900] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-34 with epoch 2 in 61ms where 61ms was spent in the scheduler. Loaded 26 records which total to 3827 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,900] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-41 with epoch 2 in 62ms where 62ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,900] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-32 with epoch 2 in 61ms where 61ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,900] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-24 with epoch 2 in 61ms where 61ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,900] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-6 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-1 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-48 with epoch 2 in 58ms where 58ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-35 with epoch 2 in 59ms where 59ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-2 with epoch 2 in 59ms where 59ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-8 with epoch 2 in 59ms where 59ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,901] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-28 with epoch 2 in 59ms where 59ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:25,908] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Loaded classic group nazare-ingest-leaderboard with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:25,908] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-14 with epoch 2 in 66ms where 59ms was spent in the scheduler. Loaded 8 records which total to 1277 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 19:22:26,375] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Preparing to rebalance group nazare-ingest-ride-score in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-fef051b4-c7b8-448c-92e5-8ff6bd45efda re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:26,377] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Stabilized group nazare-ingest-ride-score generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:26,381] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Assignment received from leader Telegraf-fef051b4-c7b8-448c-92e5-8ff6bd45efda for group nazare-ingest-ride-score for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:26,834] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Preparing to rebalance group nazare-ingest-leaderboard in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-1c37e5be-8f02-4a44-b3fc-c1025fb542f4 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:26,834] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Stabilized group nazare-ingest-leaderboard generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:26,837] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Assignment received from leader Telegraf-1c37e5be-8f02-4a44-b3fc-c1025fb542f4 for group nazare-ingest-leaderboard for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,088] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Preparing to rebalance group nazare-ingest-late-event in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-f8f8d581-08c8-49bd-9e11-f609fd6501c2 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,088] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Preparing to rebalance group nazare-ingest-athlete-window in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-58c9d579-e112-4e7f-8084-fe99e6aebd9a re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,089] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Stabilized group nazare-ingest-late-event generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,089] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Stabilized group nazare-ingest-athlete-window generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,092] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Assignment received from leader Telegraf-f8f8d581-08c8-49bd-9e11-f609fd6501c2 for group nazare-ingest-late-event for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,092] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Assignment received from leader Telegraf-58c9d579-e112-4e7f-8084-fe99e6aebd9a for group nazare-ingest-athlete-window for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,202] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Preparing to rebalance group nazare-ingest-platform-metrics in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-53716c2b-1c8f-4fa4-ac92-e7ff9360980d re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,203] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Stabilized group nazare-ingest-platform-metrics generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,207] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Assignment received from leader Telegraf-53716c2b-1c8f-4fa4-ac92-e7ff9360980d for group nazare-ingest-platform-metrics for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,698] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Preparing to rebalance group nazare-ingest-buoy in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-7e2e954e-d382-4770-80d6-2483a8bee6b5 re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,698] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Stabilized group nazare-ingest-buoy generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,699] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Preparing to rebalance group nazare-ingest-telemetry in state PreparingRebalance with old generation 1 (reason: Leader Telegraf-cceca3a1-ee51-4c5e-93bb-3d863d4083ab re-joining group during Stable; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,699] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Stabilized group nazare-ingest-telemetry generation 2 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,701] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Assignment received from leader Telegraf-cceca3a1-ee51-4c5e-93bb-3d863d4083ab for group nazare-ingest-telemetry for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 19:22:27,701] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Assignment received from leader Telegraf-7e2e954e-d382-4770-80d6-2483a8bee6b5 for group nazare-ingest-buoy for generation 2. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)

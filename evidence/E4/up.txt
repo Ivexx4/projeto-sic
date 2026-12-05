@@ -1,0 +1,178 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.41kB 0.0s done
+#1 DONE 0.0s
+
+#2 [webhook internal] load build definition from Dockerfile
+#2 transferring dockerfile: 143B 0.0s done
+#2 DONE 0.1s
+
+#3 [scoring-engine internal] load build definition from Dockerfile
+#3 transferring dockerfile: 215B 0.0s done
+#3 DONE 0.1s
+
+#4 [scoring-engine internal] load metadata for docker.io/library/python:3.11-slim
+#4 DONE 0.2s
+
+#5 [scoring-engine internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [webhook internal] load .dockerignore
+#6 transferring context: 2B done
+#6 DONE 0.0s
+
+#7 [scoring-engine internal] load build context
+#7 transferring context: 120B done
+#7 DONE 0.0s
+
+#8 [webhook internal] load build context
+#8 transferring context: 41B done
+#8 DONE 0.0s
+
+#9 [webhook 1/3] FROM docker.io/library/python:3.11-slim@sha256:788c5fb8a33aa5416623c540a8b4fa5c6f1b5cd805726d47a86cb24d1524e569
+#9 resolve docker.io/library/python:3.11-slim@sha256:788c5fb8a33aa5416623c540a8b4fa5c6f1b5cd805726d47a86cb24d1524e569 0.1s done
+#9 DONE 0.1s
+
+#10 [webhook 3/3] COPY webhook_receiver.py .
+#10 CACHED
+
+#11 [scoring-engine 2/3] WORKDIR /app
+#11 CACHED
+
+#12 [scoring-engine 3/5] COPY requirements.txt .
+#12 CACHED
+
+#13 [scoring-engine 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#13 CACHED
+
+#14 [scoring-engine 5/5] COPY core.py engine.py main.py ./
+#14 CACHED
+
+#15 [webhook] exporting to image
+#15 exporting layers done
+#15 exporting manifest sha256:7f1816ee121ed113811a17cef2f568a335442e7f7061d8413a9566f5cdc0e451 done
+#15 exporting config sha256:6b8bdbfa43a28175288287e735c560adae801a39508fd2ada830e880e6f982b0 done
+#15 exporting attestation manifest sha256:1e2e7768741b2fc783942e8961ca82b56633f6ce7caf1684df5ac36a25fcffb6 0.0s done
+#15 exporting manifest list sha256:aa90b9a883bbcef6343ac1f6e2e6cf01e98c3574bfd147e86eabc68b51674028
+#15 exporting manifest list sha256:aa90b9a883bbcef6343ac1f6e2e6cf01e98c3574bfd147e86eabc68b51674028 0.0s done
+#15 naming to docker.io/library/nazare-webhook:1.0 done
+#15 unpacking to docker.io/library/nazare-webhook:1.0 done
+#15 DONE 0.2s
+
+#16 [scoring-engine] exporting to image
+#16 exporting layers done
+#16 exporting manifest sha256:6ecc1586b13f78569bf7cc0373dfcf6dc05cd69181b656acc20c86d75c90b847 done
+#16 exporting config sha256:a5273558a1eb4bd9b54674ae3655a81ce26e157eee2bc1e1ad0dddc497a0f4bc done
+#16 exporting attestation manifest sha256:b22b487acb6acb50509a82195b76d495261d28c9e2d2087139987fd34992a592 0.0s done
+#16 exporting manifest list sha256:397bf22a4fb9ab7ebb2ca704a75f15e569ddd29469680d1e53dbbd5db634499b 0.0s done
+#16 naming to docker.io/library/nazare-scoring-engine:1.0 done
+#16 unpacking to docker.io/library/nazare-scoring-engine:1.0 done
+#16 DONE 0.2s
+
+#17 [webhook] resolving provenance for metadata file
+#17 DONE 0.0s
+
+#18 [scoring-engine] resolving provenance for metadata file
+#18 DONE 0.0s
+ Image nazare-scoring-engine:1.0 Building 
+ Image nazare-webhook:1.0 Building 
+ Image nazare-scoring-engine:1.0 Built 
+ Image nazare-webhook:1.0 Built 
+ Volume nazare-explorer-db Creating 
+ Volume nazare-alerts Creating 
+ Network nazare_storage Creating 
+ Network nazare_stream Creating 
+ Network nazare_field Creating 
+ Volume nazare-influxdb3-plugins Creating 
+ Volume nazare-influxdb3-plugins Creating 
+ Volume nazare-kafka-data Creating 
+ Volume nazare-kafka-data Creating 
+ Volume nazare-influxdb3-data Creating 
+ Volume nazare-influxdb3-data Creating 
+ Network nazare_stream Creating 
+ Network nazare_storage Creating 
+ Network nazare_field Creating 
+ Volume nazare-explorer-db Creating 
+ Volume nazare-grafana-data Creating 
+ Volume nazare-alerts Creating 
+ Volume nazare-grafana-data Creating 
+ Volume nazare-influxdb3-data Created 
+ Volume nazare-influxdb3-data Created 
+ Volume nazare-influxdb3-plugins Created 
+ Volume nazare-influxdb3-plugins Created 
+ Volume nazare-kafka-data Created 
+ Volume nazare-kafka-data Created 
+ Volume nazare-alerts Created 
+ Volume nazare-alerts Created 
+ Volume nazare-explorer-db Created 
+ Volume nazare-explorer-db Created 
+ Volume nazare-grafana-data Created 
+ Volume nazare-grafana-data Created 
+ Network nazare_field Created 
+ Network nazare_field Created 
+ Network nazare_storage Created 
+ Network nazare_storage Created 
+ Container nazare-webhook Creating 
+ Container nazare-influxdb3 Creating 
+ Network nazare_stream Created 
+ Network nazare_stream Created 
+ Container nazare-kafka Creating 
+ Container nazare-webhook Created 
+ Container nazare-kafka Created 
+ Container nazare-kafka-init-1 Creating 
+ Container nazare-telegraf-edge-1 Creating 
+ Container nazare-influxdb3 Created 
+ Container nazare-influxdb3-init-1 Creating 
+ Container nazare-explorer Creating 
+ Container nazare-grafana Creating 
+ Container nazare-kafka-init-1 Created 
+ Container nazare-scoring-engine-1 Creating 
+ Container nazare-grafana Created 
+ Container nazare-explorer Created 
+ Container nazare-telegraf-edge-1 Created 
+ Container nazare-influxdb3-init-1 Created 
+ Container nazare-alarms-init-1 Creating 
+ Container nazare-telegraf-ingest-1 Creating 
+ Container nazare-scoring-engine-1 Created 
+ Container nazare-alarms-init-1 Created 
+ Container nazare-telegraf-ingest-1 Created 
+ Container nazare-influxdb3 Starting 
+ Container nazare-webhook Starting 
+ Container nazare-kafka Starting 
+ Container nazare-influxdb3 Started 
+ Container nazare-influxdb3 Waiting 
+ Container nazare-influxdb3 Waiting 
+ Container nazare-influxdb3 Waiting 
+ Container nazare-webhook Started 
+ Container nazare-kafka Started 
+ Container nazare-kafka Waiting 
+ Container nazare-kafka Waiting 
+ Container nazare-influxdb3 Healthy 
+ Container nazare-influxdb3 Healthy 
+ Container nazare-influxdb3-init-1 Starting 
+ Container nazare-explorer Starting 
+ Container nazare-influxdb3 Healthy 
+ Container nazare-grafana Starting 
+ Container nazare-influxdb3-init-1 Started 
+ Container nazare-influxdb3-init-1 Waiting 
+ Container nazare-kafka Waiting 
+ Container nazare-influxdb3-init-1 Waiting 
+ Container nazare-explorer Started 
+ Container nazare-influxdb3-init-1 Exited 
+ Container nazare-alarms-init-1 Starting 
+ Container nazare-influxdb3-init-1 Exited 
+ Container nazare-grafana Started 
+ Container nazare-alarms-init-1 Started 
+ Container nazare-kafka Healthy 
+ Container nazare-kafka-init-1 Starting 
+ Container nazare-kafka Healthy 
+ Container nazare-telegraf-edge-1 Starting 
+ Container nazare-kafka Healthy 
+ Container nazare-telegraf-ingest-1 Starting 
+ Container nazare-kafka-init-1 Started 
+ Container nazare-kafka-init-1 Waiting 
+ Container nazare-telegraf-edge-1 Started 
+ Container nazare-telegraf-ingest-1 Started 
+ Container nazare-kafka-init-1 Exited 
+ Container nazare-scoring-engine-1 Starting 
+ Container nazare-scoring-engine-1 Started 

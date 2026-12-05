@@ -1,7 +1,46 @@
 {
-  "experimento": "E3",
-  "titulo": "Replay do heat após reset do grupo de consumidores do scoring-engine",
-  "hipotese": "Reprocessar o heat do início (reset do grupo de consumidores para offset 0) produz o mesmo resultado correto que a execução original. A idempotência do sistema — máscara de slots nas janelas, merge do leaderboard sobre (ride_id, rev) e commit de offset após producer.flush() — impede contagens duplicadas ou leituras perdidas mesmo com semântica at-least-once.",
-  "observacao": "O stack foi reiniciado do zero (docker compose down -v e up -d --build), o heat foi executado com seed 2026 (speedup 4, 9700 mensagens, 9510 leituras únicas) e o baseline foi verificado (evidence/E3/baseline.json: K1-K4/I1-I3 com K2 e K3 a falhar vs referência, K4/I1/I2 a passar). O scoring-engine foi parado, os offsets do grupo de consumidores foram repostos para o início (--reset-offsets --to-earliest --execute, partição 0 → offset 0) e o motor foi reiniciado. Os logs mostram o reprocessamento completo: as estatísticas estabilizaram em ok=9495, late=15, dup=17, ride_applied=26, ride_ignored=4 — idênticas ao baseline. A verificação pós-replay (evidence/E3/verify.json) reproduziu exatamente os mesmos resultados do baseline: K1=true, K2=false (159 janelas, 30 diferem), K3=false (15 leituras tardias vs referência 52), K4=true, I1=true, I2=true, I3=true, A1=false, A2=true, A3=false, G1=true. Nenhuma leitura foi perdida nem duplicada.",
-  "conclusao": "Hipótese confirmada. O replay após reset do grupo de consumidores reproduziu exatamente os mesmos resultados da execução original, confirmando que a entrega at-least-once combinada com estado idempotente (máscaras de slots, merge de rides e commit após flush) é resiliente a reprocessamentos. O sistema não perde nem conta duas vezes as mesmas leituras, satisfazendo o requisito de consistência da Parte E."
+  "experiment": "E3",
+  "title": "Repor o grupo de consumidores para o início e fazer replay",
+  "hypothesis": "Após um heat validado, repor o grupo scoring-engine para o início da telemetria e reiniciar produz o mesmo resultado; a máscara persistida e o replay idempotente evitam dupla contagem.",
+  "steady_state": "Volumes removidos com docker compose down -v; stack recriada; heat seed=2026, 10 min, speedup=4.",
+  "disturbance": "após verify de baseline, stop engine, reset do grupo de telemetria para earliest e start.",
+  "simulator_exit_code": 0,
+  "checks": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "I1": true,
+    "I2": true,
+    "I3": true,
+    "A1": true,
+    "A2": true,
+    "A3": true,
+    "G1": true
+  },
+  "details": {
+    "K1": "8 rows on the leaderboard topic, expected 8",
+    "K2": "159 counted windows, 0 differ from the reference",
+    "K3": "52 late readings, reference 52, symmetric difference 0",
+    "K4": "counted 9458 + late 52 = 9510, sent 9510",
+    "I1": "9510 rows, expected 9510",
+    "I2": "window sum 9458 + late 52 = 9510, sent 9510",
+    "I3": "latest leaderboard row per athlete",
+    "A1": "alert for ['a04']",
+    "A2": "alert for ['a01']",
+    "A3": "sea-state alert",
+    "G1": "dashboard found: True, 5 panels, 5 with a query"
+  },
+  "baseline_hard_checks": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "I1": true,
+    "I2": true,
+    "I3": true
+  },
+  "replay_hard_checks_equal_baseline": true,
+  "observation": "Verify: K1=PASS, K2=PASS, K3=PASS, K4=PASS, I1=PASS, I2=PASS, I3=PASS, A1=PASS, A2=PASS, A3=PASS, G1=PASS. Baseline e replay iguais nos checks duros: True.",
+  "conclusion": "Confirmada: todos os checks duros passaram."
 }

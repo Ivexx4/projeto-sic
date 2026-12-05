@@ -1,0 +1,6 @@
+
+GROUP                          TOPIC                          PARTITION  NEW-OFFSET     
+scoring-engine                 nazare.athlete.telemetry       3          0              
+scoring-engine                 nazare.athlete.telemetry       1          0              
+scoring-engine                 nazare.athlete.telemetry       2          0              
+scoring-engine                 nazare.athlete.telemetry       0          0              

@@ -7,20 +7,20 @@
   },
   {
     "id": "K2",
-    "ok": false,
-    "detail": "159 counted windows, 30 differ from the reference",
+    "ok": true,
+    "detail": "159 counted windows, 0 differ from the reference",
     "soft": false
   },
   {
     "id": "K3",
-    "ok": false,
-    "detail": "15 late readings, reference 52, symmetric difference 37",
+    "ok": true,
+    "detail": "52 late readings, reference 52, symmetric difference 0",
     "soft": false
   },
   {
     "id": "K4",
     "ok": true,
-    "detail": "counted 9495 + late 15 = 9510, sent 9510",
+    "detail": "counted 9458 + late 52 = 9510, sent 9510",
     "soft": false
   },
   {
@@ -32,7 +32,7 @@
   {
     "id": "I2",
     "ok": true,
-    "detail": "window sum 9495 + late 15 = 9510, sent 9510",
+    "detail": "window sum 9458 + late 52 = 9510, sent 9510",
     "soft": false
   },
   {
@@ -43,7 +43,7 @@
   },
   {
     "id": "A1",
-    "ok": false,
+    "ok": true,
     "detail": "alert for ['a04']",
     "soft": true
   },
@@ -55,14 +55,14 @@
   },
   {
     "id": "A3",
-    "ok": false,
+    "ok": true,
     "detail": "sea-state alert",
     "soft": true
   },
   {
     "id": "G1",
     "ok": true,
-    "detail": "dashboard found: True, 4 panels, 4 with a query",
+    "detail": "dashboard found: True, 5 panels, 5 with a query",
     "soft": true
   }
 ]

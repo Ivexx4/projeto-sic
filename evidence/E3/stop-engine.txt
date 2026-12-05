@@ -1,0 +1,2 @@
+ Container nazare-scoring-engine-1 Stopping 
+ Container nazare-scoring-engine-1 Stopped 

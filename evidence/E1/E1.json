@@ -1,7 +1,38 @@
 {
-  "experimento": "E1",
-  "titulo": "Matar o scoring-engine a meio do heat, depois reiniciar",
-  "hipotese": "A entrega é at-least-once com estado idempotente: matar o motor a meio do heat não faz perder leituras nem contar duplicados, porque (a) o commit de offset só acontece depois de producer.flush() (saída durável), (b) o leaderboard é um merge idempotente sobre (ride_id, rev), e (c) janelas fechadas lembram a máscara de slots, pelo menos replay de um mesmo lote não é recontado.",
-  "observacao": "O scoring-engine foi morto via 'docker compose kill' aproximadamente aos 5 minutos de heat (seed 2026). Após o fim do simulador, o motor foi reiniciado. Os logs mostram a restauração de janelas fechadas ('restored 0 closed windows' pois o primeiro fecho ainda não tinha ocorrido, ou conforme o progresso) e o reprocessamento de telemetria. Com a correção de fazer 'seek_to_beginning' no arranque, as máscaras de slots foram reconstruídas corretamente, e as leituras repetidas foram marcadas como 'dup'. O comando 'verify' resultou em PASS para todos os checks duros (K1-K4, I1-I3). Stats finais: ok=9458, late=52, dup=17, ride_applied=26.",
-  "conclusao": "Hipótese confirmada. O sistema demonstrou resiliência e corretidão após falha abrupta. A idempotência garantida pelas máscaras de slots e pelo merge de rides no leaderboard impediu a corrupção dos dados ou contagens duplas, mesmo com o replay de mensagens do Kafka provocado pela semântica at-least-once."
+  "experiment": "E1",
+  "title": "Matar o scoring-engine a meio do heat e reiniciá-lo",
+  "hypothesis": "Matar o scoring-engine a meio do heat não perde nem duplica leituras: offsets só são confirmados depois do flush e o replay é neutralizado pelas máscaras de janela e pelo merge idempotente das rides.",
+  "steady_state": "Volumes removidos com docker compose down -v; stack recriada; heat seed=2026, 10 min, speedup=4.",
+  "disturbance": "kill scoring-engine cerca de 75 s após iniciar o heat; restart após o simulador terminar.",
+  "simulator_exit_code": 0,
+  "checks": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "I1": true,
+    "I2": true,
+    "I3": true,
+    "A1": true,
+    "A2": true,
+    "A3": true,
+    "G1": true
+  },
+  "details": {
+    "K1": "8 rows on the leaderboard topic, expected 8",
+    "K2": "159 counted windows, 0 differ from the reference",
+    "K3": "52 late readings, reference 52, symmetric difference 0",
+    "K4": "counted 9458 + late 52 = 9510, sent 9510",
+    "I1": "9510 rows, expected 9510",
+    "I2": "window sum 9458 + late 52 = 9510, sent 9510",
+    "I3": "latest leaderboard row per athlete",
+    "A1": "alert for ['a04']",
+    "A2": "alert for ['a01']",
+    "A3": "sea-state alert",
+    "G1": "dashboard found: True, 5 panels, 5 with a query"
+  },
+  "baseline_hard_checks": null,
+  "replay_hard_checks_equal_baseline": null,
+  "observation": "Verify: K1=PASS, K2=PASS, K3=PASS, K4=PASS, I1=PASS, I2=PASS, I3=PASS, A1=PASS, A2=PASS, A3=PASS, G1=PASS. ",
+  "conclusion": "Confirmada: todos os checks duros passaram."
 }

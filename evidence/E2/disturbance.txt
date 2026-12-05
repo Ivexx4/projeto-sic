@@ -1,0 +1,2 @@
+ Container nazare-influxdb3 Stopping 
+ Container nazare-influxdb3 Stopped 

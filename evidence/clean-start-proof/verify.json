@@ -1,5 +1,3 @@
- Container nazare-verify-run-47855482c437 Creating 
- Container nazare-verify-run-47855482c437 Created 
 [
   {
     "id": "K1",
@@ -9,20 +7,20 @@
   },
   {
     "id": "K2",
-    "ok": false,
-    "detail": "159 counted windows, 12 differ from the reference",
+    "ok": true,
+    "detail": "159 counted windows, 0 differ from the reference",
     "soft": false
   },
   {
     "id": "K3",
-    "ok": false,
-    "detail": "37 late readings, reference 52, symmetric difference 15",
+    "ok": true,
+    "detail": "52 late readings, reference 52, symmetric difference 0",
     "soft": false
   },
   {
     "id": "K4",
     "ok": true,
-    "detail": "counted 9473 + late 37 = 9510, sent 9510",
+    "detail": "counted 9458 + late 52 = 9510, sent 9510",
     "soft": false
   },
   {
@@ -34,7 +32,7 @@
   {
     "id": "I2",
     "ok": true,
-    "detail": "window sum 9473 + late 37 = 9510, sent 9510",
+    "detail": "window sum 9458 + late 52 = 9510, sent 9510",
     "soft": false
   },
   {
@@ -45,7 +43,7 @@
   },
   {
     "id": "A1",
-    "ok": false,
+    "ok": true,
     "detail": "alert for ['a04']",
     "soft": true
   },
@@ -57,7 +55,7 @@
   },
   {
     "id": "A3",
-    "ok": false,
+    "ok": true,
     "detail": "sea-state alert",
     "soft": true
   },
@@ -68,4 +66,3 @@
     "soft": true
   }
 ]
-

@@ -1,26 +1,14 @@
-# E4 — Parar o Kafka brevemente durante o heat (~30 s) e verificar que o scoring-engine se reconecta e não perde dados
-# Executado a partir da pasta student/
-
-# 0. Levantar a stack do zero
-docker compose down -v
-docker compose up -d --build
-
-# 1. Confirmar serviços
-docker compose ps
-
-# 2. Iniciar o heat de referência (10 min, speedup 4)
-docker compose --profile run run --rm simulator --heat-minutes 10 --speedup 4
-
-# 3. Perturbação: parar o Kafka durante o heat (~30 s)
-docker compose stop kafka
-sleep 30
-docker compose start kafka
-
-# 4. Aguardar o scoring-engine reprocessar e reconectar (ver logs até stats estabilizar)
-
-# 5. Captura de logs
-docker compose logs --tail=300 scoring-engine > evidence/E4/logs_scoring-engine.txt 2>&1
-docker compose logs --tail=100 kafka > evidence/E4/logs_kafka.txt 2>&1
-
-# 6. Verificação após o heat
-docker compose --profile tools run --rm verify --seed 2026 --json > evidence/E4/verify.json 2>&1
+Experimento E4; início UTC: 2026-12-05T19:19:13+00:00
+Hipótese registada antes da execução: Parar Kafka durante 30 s a meio do heat não perde mensagens: os clientes reconectam e retomam a partir dos offsets duráveis sem alterar o resultado final.
+2026-12-05T19:19:13+00:00  $ docker compose down -v > down.txt
+2026-12-05T19:19:20+00:00  $ docker compose up -d --build > up.txt
+2026-12-05T19:20:16+00:00  $ docker compose ps -a > ps-before.txt
+2026-12-05T19:20:16+00:00  $ docker compose --profile run run --rm simulator --seed 2026 --heat-minutes 10 --speedup 4 > simulator.txt
+2026-12-05T19:21:31+00:00  $ docker compose stop kafka > disturbance.txt
+2026-12-05T19:21:33+00:00  kafka stopped; outage target 30 seconds
+2026-12-05T19:22:03+00:00  $ docker compose start kafka > restart-kafka.txt
+2026-12-05T19:22:27+00:00  kafka healthy
+2026-12-05T19:23:37+00:00  simulator exit code: 0
+2026-12-05T19:24:24+00:00  $ docker compose ps -a > docker-compose-ps.txt
+2026-12-05T19:24:25+00:00  $ docker compose logs --no-color --tail=500 scoring-engine > logs_scoring-engine.txt
+2026-12-05T19:24:25+00:00  $ docker compose logs --no-color --tail=500 kafka > logs_kafka.txt

@@ -1,276 +1,94 @@
-scoring-engine-1  | 2026-11-25 23:13:18,750 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:13:18,755 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:13:18,756 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:13:18,758 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:13:18,760 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:13:18,760 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:13:18,762 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:13:18,764 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:13:18,764 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:13:18,767 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:13:18,767 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:13:18,767 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=3) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=2) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=1) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:18,869 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:18,870 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:13:18,870 scoring-engine restored 0 closed windows from nazare.metrics.window
-scoring-engine-1  | 2026-11-25 23:13:18,872 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:13:18,872 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:13:18,872 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:13:18,989 kafka.cluster Coordinator for group/scoring-engine is BrokerMetadata(nodeId='coordinator-1', host='kafka', port=9092, rack=None)
-scoring-engine-1  | 2026-11-25 23:13:18,989 kafka.coordinator Discovered coordinator coordinator-1 for group scoring-engine
-scoring-engine-1  | 2026-11-25 23:13:18,990 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:13:18,990 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:13:19,110 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=3) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=1) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=2) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:19,111 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:19,871 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
-scoring-engine-1  | 2026-11-25 23:13:19,871 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=3) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=1) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=2) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:20,130 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
-scoring-engine-1  | 2026-11-25 23:13:50,121 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:14:20,125 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:14:50,128 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:15:20,610 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:15:51,098 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:16:21,577 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:16:52,040 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:17:22,512 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:17:52,992 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:18:18,761 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:18:18,761 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:18:18,761 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:18:23,449 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:18:53,941 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:19:24,399 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:19:54,861 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:20:25,336 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:20:55,796 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:21:26,291 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:21:56,773 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:22:27,264 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:22:57,734 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:23:28,204 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:23:58,686 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:24:29,155 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:24:59,621 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:25:30,099 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:26:00,571 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:26:31,053 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:27:01,518 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:27:32,516 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:28:02,539 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:28:33,022 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:29:03,526 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:29:34,022 scoring-engine stats {'ok': 0, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=-1 open_windows=0
-scoring-engine-1  | 2026-11-25 23:30:04,101 scoring-engine stats {'ok': 109, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=1795649435000 open_windows=8
-scoring-engine-1  | 2026-11-25 23:30:34,152 scoring-engine stats {'ok': 2016, 'late': 5, 'dup': 6, 'ride_applied': 3, 'ride_ignored': 0} watermark=1795649555000 open_windows=16
-scoring-engine-1  | 2026-11-25 23:31:04,219 scoring-engine stats {'ok': 3931, 'late': 17, 'dup': 7, 'ride_applied': 9, 'ride_ignored': 1} watermark=1795649675000 open_windows=16
-scoring-engine-1  | 2026-11-25 23:31:34,230 scoring-engine stats {'ok': 5750, 'late': 31, 'dup': 11, 'ride_applied': 16, 'ride_ignored': 1} watermark=1795649795000 open_windows=16
-scoring-engine-1  | 2026-11-25 23:32:04,344 scoring-engine stats {'ok': 7673, 'late': 38, 'dup': 14, 'ride_applied': 21, 'ride_ignored': 3} watermark=1795649915000 open_windows=16
-scoring-engine-1  | 2026-11-25 23:32:34,608 scoring-engine stats {'ok': 9458, 'late': 47, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650029500 open_windows=8
-scoring-engine-1  | 2026-11-25 23:33:05,021 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:33:35,464 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:34:05,468 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:34:35,935 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:35:06,385 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:35:36,877 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:36:07,327 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:36:37,792 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:37:07,874 scoring-engine stats {'ok': 9458, 'late': 60, 'dup': 1829, 'ride_applied': 26, 'ride_ignored': 6} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:37:37,875 scoring-engine stats {'ok': 9458, 'late': 446, 'dup': 3362, 'ride_applied': 26, 'ride_ignored': 14} watermark=1795650130000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:38:07,998 scoring-engine stats {'ok': 10712, 'late': 1033, 'dup': 3367, 'ride_applied': 26, 'ride_ignored': 20} watermark=1795650170000 open_windows=8
-scoring-engine-1  | 2026-11-25 23:38:37,999 scoring-engine stats {'ok': 12628, 'late': 1040, 'dup': 3371, 'ride_applied': 26, 'ride_ignored': 25} watermark=1795650290000 open_windows=8
-scoring-engine-1  | 2026-11-25 23:39:08,137 scoring-engine stats {'ok': 14544, 'late': 1048, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650410000 open_windows=8
-scoring-engine-1  | 2026-11-25 23:39:38,513 scoring-engine stats {'ok': 14625, 'late': 1054, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650520000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:40:08,963 scoring-engine stats {'ok': 14625, 'late': 1054, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650520000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:40:39,420 scoring-engine stats {'ok': 14625, 'late': 1054, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650520000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:41:09,867 scoring-engine stats {'ok': 14625, 'late': 1054, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650520000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:41:40,304 scoring-engine stats {'ok': 14625, 'late': 1054, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650520000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:42:10,760 scoring-engine stats {'ok': 14625, 'late': 1054, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650520000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:42:41,217 scoring-engine stats {'ok': 14625, 'late': 1054, 'dup': 3375, 'ride_applied': 26, 'ride_ignored': 34} watermark=1795650520000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:43:09,021 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: Socket EVENT_READ without in-flight-requests
-scoring-engine-1  | 2026-11-25 23:43:09,033 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: Socket EVENT_READ without in-flight-requests
-scoring-engine-1  | 2026-11-25 23:43:09,028 kafka.client Node coordinator-1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,035 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,037 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: Socket EVENT_READ without in-flight-requests
-scoring-engine-1  | 2026-11-25 23:43:09,040 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,044 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,044 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,045 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,045 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,077 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,077 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,077 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,077 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,121 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,121 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,121 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,121 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,193 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,193 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,193 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,193 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,345 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,345 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,345 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,346 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,385 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,386 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,386 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,386 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,738 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,738 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,738 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,738 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:09,805 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:09,805 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:09,805 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:09,805 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:13,466 kafka.conn DNS lookup failed for kafka:9092, exception was [Errno -2] Name or service not known. Is your advertised.listeners (called advertised.host.name before Kafka 9) correct and resolvable?
-scoring-engine-1  | 2026-11-25 23:43:13,466 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: DNS lookup failed for kafka:9092 (0)
-scoring-engine-1  | 2026-11-25 23:43:13,466 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: DNS failure
-scoring-engine-1  | 2026-11-25 23:43:13,468 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:13,468 kafka.conn DNS lookup failed for kafka:9092, exception was [Errno -2] Name or service not known. Is your advertised.listeners (called advertised.host.name before Kafka 9) correct and resolvable?
-scoring-engine-1  | 2026-11-25 23:43:13,468 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: DNS lookup failed for kafka:9092 (0)
-scoring-engine-1  | 2026-11-25 23:43:13,469 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: DNS failure
-scoring-engine-1  | 2026-11-25 23:43:13,469 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:15,791 kafka.conn DNS lookup failed for kafka:9092, exception was [Errno -2] Name or service not known. Is your advertised.listeners (called advertised.host.name before Kafka 9) correct and resolvable?
-scoring-engine-1  | 2026-11-25 23:43:15,792 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: DNS lookup failed for kafka:9092 (0)
-scoring-engine-1  | 2026-11-25 23:43:15,792 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: DNS failure
-scoring-engine-1  | 2026-11-25 23:43:15,792 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:15,796 kafka.conn DNS lookup failed for kafka:9092, exception was [Errno -2] Name or service not known. Is your advertised.listeners (called advertised.host.name before Kafka 9) correct and resolvable?
-scoring-engine-1  | 2026-11-25 23:43:15,796 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: DNS lookup failed for kafka:9092 (0)
-scoring-engine-1  | 2026-11-25 23:43:15,796 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: DNS failure
-scoring-engine-1  | 2026-11-25 23:43:15,796 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:17,087 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:17,087 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:17,087 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:17,087 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:18,551 kafka.conn DNS lookup failed for kafka:9092, exception was [Errno -2] Name or service not known. Is your advertised.listeners (called advertised.host.name before Kafka 9) correct and resolvable?
-scoring-engine-1  | 2026-11-25 23:43:18,551 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: DNS lookup failed for kafka:9092 (0)
-scoring-engine-1  | 2026-11-25 23:43:18,551 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: DNS failure
-scoring-engine-1  | 2026-11-25 23:43:18,551 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:22,631 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:22,631 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:22,631 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:22,631 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:23,645 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:23,645 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:23,645 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:23,645 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:33,690 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:33,690 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Connect attempt returned error 111. Disconnecting.
-scoring-engine-1  | 2026-11-25 23:43:33,690 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
-scoring-engine-1  | 2026-11-25 23:43:33,691 kafka.client Node 1 connection failed -- refreshing metadata
-scoring-engine-1  | 2026-11-25 23:43:38,897 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:43:38,955 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:43:38,959 kafka.cluster Topic nazare.heat.control not found in cluster metadata
-scoring-engine-1  | Traceback (most recent call last):
-scoring-engine-1  |   File "/app/main.py", line 171, in <module>
-scoring-engine-1  |     sys.exit(main())
-scoring-engine-1  |              ^^^^^^
-scoring-engine-1  |   File "/app/main.py", line 152, in main
-scoring-engine-1  |     ends = consumer.end_offsets(clock)
-scoring-engine-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-scoring-engine-1  |   File "/usr/local/lib/python3.11/site-packages/kafka/consumer/group.py", line 1133, in end_offsets
-scoring-engine-1  |     offsets = self._fetcher.end_offsets(
-scoring-engine-1  |               ^^^^^^^^^^^^^^^^^^^^^^^^^^
-scoring-engine-1  |   File "/usr/local/lib/python3.11/site-packages/kafka/consumer/fetcher.py", line 285, in end_offsets
-scoring-engine-1  |     return self.beginning_or_end_offset(
-scoring-engine-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-scoring-engine-1  |   File "/usr/local/lib/python3.11/site-packages/kafka/consumer/fetcher.py", line 292, in beginning_or_end_offset
-scoring-engine-1  |     offsets[tp] = offsets[tp].offset
-scoring-engine-1  |                   ~~~~~~~^^^^
-scoring-engine-1  | KeyError: TopicPartition(topic='nazare.athlete.telemetry', partition=1)
-scoring-engine-1  | 2026-11-25 23:46:56,659 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:46:56,661 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:46:56,661 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:46:56,664 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:46:56,667 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:46:56,667 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:46:56,669 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:46:56,671 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:46:56,672 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:46:56,677 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:46:56,678 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:46:56,678 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:46:56,780 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:56,780 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:46:56,780 scoring-engine restored 0 closed windows from nazare.metrics.window
-scoring-engine-1  | 2026-11-25 23:46:56,783 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:46:56,784 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:46:56,784 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:46:56,885 kafka.cluster Coordinator for group/scoring-engine is BrokerMetadata(nodeId='coordinator-1', host='kafka', port=9092, rack=None)
-scoring-engine-1  | 2026-11-25 23:46:56,886 kafka.coordinator Discovered coordinator coordinator-1 for group scoring-engine
-scoring-engine-1  | 2026-11-25 23:46:56,886 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:46:56,887 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:46:56,990 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:56,990 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:56,990 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:56,990 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:57,022 scoring-engine started: telemetry=1 buoy=1 ride=1 control=1 partitions
-scoring-engine-1  | 2026-11-25 23:46:57,022 scoring-engine started: telemetry=1 buoy=1 ride=1 control=1 partitions
-scoring-engine-1  | 2026-11-25 23:46:57,024 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:57,024 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:57,024 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:57,024 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:46:57,327 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:46:57,327 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:46:57,328 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:47:27,426 scoring-engine stats {'ok': 9495, 'late': 15, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650970000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:47:57,434 scoring-engine stats {'ok': 9495, 'late': 15, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650970000 open_windows=0
-scoring-engine-1  | 2026-11-25 23:48:04,038 scoring-engine stopping; stats {'ok': 9495, 'late': 15, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4}
-scoring-engine-1  | 2026-11-25 23:48:04,038 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:48:04,039 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:48:04,039 kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 9223372036.0 secs timeout.
-scoring-engine-1  | 2026-11-25 23:48:04,039 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:48:54,397 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:48:54,400 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:48:54,400 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:48:54,403 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:48:54,404 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:48:54,404 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:48:54,406 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:48:54,408 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.19.0.2', 9092)]>: Broker version identified as 2.6
-scoring-engine-1  | 2026-11-25 23:48:54,408 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:48:54,413 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:48:54,413 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:48:54,413 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:48:54,517 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:48:54,525 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:48:54,525 scoring-engine restored 160 closed windows from nazare.metrics.window
-scoring-engine-1  | 2026-11-25 23:48:54,528 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:48:54,528 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:48:54,528 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:48:54,630 kafka.cluster Coordinator for group/scoring-engine is BrokerMetadata(nodeId='coordinator-1', host='kafka', port=9092, rack=None)
-scoring-engine-1  | 2026-11-25 23:48:54,630 kafka.coordinator Discovered coordinator coordinator-1 for group scoring-engine
-scoring-engine-1  | 2026-11-25 23:48:54,630 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:48:54,631 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:48:54,733 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:48:54,734 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:48:54,747 scoring-engine started: telemetry=1 buoy=1 ride=1 control=1 partitions
-scoring-engine-1  | 2026-11-25 23:48:54,747 scoring-engine started: telemetry=1 buoy=1 ride=1 control=1 partitions
-scoring-engine-1  | 2026-11-25 23:48:54,749 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:48:54,749 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:48:54,749 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:48:54,749 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
-scoring-engine-1  | 2026-11-25 23:48:54,989 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.19.0.2', 9092)]>: connecting to kafka:9092 [('172.19.0.2', 9092) IPv4]
-scoring-engine-1  | 2026-11-25 23:48:54,989 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Connection complete.
-scoring-engine-1  | 2026-11-25 23:48:54,989 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.19.0.2', 9092)]>: Closing connection. 
-scoring-engine-1  | 2026-11-25 23:49:25,115 scoring-engine stats {'ok': 0, 'late': 15, 'dup': 9512, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650869500 open_windows=0
-scoring-engine-1  | 2026-11-25 23:49:55,624 scoring-engine stats {'ok': 0, 'late': 15, 'dup': 9512, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650869500 open_windows=0
-scoring-engine-1  | 2026-11-25 23:50:26,128 scoring-engine stats {'ok': 0, 'late': 15, 'dup': 9512, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650869500 open_windows=0
-scoring-engine-1  | 2026-11-25 23:50:56,131 scoring-engine stats {'ok': 0, 'late': 15, 'dup': 9512, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650869500 open_windows=0
-scoring-engine-1  | 2026-11-25 23:51:26,632 scoring-engine stats {'ok': 0, 'late': 15, 'dup': 9512, 'ride_applied': 26, 'ride_ignored': 4} watermark=1795650869500 open_windows=0
+scoring-engine-1  | 2026-12-05 18:56:04,419 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 18:56:04,423 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.21.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-12-05 18:56:04,423 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 18:56:04,426 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 18:56:04,429 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.21.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-12-05 18:56:04,429 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 18:56:04,431 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 18:56:04,434 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.21.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-12-05 18:56:04,434 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 18:56:04,442 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 18:56:04,442 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 18:56:04,443 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 18:56:04,546 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,547 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 18:56:04,547 scoring-engine restored 0 closed windows from nazare.metrics.window
+scoring-engine-1  | 2026-12-05 18:56:04,552 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 18:56:04,553 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 18:56:04,553 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 18:56:04,656 kafka.cluster Coordinator for group/scoring-engine is BrokerMetadata(nodeId='coordinator-1', host='kafka', port=9092, rack=None)
+scoring-engine-1  | 2026-12-05 18:56:04,657 kafka.coordinator Discovered coordinator coordinator-1 for group scoring-engine
+scoring-engine-1  | 2026-12-05 18:56:04,658 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 18:56:04,658 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=3) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=1) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=2) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:04,763 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,551 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+scoring-engine-1  | 2026-12-05 18:56:05,552 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+scoring-engine-1  | 2026-12-05 18:56:05,783 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,784 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=3) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,784 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=1) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,784 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=2) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,784 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,784 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,784 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:05,784 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
+scoring-engine-1  | 2026-12-05 18:56:35,861 scoring-engine stats {'ok': 390, 'late': 0, 'dup': 0, 'ride_applied': 0, 'ride_ignored': 0} watermark=1796497010000 open_windows=8 sources={('telemetry', 0): 1796497014000, ('telemetry', 1): 1796497014000, ('telemetry', 2): 1796497014000, ('telemetry', 3): 1796497014000, ('buoy', 0): 1796497010000} idle_sources=[]
+scoring-engine-1  | 2026-12-05 18:56:42,352 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 18:56:42,353 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 18:56:42,353 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 18:57:05,950 scoring-engine stats {'ok': 2302, 'late': 5, 'dup': 6, 'ride_applied': 7, 'ride_ignored': 0} watermark=1796497130000 open_windows=8 sources={('telemetry', 0): 1796497134500, ('telemetry', 1): 1796497134500, ('telemetry', 2): 1796497134500, ('telemetry', 3): 1796497134500, ('buoy', 0): 1796497130000} idle_sources=[]
+scoring-engine-1  | 2026-12-05 18:57:35,982 scoring-engine stats {'ok': 4207, 'late': 18, 'dup': 9, 'ride_applied': 9, 'ride_ignored': 1} watermark=1796497250000 open_windows=8 sources={('telemetry', 0): 1796497254500, ('telemetry', 1): 1796497254500, ('telemetry', 2): 1796497254500, ('telemetry', 3): 1796497254500, ('buoy', 0): 1796497250000} idle_sources=[]
+scoring-engine-1  | 2026-12-05 18:58:06,106 scoring-engine stats {'ok': 6042, 'late': 34, 'dup': 11, 'ride_applied': 17, 'ride_ignored': 1} watermark=1796497375000 open_windows=8 sources={('telemetry', 0): 1796497375000, ('telemetry', 1): 1796497375000, ('telemetry', 2): 1796497375000, ('telemetry', 3): 1796497375000, ('buoy', 0): 1796497375000} idle_sources=[]
+scoring-engine-1  | 2026-12-05 18:58:36,106 scoring-engine stats {'ok': 7953, 'late': 38, 'dup': 14, 'ride_applied': 21, 'ride_ignored': 3} watermark=1796497495000 open_windows=8 sources={('telemetry', 0): 1796497495000, ('telemetry', 1): 1796497495000, ('telemetry', 2): 1796497495000, ('telemetry', 3): 1796497495000, ('buoy', 0): 1796497495000} idle_sources=[]
+scoring-engine-1  | 2026-12-05 18:59:06,615 scoring-engine stats {'ok': 9458, 'late': 47, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1796497615000 open_windows=0 sources={('telemetry', 0): 1796497589500, ('telemetry', 1): 1796497589500, ('telemetry', 2): 1796497589500, ('telemetry', 3): 1796497589500, ('buoy', 0): 1796497615000} idle_sources=[('telemetry', 0), ('telemetry', 1), ('telemetry', 2), ('telemetry', 3)]
+scoring-engine-1  | 2026-12-05 18:59:37,012 scoring-engine stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4} watermark=1796497690000 open_windows=0 sources={('telemetry', 0): 1796497589500, ('telemetry', 1): 1796497589500, ('telemetry', 2): 1796497589500, ('telemetry', 3): 1796497589500, ('buoy', 0): 1796497690000} idle_sources=[('buoy', 0), ('telemetry', 0), ('telemetry', 1), ('telemetry', 2), ('telemetry', 3)]
+scoring-engine-1  | 2026-12-05 19:00:02,428 scoring-engine stopping; stats {'ok': 9458, 'late': 52, 'dup': 17, 'ride_applied': 26, 'ride_ignored': 4}
+scoring-engine-1  | 2026-12-05 19:00:02,428 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 19:00:02,428 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 19:00:02,428 kafka.producer.kafka <KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 9223372036.0 secs timeout.
+scoring-engine-1  | 2026-12-05 19:00:02,428 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 19:00:20,069 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 19:00:20,071 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.21.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-12-05 19:00:20,071 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 19:00:20,073 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 19:00:20,074 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.21.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-12-05 19:00:20,074 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 19:00:20,075 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 19:00:20,077 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <checking_api_versions_recv> [IPv4 ('172.21.0.2', 9092)]>: Broker version identified as 2.6
+scoring-engine-1  | 2026-12-05 19:00:20,077 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 19:00:20,079 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 19:00:20,079 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 19:00:20,079 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 19:00:20,182 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.metrics.window', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,188 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 19:00:20,189 scoring-engine restored 160 closed windows from nazare.metrics.window
+scoring-engine-1  | 2026-12-05 19:00:20,192 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 19:00:20,193 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 19:00:20,193 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 19:00:20,294 kafka.cluster Coordinator for group/scoring-engine is BrokerMetadata(nodeId='coordinator-1', host='kafka', port=9092, rack=None)
+scoring-engine-1  | 2026-12-05 19:00:20,294 kafka.coordinator Discovered coordinator coordinator-1 for group scoring-engine
+scoring-engine-1  | 2026-12-05 19:00:20,295 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 19:00:20,296 kafka.conn <BrokerConnection client_id=kafka-python-2.3.1, node_id=coordinator-1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 19:00:20,401 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,401 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,401 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,434 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+scoring-engine-1  | 2026-12-05 19:00:20,434 scoring-engine started: telemetry=4 buoy=1 ride=2 control=1 partitions
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.heat.control', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=3) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=1) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=2) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.athlete.telemetry', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.buoy.conditions', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=0) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:20,436 kafka.consumer.fetcher Resetting offset for partition TopicPartition(topic='nazare.ride.events', partition=1) to offset 0.
+scoring-engine-1  | 2026-12-05 19:00:21,245 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connecting> [IPv4 ('172.21.0.2', 9092)]>: connecting to kafka:9092 [('172.21.0.2', 9092) IPv4]
+scoring-engine-1  | 2026-12-05 19:00:21,245 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Connection complete.
+scoring-engine-1  | 2026-12-05 19:00:21,246 kafka.conn <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=kafka:9092 <connected> [IPv4 ('172.21.0.2', 9092)]>: Closing connection. 
+scoring-engine-1  | 2026-12-05 19:00:50,887 scoring-engine stats {'ok': 0, 'late': 52, 'dup': 9475, 'ride_applied': 26, 'ride_ignored': 4} watermark=1796497690000 open_windows=0 sources={('telemetry', 0): 1796497589500, ('telemetry', 1): 1796497589500, ('telemetry', 2): 1796497589500, ('telemetry', 3): 1796497589500, ('buoy', 0): 1796497690000} idle_sources=[('buoy', 0), ('telemetry', 0), ('telemetry', 1), ('telemetry', 2), ('telemetry', 3)]

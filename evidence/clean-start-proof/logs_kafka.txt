@@ -1,0 +1,918 @@
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:02.55 [0m[38;5;2mINFO [0m ==> 
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:02.55 [0m[38;5;2mINFO [0m ==> [1mWelcome to the Bitnami kafka container[0m
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:02.55 [0m[38;5;2mINFO [0m ==> Subscribe to project updates by watching [1mhttps://github.com/bitnami/containers[0m
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:02.55 [0m[38;5;2mINFO [0m ==> [38;5;3mNOTICE: Starting August 28th, 2025, only a limited subset of images/charts will remain available for free. Backup will be available for some time at the 'Bitnami Legacy' repository. More info at https://github.com/bitnami/containers/issues/83267[0m
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:02.56 [0m[38;5;2mINFO [0m ==> 
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:02.56 [0m[38;5;2mINFO [0m ==> ** Starting Kafka setup **
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:10.50 [0m[38;5;3mWARN [0m ==> Kafka has been configured with a PLAINTEXT listener, this setting is not recommended for production environments.
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:11.92 [0m[38;5;2mINFO [0m ==> Initializing Kafka...
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:14.38 [0m[38;5;2mINFO [0m ==> No injected configuration files found, creating default config files
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:19.48 [0m[38;5;2mINFO [0m ==> Initializing KRaft storage metadata
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:19.48 [0m[38;5;3mWARN [0m ==> KAFKA_CLUSTER_ID not set - If using multiple nodes then you must use the same Cluster ID for each one
+nazare-kafka  | Picked up JAVA_TOOL_OPTIONS: 
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:21.70 [0m[38;5;2mINFO [0m ==> Generated Kafka cluster ID 'vihQsqyyTXKnnuvlzvReEg'
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:23.43 [0m[38;5;2mINFO [0m ==> Formatting storage directories to add metadata...
+nazare-kafka  | 
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:26.00 [0m[38;5;2mINFO [0m ==> ** Kafka setup finished! **
+nazare-kafka  | [38;5;6mkafka [38;5;5m14:23:26.01 [0m[38;5;2mINFO [0m ==> ** Starting Kafka **
+nazare-kafka  | Picked up JAVA_TOOL_OPTIONS: 
+nazare-kafka  | [2026-12-05 14:23:27,107] INFO Registered kafka:type=kafka.Log4jController MBean (kafka.utils.Log4jControllerRegistration$)
+nazare-kafka  | [2026-12-05 14:23:27,764] INFO Registered signal handlers for TERM, INT, HUP (org.apache.kafka.common.utils.LoggingSignalHandler)
+nazare-kafka  | [2026-12-05 14:23:27,773] INFO [ControllerServer id=1] Starting controller (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,392] INFO Updated connection-accept-rate max connection creation rate to 2147483647 (kafka.network.ConnectionQuotas)
+nazare-kafka  | [2026-12-05 14:23:28,441] INFO [SocketServer listenerType=CONTROLLER, nodeId=1] Created data-plane acceptor and processors for endpoint : ListenerName(CONTROLLER) (kafka.network.SocketServer)
+nazare-kafka  | [2026-12-05 14:23:28,449] INFO CONTROLLER: resolved wildcard host to d5ae35af8b37 (org.apache.kafka.metadata.ListenerInfo)
+nazare-kafka  | [2026-12-05 14:23:28,455] INFO authorizerStart completed for endpoint CONTROLLER. Endpoint is now READY. (org.apache.kafka.server.network.EndpointReadyFutures)
+nazare-kafka  | [2026-12-05 14:23:28,457] INFO [SharedServer id=1] Starting SharedServer (kafka.server.SharedServer)
+nazare-kafka  | [2026-12-05 14:23:28,522] INFO [LogLoader partition=__cluster_metadata-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:28,522] INFO [LogLoader partition=__cluster_metadata-0, dir=/bitnami/kafka/data] Reloading from producer snapshot and rebuilding producer state from offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:28,526] INFO [LogLoader partition=__cluster_metadata-0, dir=/bitnami/kafka/data] Producer state recovery took 0ms for snapshot load and 0ms for segment recovery from offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:28,567] INFO Initialized snapshots with IDs SortedSet() from /bitnami/kafka/data/__cluster_metadata-0 (kafka.raft.KafkaMetadataLog$)
+nazare-kafka  | [2026-12-05 14:23:28,584] INFO [raft-expiration-reaper]: Starting (kafka.raft.TimingWheelExpirationService$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:28,600] INFO [RaftManager id=1] Reading KRaft snapshot and log as part of the initialization (org.apache.kafka.raft.KafkaRaftClient)
+nazare-kafka  | [2026-12-05 14:23:28,602] INFO [RaftManager id=1] Starting voters are VoterSet(voters={1=VoterNode(voterKey=ReplicaKey(id=1, directoryId=<undefined>), listeners=Endpoints(endpoints={ListenerName(CONTROLLER)=kafka/172.20.0.2:9093}), supportedKRaftVersion=SupportedVersionRange[min_version:0, max_version:0])}) (org.apache.kafka.raft.KafkaRaftClient)
+nazare-kafka  | [2026-12-05 14:23:28,604] INFO [RaftManager id=1] Starting request manager with static voters: [kafka:9093 (id: 1 rack: null isFenced: false)] (org.apache.kafka.raft.KafkaRaftClient)
+nazare-kafka  | [2026-12-05 14:23:28,611] INFO [RaftManager id=1] Attempting durable transition to UnattachedState(epoch=0, leaderId=OptionalInt.empty, votedKey=Optional.empty, voters=[1], electionTimeoutMs=1638, highWatermark=Optional.empty) from null (org.apache.kafka.raft.QuorumState)
+nazare-kafka  | [2026-12-05 14:23:28,637] INFO [RaftManager id=1] Completed transition to UnattachedState(epoch=0, leaderId=OptionalInt.empty, votedKey=Optional.empty, voters=[1], electionTimeoutMs=1638, highWatermark=Optional.empty) from null (org.apache.kafka.raft.QuorumState)
+nazare-kafka  | [2026-12-05 14:23:28,644] INFO [RaftManager id=1] Completed transition to ProspectiveState(epoch=0, leaderId=OptionalInt.empty, retries=1, votedKey=Optional.empty, epochElection=EpochElection(voterStates={1=VoterState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), state=GRANTED)}), electionTimeoutMs=1657, highWatermark=Optional.empty) from UnattachedState(epoch=0, leaderId=OptionalInt.empty, votedKey=Optional.empty, voters=[1], electionTimeoutMs=1638, highWatermark=Optional.empty) (org.apache.kafka.raft.QuorumState)
+nazare-kafka  | [2026-12-05 14:23:28,646] INFO [RaftManager id=1] Attempting durable transition to CandidateState(localId=1, localDirectoryId=LOfh3NR97kF56bYY50hB1w, epoch=1, retries=1, epochElection=EpochElection(voterStates={1=VoterState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), state=GRANTED)}), highWatermark=Optional.empty, electionTimeoutMs=1879) from ProspectiveState(epoch=0, leaderId=OptionalInt.empty, retries=1, votedKey=Optional.empty, epochElection=EpochElection(voterStates={1=VoterState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), state=GRANTED)}), electionTimeoutMs=1657, highWatermark=Optional.empty) (org.apache.kafka.raft.QuorumState)
+nazare-kafka  | [2026-12-05 14:23:28,671] INFO [RaftManager id=1] Completed transition to CandidateState(localId=1, localDirectoryId=LOfh3NR97kF56bYY50hB1w, epoch=1, retries=1, epochElection=EpochElection(voterStates={1=VoterState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), state=GRANTED)}), highWatermark=Optional.empty, electionTimeoutMs=1879) from ProspectiveState(epoch=0, leaderId=OptionalInt.empty, retries=1, votedKey=Optional.empty, epochElection=EpochElection(voterStates={1=VoterState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), state=GRANTED)}), electionTimeoutMs=1657, highWatermark=Optional.empty) (org.apache.kafka.raft.QuorumState)
+nazare-kafka  | [2026-12-05 14:23:28,678] INFO [RaftManager id=1] Attempting durable transition to Leader(localReplicaKey=ReplicaKey(id=1, directoryId=LOfh3NR97kF56bYY50hB1w), epoch=1, epochStartOffset=0, highWatermark=Optional.empty, voterStates={1=ReplicaState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), endOffset=Optional.empty, lastFetchTimestamp=-1, lastCaughtUpTimestamp=-1, hasAcknowledgedLeader=true)}) from CandidateState(localId=1, localDirectoryId=LOfh3NR97kF56bYY50hB1w, epoch=1, retries=1, epochElection=EpochElection(voterStates={1=VoterState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), state=GRANTED)}), highWatermark=Optional.empty, electionTimeoutMs=1879) (org.apache.kafka.raft.QuorumState)
+nazare-kafka  | [2026-12-05 14:23:28,683] INFO [RaftManager id=1] Completed transition to Leader(localReplicaKey=ReplicaKey(id=1, directoryId=LOfh3NR97kF56bYY50hB1w), epoch=1, epochStartOffset=0, highWatermark=Optional.empty, voterStates={1=ReplicaState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), endOffset=Optional.empty, lastFetchTimestamp=-1, lastCaughtUpTimestamp=-1, hasAcknowledgedLeader=true)}) from CandidateState(localId=1, localDirectoryId=LOfh3NR97kF56bYY50hB1w, epoch=1, retries=1, epochElection=EpochElection(voterStates={1=VoterState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), state=GRANTED)}), highWatermark=Optional.empty, electionTimeoutMs=1879) (org.apache.kafka.raft.QuorumState)
+nazare-kafka  | [2026-12-05 14:23:28,723] INFO [kafka-1-raft-outbound-request-thread]: Starting (org.apache.kafka.raft.KafkaNetworkChannel$SendThread)
+nazare-kafka  | [2026-12-05 14:23:28,723] INFO [kafka-1-raft-io-thread]: Starting (org.apache.kafka.raft.KafkaRaftClientDriver)
+nazare-kafka  | [2026-12-05 14:23:28,753] INFO [MetadataLoader id=1] initializeNewPublishers: the loader is still catching up because we still don't know the high water mark yet. (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,755] INFO [ControllerServer id=1] Waiting for controller quorum voters future (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,756] INFO [ControllerServer id=1] Finished waiting for controller quorum voters future (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,775] INFO [RaftManager id=1] High watermark set to LogOffsetMetadata(offset=1, metadata=Optional[(segmentBaseOffset=0,relativePositionInSegment=91)]) for the first time for epoch 1 based on indexOfHw 0 and voters [ReplicaState(replicaKey=ReplicaKey(id=1, directoryId=<undefined>), endOffset=Optional[LogOffsetMetadata(offset=1, metadata=Optional[(segmentBaseOffset=0,relativePositionInSegment=91)])], lastFetchTimestamp=-1, lastCaughtUpTimestamp=-1, hasAcknowledgedLeader=true)] (org.apache.kafka.raft.LeaderState)
+nazare-kafka  | [2026-12-05 14:23:28,798] INFO [RaftManager id=1] Registered the listener org.apache.kafka.image.loader.MetadataLoader@1584515653 (org.apache.kafka.raft.KafkaRaftClient)
+nazare-kafka  | [2026-12-05 14:23:28,801] INFO [RaftManager id=1] Setting the next offset of org.apache.kafka.image.loader.MetadataLoader@1584515653 to 0 since there are no snapshots (org.apache.kafka.raft.KafkaRaftClient)
+nazare-kafka  | [2026-12-05 14:23:28,805] INFO [MetadataLoader id=1] maybePublishMetadata(LOG_DELTA): The loader is still catching up because we have not loaded a controller record as of offset 0 and high water mark is 1 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,821] INFO [RaftManager id=1] Registered the listener org.apache.kafka.controller.QuorumController$QuorumMetaLogListener@1739672568 (org.apache.kafka.raft.KafkaRaftClient)
+nazare-kafka  | [2026-12-05 14:23:28,821] INFO [RaftManager id=1] Setting the next offset of org.apache.kafka.controller.QuorumController$QuorumMetaLogListener@1739672568 to 0 since there are no snapshots (org.apache.kafka.raft.KafkaRaftClient)
+nazare-kafka  | [2026-12-05 14:23:28,830] INFO [controller-1-ThrottledChannelReaper-Fetch]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,831] INFO [controller-1-ThrottledChannelReaper-Produce]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,834] INFO [controller-1-ThrottledChannelReaper-Request]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,836] INFO [controller-1-ThrottledChannelReaper-ControllerMutation]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,854] INFO [MetadataLoader id=1] initializeNewPublishers: The loader is still catching up because we have not loaded a controller record as of offset 0 and high water mark is 1 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,858] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:28,869] INFO [MetadataLoader id=1] maybePublishMetadata(LOG_DELTA): The loader finished catching up to the current high water mark of 6 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,873] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing SnapshotGenerator with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,887] INFO [ControllerServer id=1] Waiting for the controller metadata publishers to be installed (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,887] INFO [ControllerServer id=1] Finished waiting for the controller metadata publishers to be installed (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,888] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing KRaftMetadataCachePublisher with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,888] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing FeaturesPublisher with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,888] INFO [SocketServer listenerType=CONTROLLER, nodeId=1] Enabling request processing. (kafka.network.SocketServer)
+nazare-kafka  | [2026-12-05 14:23:28,892] INFO [ControllerServer id=1] Loaded new metadata Features(metadataVersion=4.0-IV3, finalizedFeatures={group.version=1, transaction.version=2, metadata.version=25}, finalizedFeaturesEpoch=5). (org.apache.kafka.metadata.publisher.FeaturesPublisher)
+nazare-kafka  | [2026-12-05 14:23:28,892] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ControllerRegistrationsPublisher with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,892] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ControllerRegistrationManager with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,894] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing DynamicConfigPublisher controller id=1 with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,894] INFO Awaiting socket connections on 0.0.0.0:9093. (kafka.network.DataPlaneAcceptor)
+nazare-kafka  | [2026-12-05 14:23:28,897] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing DynamicClientQuotaPublisher controller id=1 with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,899] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing DynamicTopicClusterQuotaPublisher controller id=1 with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,899] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ScramPublisher controller id=1 with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,901] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing DelegationTokenPublisher controller id=1 with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,902] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing ControllerMetadataMetricsPublisher with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,903] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing AclPublisher controller id=1 with a snapshot at offset 5 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:28,910] INFO [controller-1-to-controller-registration-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:28,911] INFO [ControllerRegistrationManager id=1 incarnation=fSKdDO3jTV6F62AqhXeE4g] initialized channel manager. (kafka.server.ControllerRegistrationManager)
+nazare-kafka  | [2026-12-05 14:23:28,911] INFO [ControllerServer id=1] Waiting for all of the authorizer futures to be completed (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,911] INFO [ControllerServer id=1] Finished waiting for all of the authorizer futures to be completed (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,911] INFO [ControllerServer id=1] Waiting for all of the SocketServer Acceptors to be started (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,911] INFO [ControllerServer id=1] Finished waiting for all of the SocketServer Acceptors to be started (kafka.server.ControllerServer)
+nazare-kafka  | [2026-12-05 14:23:28,911] INFO [controller-1-to-controller-registration-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null isFenced: false) (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:28,912] INFO [BrokerServer id=1] Transition from SHUTDOWN to STARTING (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:28,913] INFO [BrokerServer id=1] Starting broker (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:28,923] INFO [broker-1-ThrottledChannelReaper-Fetch]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,924] INFO [broker-1-ThrottledChannelReaper-Produce]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,924] INFO [broker-1-ThrottledChannelReaper-Request]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,924] INFO [ControllerRegistrationManager id=1 incarnation=fSKdDO3jTV6F62AqhXeE4g] sendControllerRegistration: attempting to send ControllerRegistrationRequestData(controllerId=1, incarnationId=fSKdDO3jTV6F62AqhXeE4g, zkMigrationReady=false, listeners=[Listener(name='CONTROLLER', host='d5ae35af8b37', port=9093, securityProtocol=0)], features=[Feature(name='group.version', minSupportedVersion=0, maxSupportedVersion=1), Feature(name='transaction.version', minSupportedVersion=0, maxSupportedVersion=2), Feature(name='eligible.leader.replicas.version', minSupportedVersion=0, maxSupportedVersion=1), Feature(name='kraft.version', minSupportedVersion=0, maxSupportedVersion=1), Feature(name='metadata.version', minSupportedVersion=7, maxSupportedVersion=25)]) (kafka.server.ControllerRegistrationManager)
+nazare-kafka  | [2026-12-05 14:23:28,925] INFO [broker-1-ThrottledChannelReaper-ControllerMutation]: Starting (kafka.server.ClientQuotaManager$ThrottledChannelReaper)
+nazare-kafka  | [2026-12-05 14:23:28,964] INFO [BrokerServer id=1] Waiting for controller quorum voters future (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:28,964] INFO [BrokerServer id=1] Finished waiting for controller quorum voters future (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:28,968] INFO [broker-1-to-controller-forwarding-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:28,968] INFO [broker-1-to-controller-forwarding-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null isFenced: false) (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:28,984] INFO [client-metrics-reaper]: Starting (org.apache.kafka.server.util.timer.SystemTimerReaper$Reaper)
+nazare-kafka  | [2026-12-05 14:23:29,007] INFO Updated connection-accept-rate max connection creation rate to 2147483647 (kafka.network.ConnectionQuotas)
+nazare-kafka  | [2026-12-05 14:23:29,014] INFO [SocketServer listenerType=BROKER, nodeId=1] Created data-plane acceptor and processors for endpoint : ListenerName(CLIENT) (kafka.network.SocketServer)
+nazare-kafka  | [2026-12-05 14:23:29,015] INFO Updated connection-accept-rate max connection creation rate to 2147483647 (kafka.network.ConnectionQuotas)
+nazare-kafka  | [2026-12-05 14:23:29,022] INFO [SocketServer listenerType=BROKER, nodeId=1] Created data-plane acceptor and processors for endpoint : ListenerName(EXTERNAL) (kafka.network.SocketServer)
+nazare-kafka  | [2026-12-05 14:23:29,030] INFO [broker-1-to-controller-alter-partition-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:29,031] INFO [broker-1-to-controller-alter-partition-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null isFenced: false) (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:29,043] INFO [broker-1-to-controller-directory-assignments-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:29,045] INFO [broker-1-to-controller-directory-assignments-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null isFenced: false) (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:29,056] INFO [ControllerRegistrationManager id=1 incarnation=fSKdDO3jTV6F62AqhXeE4g] Our registration has been persisted to the metadata log. (kafka.server.ControllerRegistrationManager)
+nazare-kafka  | [2026-12-05 14:23:29,061] INFO [ControllerRegistrationManager id=1 incarnation=fSKdDO3jTV6F62AqhXeE4g] RegistrationResponseHandler: controller acknowledged ControllerRegistrationRequest. (kafka.server.ControllerRegistrationManager)
+nazare-kafka  | [2026-12-05 14:23:29,071] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:29,073] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:29,074] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:29,076] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:29,078] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:29,080] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:29,106] INFO [BrokerServer id=1] Using no op persister (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,110] INFO [group-coordinator-reaper]: Starting (org.apache.kafka.server.util.timer.SystemTimerReaper$Reaper)
+nazare-kafka  | [2026-12-05 14:23:29,145] INFO [group-coordinator-event-processor-0]: Starting (org.apache.kafka.coordinator.common.runtime.MultiThreadedEventProcessor$EventProcessorThread)
+nazare-kafka  | [2026-12-05 14:23:29,145] INFO [group-coordinator-event-processor-1]: Starting (org.apache.kafka.coordinator.common.runtime.MultiThreadedEventProcessor$EventProcessorThread)
+nazare-kafka  | [2026-12-05 14:23:29,145] INFO [group-coordinator-event-processor-2]: Starting (org.apache.kafka.coordinator.common.runtime.MultiThreadedEventProcessor$EventProcessorThread)
+nazare-kafka  | [2026-12-05 14:23:29,146] INFO [group-coordinator-event-processor-3]: Starting (org.apache.kafka.coordinator.common.runtime.MultiThreadedEventProcessor$EventProcessorThread)
+nazare-kafka  | [2026-12-05 14:23:29,181] INFO Unable to read the broker epoch in /bitnami/kafka/data. (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:29,183] INFO [broker-1-to-controller-heartbeat-channel-manager]: Starting (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:29,184] INFO [broker-1-to-controller-heartbeat-channel-manager]: Recorded new KRaft controller, from now on will use node kafka:9093 (id: 1 rack: null isFenced: false) (kafka.server.NodeToControllerRequestThread)
+nazare-kafka  | [2026-12-05 14:23:29,186] INFO [BrokerLifecycleManager id=1] Incarnation JQR8-aXdRKCi5yPXj22XRg of broker 1 in cluster vihQsqyyTXKnnuvlzvReEg is now STARTING. (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 14:23:29,208] INFO [share-group-lock-timeout-reaper]: Starting (org.apache.kafka.server.util.timer.SystemTimerReaper$Reaper)
+nazare-kafka  | [2026-12-05 14:23:29,228] INFO [ExpirationReaper-0-null]: Starting (org.apache.kafka.server.purgatory.DelayedOperationPurgatory$ExpiredOperationReaper)
+nazare-kafka  | [2026-12-05 14:23:29,243] INFO [BrokerLifecycleManager id=1] Successfully registered broker 1 with broker epoch 7 (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 14:23:29,254] INFO [BrokerLifecycleManager id=1] The broker has caught up. Transitioning from STARTING to RECOVERY. (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 14:23:29,260] INFO [BrokerServer id=1] Waiting for the broker metadata publishers to be installed (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,260] INFO [BrokerServer id=1] Finished waiting for the broker metadata publishers to be installed (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,261] INFO [BrokerServer id=1] Waiting for the controller to acknowledge that we are caught up (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,261] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing MetadataVersionPublisher(id=1) with a snapshot at offset 7 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:29,261] INFO [BrokerServer id=1] Finished waiting for the controller to acknowledge that we are caught up (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,261] INFO [BrokerServer id=1] Waiting for the initial broker metadata update to be published (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,261] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing BrokerMetadataPublisher with a snapshot at offset 7 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:29,263] INFO [BrokerMetadataPublisher id=1] Publishing initial metadata at offset OffsetAndEpoch(offset=7, epoch=1) with metadata.version Optional[4.0-IV3]. (kafka.server.metadata.BrokerMetadataPublisher)
+nazare-kafka  | [2026-12-05 14:23:29,265] INFO Loading logs from log dirs ArrayBuffer(/bitnami/kafka/data) (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:29,269] INFO [BrokerLifecycleManager id=1] The broker is in RECOVERY. (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 14:23:29,270] INFO No logs found to be loaded in /bitnami/kafka/data (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:29,282] INFO Loaded 0 logs in 13ms (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:29,284] INFO Starting log cleanup with a period of 300000 ms. (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:29,286] INFO Starting log flusher with a default period of 9223372036854775807 ms. (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:29,776] INFO [kafka-log-cleaner-thread-0]: Starting (kafka.log.LogCleaner$CleanerThread)
+nazare-kafka  | [2026-12-05 14:23:29,780] INFO [LogDirFailureHandler]: Starting (kafka.server.ReplicaManager$LogDirFailureHandler)
+nazare-kafka  | [2026-12-05 14:23:29,781] INFO [AddPartitionsToTxnSenderThread-1]: Starting (kafka.server.AddPartitionsToTxnManager)
+nazare-kafka  | [2026-12-05 14:23:29,782] INFO [GroupCoordinator id=1] Starting up. (org.apache.kafka.coordinator.group.GroupCoordinatorService)
+nazare-kafka  | [2026-12-05 14:23:29,784] INFO [GroupCoordinator id=1] Startup complete. (org.apache.kafka.coordinator.group.GroupCoordinatorService)
+nazare-kafka  | [2026-12-05 14:23:29,785] INFO [TransactionCoordinator id=1] Starting up. (kafka.coordinator.transaction.TransactionCoordinator)
+nazare-kafka  | [2026-12-05 14:23:29,788] INFO [TransactionCoordinator id=1] Startup complete. (kafka.coordinator.transaction.TransactionCoordinator)
+nazare-kafka  | [2026-12-05 14:23:29,789] INFO [TxnMarkerSenderThread-1]: Starting (kafka.coordinator.transaction.TransactionMarkerChannelManager)
+nazare-kafka  | [2026-12-05 14:23:29,798] INFO [MetadataLoader id=1] InitializeNewPublishers: initializing BrokerRegistrationTracker(id=1) with a snapshot at offset 7 (org.apache.kafka.image.loader.MetadataLoader)
+nazare-kafka  | [2026-12-05 14:23:29,798] INFO [BrokerServer id=1] Finished waiting for the initial broker metadata update to be published (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,800] INFO KafkaConfig values: 
+nazare-kafka  | 	add.partitions.to.txn.retry.backoff.max.ms = 100
+nazare-kafka  | 	add.partitions.to.txn.retry.backoff.ms = 20
+nazare-kafka  | 	advertised.listeners = CLIENT://kafka:9092,EXTERNAL://localhost:9094
+nazare-kafka  | 	alter.config.policy.class.name = null
+nazare-kafka  | 	alter.log.dirs.replication.quota.window.num = 11
+nazare-kafka  | 	alter.log.dirs.replication.quota.window.size.seconds = 1
+nazare-kafka  | 	authorizer.class.name = 
+nazare-kafka  | 	auto.create.topics.enable = true
+nazare-kafka  | 	auto.leader.rebalance.enable = true
+nazare-kafka  | 	background.threads = 10
+nazare-kafka  | 	broker.heartbeat.interval.ms = 2000
+nazare-kafka  | 	broker.id = 1
+nazare-kafka  | 	broker.rack = null
+nazare-kafka  | 	broker.session.timeout.ms = 9000
+nazare-kafka  | 	client.quota.callback.class = null
+nazare-kafka  | 	compression.gzip.level = -1
+nazare-kafka  | 	compression.lz4.level = 9
+nazare-kafka  | 	compression.type = producer
+nazare-kafka  | 	compression.zstd.level = 3
+nazare-kafka  | 	connection.failed.authentication.delay.ms = 100
+nazare-kafka  | 	connections.max.idle.ms = 600000
+nazare-kafka  | 	connections.max.reauth.ms = 0
+nazare-kafka  | 	controlled.shutdown.enable = true
+nazare-kafka  | 	controller.listener.names = CONTROLLER
+nazare-kafka  | 	controller.performance.always.log.threshold.ms = 2000
+nazare-kafka  | 	controller.performance.sample.period.ms = 60000
+nazare-kafka  | 	controller.quorum.append.linger.ms = 25
+nazare-kafka  | 	controller.quorum.bootstrap.servers = []
+nazare-kafka  | 	controller.quorum.election.backoff.max.ms = 1000
+nazare-kafka  | 	controller.quorum.election.timeout.ms = 1000
+nazare-kafka  | 	controller.quorum.fetch.timeout.ms = 2000
+nazare-kafka  | 	controller.quorum.request.timeout.ms = 2000
+nazare-kafka  | 	controller.quorum.retry.backoff.ms = 20
+nazare-kafka  | 	controller.quorum.voters = [1@kafka:9093]
+nazare-kafka  | 	controller.quota.window.num = 11
+nazare-kafka  | 	controller.quota.window.size.seconds = 1
+nazare-kafka  | 	controller.socket.timeout.ms = 30000
+nazare-kafka  | 	create.topic.policy.class.name = null
+nazare-kafka  | 	default.replication.factor = 1
+nazare-kafka  | 	delegation.token.expiry.check.interval.ms = 3600000
+nazare-kafka  | 	delegation.token.expiry.time.ms = 86400000
+nazare-kafka  | 	delegation.token.max.lifetime.ms = 604800000
+nazare-kafka  | 	delegation.token.secret.key = null
+nazare-kafka  | 	delete.records.purgatory.purge.interval.requests = 1
+nazare-kafka  | 	delete.topic.enable = true
+nazare-kafka  | 	early.start.listeners = null
+nazare-kafka  | 	fetch.max.bytes = 57671680
+nazare-kafka  | 	fetch.purgatory.purge.interval.requests = 1000
+nazare-kafka  | 	group.consumer.assignors = [uniform, range]
+nazare-kafka  | 	group.consumer.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.consumer.max.heartbeat.interval.ms = 15000
+nazare-kafka  | 	group.consumer.max.session.timeout.ms = 60000
+nazare-kafka  | 	group.consumer.max.size = 2147483647
+nazare-kafka  | 	group.consumer.migration.policy = bidirectional
+nazare-kafka  | 	group.consumer.min.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.consumer.min.session.timeout.ms = 45000
+nazare-kafka  | 	group.consumer.session.timeout.ms = 45000
+nazare-kafka  | 	group.coordinator.append.linger.ms = 5
+nazare-kafka  | 	group.coordinator.new.enable = true
+nazare-kafka  | 	group.coordinator.rebalance.protocols = [classic, consumer]
+nazare-kafka  | 	group.coordinator.threads = 4
+nazare-kafka  | 	group.initial.rebalance.delay.ms = 0
+nazare-kafka  | 	group.max.session.timeout.ms = 1800000
+nazare-kafka  | 	group.max.size = 2147483647
+nazare-kafka  | 	group.min.session.timeout.ms = 6000
+nazare-kafka  | 	group.share.delivery.count.limit = 5
+nazare-kafka  | 	group.share.enable = false
+nazare-kafka  | 	group.share.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.share.max.groups = 10
+nazare-kafka  | 	group.share.max.heartbeat.interval.ms = 15000
+nazare-kafka  | 	group.share.max.record.lock.duration.ms = 60000
+nazare-kafka  | 	group.share.max.session.timeout.ms = 60000
+nazare-kafka  | 	group.share.max.size = 200
+nazare-kafka  | 	group.share.min.heartbeat.interval.ms = 5000
+nazare-kafka  | 	group.share.min.record.lock.duration.ms = 15000
+nazare-kafka  | 	group.share.min.session.timeout.ms = 45000
+nazare-kafka  | 	group.share.partition.max.record.locks = 200
+nazare-kafka  | 	group.share.persister.class.name = org.apache.kafka.server.share.persister.DefaultStatePersister
+nazare-kafka  | 	group.share.record.lock.duration.ms = 30000
+nazare-kafka  | 	group.share.session.timeout.ms = 45000
+nazare-kafka  | 	initial.broker.registration.timeout.ms = 60000
+nazare-kafka  | 	inter.broker.listener.name = CLIENT
+nazare-kafka  | 	kafka.metrics.polling.interval.secs = 10
+nazare-kafka  | 	kafka.metrics.reporters = []
+nazare-kafka  | 	leader.imbalance.check.interval.seconds = 300
+nazare-kafka  | 	listener.security.protocol.map = CONTROLLER:PLAINTEXT,CLIENT:PLAINTEXT,EXTERNAL:PLAINTEXT
+nazare-kafka  | 	listeners = CLIENT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+nazare-kafka  | 	log.cleaner.backoff.ms = 15000
+nazare-kafka  | 	log.cleaner.dedupe.buffer.size = 134217728
+nazare-kafka  | 	log.cleaner.delete.retention.ms = 86400000
+nazare-kafka  | 	log.cleaner.enable = true
+nazare-kafka  | 	log.cleaner.io.buffer.load.factor = 0.9
+nazare-kafka  | 	log.cleaner.io.buffer.size = 524288
+nazare-kafka  | 	log.cleaner.io.max.bytes.per.second = 1.7976931348623157E308
+nazare-kafka  | 	log.cleaner.max.compaction.lag.ms = 9223372036854775807
+nazare-kafka  | 	log.cleaner.min.cleanable.ratio = 0.5
+nazare-kafka  | 	log.cleaner.min.compaction.lag.ms = 0
+nazare-kafka  | 	log.cleaner.threads = 1
+nazare-kafka  | 	log.cleanup.policy = [delete]
+nazare-kafka  | 	log.dir = /tmp/kafka-logs
+nazare-kafka  | 	log.dir.failure.timeout.ms = 30000
+nazare-kafka  | 	log.dirs = /bitnami/kafka/data
+nazare-kafka  | 	log.flush.interval.messages = 9223372036854775807
+nazare-kafka  | 	log.flush.interval.ms = null
+nazare-kafka  | 	log.flush.offset.checkpoint.interval.ms = 60000
+nazare-kafka  | 	log.flush.scheduler.interval.ms = 9223372036854775807
+nazare-kafka  | 	log.flush.start.offset.checkpoint.interval.ms = 60000
+nazare-kafka  | 	log.index.interval.bytes = 4096
+nazare-kafka  | 	log.index.size.max.bytes = 10485760
+nazare-kafka  | 	log.initial.task.delay.ms = 30000
+nazare-kafka  | 	log.local.retention.bytes = -2
+nazare-kafka  | 	log.local.retention.ms = -2
+nazare-kafka  | 	log.message.timestamp.after.max.ms = 3600000
+nazare-kafka  | 	log.message.timestamp.before.max.ms = 9223372036854775807
+nazare-kafka  | 	log.message.timestamp.type = CreateTime
+nazare-kafka  | 	log.preallocate = false
+nazare-kafka  | 	log.retention.bytes = -1
+nazare-kafka  | 	log.retention.check.interval.ms = 300000
+nazare-kafka  | 	log.retention.hours = 168
+nazare-kafka  | 	log.retention.minutes = null
+nazare-kafka  | 	log.retention.ms = null
+nazare-kafka  | 	log.roll.hours = 168
+nazare-kafka  | 	log.roll.jitter.hours = 0
+nazare-kafka  | 	log.roll.jitter.ms = null
+nazare-kafka  | 	log.roll.ms = null
+nazare-kafka  | 	log.segment.bytes = 1073741824
+nazare-kafka  | 	log.segment.delete.delay.ms = 60000
+nazare-kafka  | 	max.connection.creation.rate = 2147483647
+nazare-kafka  | 	max.connections = 2147483647
+nazare-kafka  | 	max.connections.per.ip = 2147483647
+nazare-kafka  | 	max.connections.per.ip.overrides = 
+nazare-kafka  | 	max.incremental.fetch.session.cache.slots = 1000
+nazare-kafka  | 	max.request.partition.size.limit = 2000
+nazare-kafka  | 	message.max.bytes = 1048588
+nazare-kafka  | 	metadata.log.dir = null
+nazare-kafka  | 	metadata.log.max.record.bytes.between.snapshots = 20971520
+nazare-kafka  | 	metadata.log.max.snapshot.interval.ms = 3600000
+nazare-kafka  | 	metadata.log.segment.bytes = 1073741824
+nazare-kafka  | 	metadata.log.segment.min.bytes = 8388608
+nazare-kafka  | 	metadata.log.segment.ms = 604800000
+nazare-kafka  | 	metadata.max.idle.interval.ms = 500
+nazare-kafka  | 	metadata.max.retention.bytes = 104857600
+nazare-kafka  | 	metadata.max.retention.ms = 604800000
+nazare-kafka  | 	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+nazare-kafka  | 	metrics.num.samples = 2
+nazare-kafka  | 	metrics.recording.level = INFO
+nazare-kafka  | 	metrics.sample.window.ms = 30000
+nazare-kafka  | 	min.insync.replicas = 1
+nazare-kafka  | 	node.id = 1
+nazare-kafka  | 	num.io.threads = 8
+nazare-kafka  | 	num.network.threads = 3
+nazare-kafka  | 	num.partitions = 1
+nazare-kafka  | 	num.recovery.threads.per.data.dir = 1
+nazare-kafka  | 	num.replica.alter.log.dirs.threads = null
+nazare-kafka  | 	num.replica.fetchers = 1
+nazare-kafka  | 	offset.metadata.max.bytes = 4096
+nazare-kafka  | 	offsets.commit.timeout.ms = 5000
+nazare-kafka  | 	offsets.load.buffer.size = 5242880
+nazare-kafka  | 	offsets.retention.check.interval.ms = 600000
+nazare-kafka  | 	offsets.retention.minutes = 10080
+nazare-kafka  | 	offsets.topic.compression.codec = 0
+nazare-kafka  | 	offsets.topic.num.partitions = 50
+nazare-kafka  | 	offsets.topic.replication.factor = 1
+nazare-kafka  | 	offsets.topic.segment.bytes = 104857600
+nazare-kafka  | 	principal.builder.class = class org.apache.kafka.common.security.authenticator.DefaultKafkaPrincipalBuilder
+nazare-kafka  | 	process.roles = [broker, controller]
+nazare-kafka  | 	producer.id.expiration.check.interval.ms = 600000
+nazare-kafka  | 	producer.id.expiration.ms = 86400000
+nazare-kafka  | 	producer.purgatory.purge.interval.requests = 1000
+nazare-kafka  | 	queued.max.request.bytes = -1
+nazare-kafka  | 	queued.max.requests = 500
+nazare-kafka  | 	quota.window.num = 11
+nazare-kafka  | 	quota.window.size.seconds = 1
+nazare-kafka  | 	remote.fetch.max.wait.ms = 500
+nazare-kafka  | 	remote.list.offsets.request.timeout.ms = 30000
+nazare-kafka  | 	remote.log.index.file.cache.total.size.bytes = 1073741824
+nazare-kafka  | 	remote.log.manager.copier.thread.pool.size = 10
+nazare-kafka  | 	remote.log.manager.copy.max.bytes.per.second = 9223372036854775807
+nazare-kafka  | 	remote.log.manager.copy.quota.window.num = 11
+nazare-kafka  | 	remote.log.manager.copy.quota.window.size.seconds = 1
+nazare-kafka  | 	remote.log.manager.expiration.thread.pool.size = 10
+nazare-kafka  | 	remote.log.manager.fetch.max.bytes.per.second = 9223372036854775807
+nazare-kafka  | 	remote.log.manager.fetch.quota.window.num = 11
+nazare-kafka  | 	remote.log.manager.fetch.quota.window.size.seconds = 1
+nazare-kafka  | 	remote.log.manager.task.interval.ms = 30000
+nazare-kafka  | 	remote.log.manager.task.retry.backoff.max.ms = 30000
+nazare-kafka  | 	remote.log.manager.task.retry.backoff.ms = 500
+nazare-kafka  | 	remote.log.manager.task.retry.jitter = 0.2
+nazare-kafka  | 	remote.log.manager.thread.pool.size = 2
+nazare-kafka  | 	remote.log.metadata.custom.metadata.max.bytes = 128
+nazare-kafka  | 	remote.log.metadata.manager.class.name = org.apache.kafka.server.log.remote.metadata.storage.TopicBasedRemoteLogMetadataManager
+nazare-kafka  | 	remote.log.metadata.manager.class.path = null
+nazare-kafka  | 	remote.log.metadata.manager.impl.prefix = rlmm.config.
+nazare-kafka  | 	remote.log.metadata.manager.listener.name = null
+nazare-kafka  | 	remote.log.reader.max.pending.tasks = 100
+nazare-kafka  | 	remote.log.reader.threads = 10
+nazare-kafka  | 	remote.log.storage.manager.class.name = null
+nazare-kafka  | 	remote.log.storage.manager.class.path = null
+nazare-kafka  | 	remote.log.storage.manager.impl.prefix = rsm.config.
+nazare-kafka  | 	remote.log.storage.system.enable = false
+nazare-kafka  | 	replica.fetch.backoff.ms = 1000
+nazare-kafka  | 	replica.fetch.max.bytes = 1048576
+nazare-kafka  | 	replica.fetch.min.bytes = 1
+nazare-kafka  | 	replica.fetch.response.max.bytes = 10485760
+nazare-kafka  | 	replica.fetch.wait.max.ms = 500
+nazare-kafka  | 	replica.high.watermark.checkpoint.interval.ms = 5000
+nazare-kafka  | 	replica.lag.time.max.ms = 30000
+nazare-kafka  | 	replica.selector.class = null
+nazare-kafka  | 	replica.socket.receive.buffer.bytes = 65536
+nazare-kafka  | 	replica.socket.timeout.ms = 30000
+nazare-kafka  | 	replication.quota.window.num = 11
+nazare-kafka  | 	replication.quota.window.size.seconds = 1
+nazare-kafka  | 	request.timeout.ms = 30000
+nazare-kafka  | 	sasl.client.callback.handler.class = null
+nazare-kafka  | 	sasl.enabled.mechanisms = [PLAIN, SCRAM-SHA-256, SCRAM-SHA-512]
+nazare-kafka  | 	sasl.jaas.config = null
+nazare-kafka  | 	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+nazare-kafka  | 	sasl.kerberos.min.time.before.relogin = 60000
+nazare-kafka  | 	sasl.kerberos.principal.to.local.rules = [DEFAULT]
+nazare-kafka  | 	sasl.kerberos.service.name = null
+nazare-kafka  | 	sasl.kerberos.ticket.renew.jitter = 0.05
+nazare-kafka  | 	sasl.kerberos.ticket.renew.window.factor = 0.8
+nazare-kafka  | 	sasl.login.callback.handler.class = null
+nazare-kafka  | 	sasl.login.class = null
+nazare-kafka  | 	sasl.login.connect.timeout.ms = null
+nazare-kafka  | 	sasl.login.read.timeout.ms = null
+nazare-kafka  | 	sasl.login.refresh.buffer.seconds = 300
+nazare-kafka  | 	sasl.login.refresh.min.period.seconds = 60
+nazare-kafka  | 	sasl.login.refresh.window.factor = 0.8
+nazare-kafka  | 	sasl.login.refresh.window.jitter = 0.05
+nazare-kafka  | 	sasl.login.retry.backoff.max.ms = 10000
+nazare-kafka  | 	sasl.login.retry.backoff.ms = 100
+nazare-kafka  | 	sasl.mechanism.controller.protocol = GSSAPI
+nazare-kafka  | 	sasl.mechanism.inter.broker.protocol = GSSAPI
+nazare-kafka  | 	sasl.oauthbearer.clock.skew.seconds = 30
+nazare-kafka  | 	sasl.oauthbearer.expected.audience = null
+nazare-kafka  | 	sasl.oauthbearer.expected.issuer = null
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+nazare-kafka  | 	sasl.oauthbearer.jwks.endpoint.url = null
+nazare-kafka  | 	sasl.oauthbearer.scope.claim.name = scope
+nazare-kafka  | 	sasl.oauthbearer.sub.claim.name = sub
+nazare-kafka  | 	sasl.oauthbearer.token.endpoint.url = null
+nazare-kafka  | 	sasl.server.callback.handler.class = null
+nazare-kafka  | 	sasl.server.max.receive.size = 524288
+nazare-kafka  | 	security.inter.broker.protocol = PLAINTEXT
+nazare-kafka  | 	security.providers = null
+nazare-kafka  | 	server.max.startup.time.ms = 9223372036854775807
+nazare-kafka  | 	share.coordinator.append.linger.ms = 10
+nazare-kafka  | 	share.coordinator.load.buffer.size = 5242880
+nazare-kafka  | 	share.coordinator.snapshot.update.records.per.snapshot = 500
+nazare-kafka  | 	share.coordinator.state.topic.compression.codec = 0
+nazare-kafka  | 	share.coordinator.state.topic.min.isr = 1
+nazare-kafka  | 	share.coordinator.state.topic.num.partitions = 50
+nazare-kafka  | 	share.coordinator.state.topic.prune.interval.ms = 300000
+nazare-kafka  | 	share.coordinator.state.topic.replication.factor = 1
+nazare-kafka  | 	share.coordinator.state.topic.segment.bytes = 104857600
+nazare-kafka  | 	share.coordinator.threads = 1
+nazare-kafka  | 	share.coordinator.write.timeout.ms = 5000
+nazare-kafka  | 	share.fetch.max.fetch.records = 2147483647
+nazare-kafka  | 	share.fetch.purgatory.purge.interval.requests = 1000
+nazare-kafka  | 	socket.connection.setup.timeout.max.ms = 30000
+nazare-kafka  | 	socket.connection.setup.timeout.ms = 10000
+nazare-kafka  | 	socket.listen.backlog.size = 50
+nazare-kafka  | 	socket.receive.buffer.bytes = 102400
+nazare-kafka  | 	socket.request.max.bytes = 104857600
+nazare-kafka  | 	socket.send.buffer.bytes = 102400
+nazare-kafka  | 	ssl.allow.dn.changes = false
+nazare-kafka  | 	ssl.allow.san.changes = false
+nazare-kafka  | 	ssl.cipher.suites = []
+nazare-kafka  | 	ssl.client.auth = none
+nazare-kafka  | 	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+nazare-kafka  | 	ssl.endpoint.identification.algorithm = https
+nazare-kafka  | 	ssl.engine.factory.class = null
+nazare-kafka  | 	ssl.key.password = null
+nazare-kafka  | 	ssl.keymanager.algorithm = SunX509
+nazare-kafka  | 	ssl.keystore.certificate.chain = null
+nazare-kafka  | 	ssl.keystore.key = null
+nazare-kafka  | 	ssl.keystore.location = null
+nazare-kafka  | 	ssl.keystore.password = null
+nazare-kafka  | 	ssl.keystore.type = JKS
+nazare-kafka  | 	ssl.principal.mapping.rules = DEFAULT
+nazare-kafka  | 	ssl.protocol = TLSv1.3
+nazare-kafka  | 	ssl.provider = null
+nazare-kafka  | 	ssl.secure.random.implementation = null
+nazare-kafka  | 	ssl.trustmanager.algorithm = PKIX
+nazare-kafka  | 	ssl.truststore.certificates = null
+nazare-kafka  | 	ssl.truststore.location = null
+nazare-kafka  | 	ssl.truststore.password = null
+nazare-kafka  | 	ssl.truststore.type = JKS
+nazare-kafka  | 	telemetry.max.bytes = 1048576
+nazare-kafka  | 	transaction.abort.timed.out.transaction.cleanup.interval.ms = 10000
+nazare-kafka  | 	transaction.max.timeout.ms = 900000
+nazare-kafka  | 	transaction.partition.verification.enable = true
+nazare-kafka  | 	transaction.remove.expired.transaction.cleanup.interval.ms = 3600000
+nazare-kafka  | 	transaction.state.log.load.buffer.size = 5242880
+nazare-kafka  | 	transaction.state.log.min.isr = 1
+nazare-kafka  | 	transaction.state.log.num.partitions = 50
+nazare-kafka  | 	transaction.state.log.replication.factor = 1
+nazare-kafka  | 	transaction.state.log.segment.bytes = 104857600
+nazare-kafka  | 	transactional.id.expiration.ms = 604800000
+nazare-kafka  | 	unclean.leader.election.enable = false
+nazare-kafka  | 	unclean.leader.election.interval.ms = 300000
+nazare-kafka  | 	unstable.api.versions.enable = false
+nazare-kafka  | 	unstable.feature.versions.enable = false
+nazare-kafka  |  (org.apache.kafka.common.config.AbstractConfig)
+nazare-kafka  | [2026-12-05 14:23:29,806] INFO [BrokerServer id=1] Waiting for the broker to be unfenced (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,843] INFO [BrokerLifecycleManager id=1] The broker has been unfenced. Transitioning from RECOVERY to RUNNING. (kafka.server.BrokerLifecycleManager)
+nazare-kafka  | [2026-12-05 14:23:29,843] INFO [BrokerServer id=1] Finished waiting for the broker to be unfenced (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,844] INFO authorizerStart completed for endpoint CLIENT. Endpoint is now READY. (org.apache.kafka.server.network.EndpointReadyFutures)
+nazare-kafka  | [2026-12-05 14:23:29,844] INFO authorizerStart completed for endpoint EXTERNAL. Endpoint is now READY. (org.apache.kafka.server.network.EndpointReadyFutures)
+nazare-kafka  | [2026-12-05 14:23:29,845] INFO [SocketServer listenerType=BROKER, nodeId=1] Enabling request processing. (kafka.network.SocketServer)
+nazare-kafka  | [2026-12-05 14:23:29,845] INFO Awaiting socket connections on 0.0.0.0:9092. (kafka.network.DataPlaneAcceptor)
+nazare-kafka  | [2026-12-05 14:23:29,847] INFO Awaiting socket connections on 0.0.0.0:9094. (kafka.network.DataPlaneAcceptor)
+nazare-kafka  | [2026-12-05 14:23:29,849] INFO [BrokerServer id=1] Waiting for all of the authorizer futures to be completed (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,850] INFO [BrokerServer id=1] Finished waiting for all of the authorizer futures to be completed (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,850] INFO [BrokerServer id=1] Waiting for all of the SocketServer Acceptors to be started (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,850] INFO [BrokerServer id=1] Finished waiting for all of the SocketServer Acceptors to be started (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,850] INFO [BrokerServer id=1] Transition from STARTING to STARTED (kafka.server.BrokerServer)
+nazare-kafka  | [2026-12-05 14:23:29,851] INFO Kafka version: 4.0.0 (org.apache.kafka.common.utils.AppInfoParser)
+nazare-kafka  | [2026-12-05 14:23:29,852] INFO Kafka commitId: 985bc99521dd22bb (org.apache.kafka.common.utils.AppInfoParser)
+nazare-kafka  | [2026-12-05 14:23:29,852] INFO Kafka startTimeMs: 1796480609850 (org.apache.kafka.common.utils.AppInfoParser)
+nazare-kafka  | [2026-12-05 14:23:29,853] INFO [KafkaRaftServer nodeId=1] Kafka Server started (kafka.server.KafkaRaftServer)
+nazare-kafka  | [2026-12-05 14:23:36,137] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.athlete.telemetry-1, nazare.athlete.telemetry-2, nazare.athlete.telemetry-0, nazare.athlete.telemetry-3) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:36,162] INFO [LogLoader partition=nazare.athlete.telemetry-1, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:36,166] INFO Created log for partition nazare.athlete.telemetry-1 in /bitnami/kafka/data/nazare.athlete.telemetry-1 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:36,168] INFO [Partition nazare.athlete.telemetry-1 broker=1] No checkpointed highwatermark is found for partition nazare.athlete.telemetry-1 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:36,171] INFO [Partition nazare.athlete.telemetry-1 broker=1] Log loaded for partition nazare.athlete.telemetry-1 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:36,191] INFO [LogLoader partition=nazare.athlete.telemetry-2, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:36,192] INFO Created log for partition nazare.athlete.telemetry-2 in /bitnami/kafka/data/nazare.athlete.telemetry-2 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:36,192] INFO [Partition nazare.athlete.telemetry-2 broker=1] No checkpointed highwatermark is found for partition nazare.athlete.telemetry-2 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:36,192] INFO [Partition nazare.athlete.telemetry-2 broker=1] Log loaded for partition nazare.athlete.telemetry-2 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:36,202] INFO [LogLoader partition=nazare.athlete.telemetry-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:36,204] INFO Created log for partition nazare.athlete.telemetry-0 in /bitnami/kafka/data/nazare.athlete.telemetry-0 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:36,204] INFO [Partition nazare.athlete.telemetry-0 broker=1] No checkpointed highwatermark is found for partition nazare.athlete.telemetry-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:36,204] INFO [Partition nazare.athlete.telemetry-0 broker=1] Log loaded for partition nazare.athlete.telemetry-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:36,215] INFO [LogLoader partition=nazare.athlete.telemetry-3, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:36,216] INFO Created log for partition nazare.athlete.telemetry-3 in /bitnami/kafka/data/nazare.athlete.telemetry-3 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:36,216] INFO [Partition nazare.athlete.telemetry-3 broker=1] No checkpointed highwatermark is found for partition nazare.athlete.telemetry-3 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:36,216] INFO [Partition nazare.athlete.telemetry-3 broker=1] Log loaded for partition nazare.athlete.telemetry-3 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:38,817] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.buoy.conditions-0) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:38,823] INFO [LogLoader partition=nazare.buoy.conditions-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:38,825] INFO Created log for partition nazare.buoy.conditions-0 in /bitnami/kafka/data/nazare.buoy.conditions-0 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:38,826] INFO [Partition nazare.buoy.conditions-0 broker=1] No checkpointed highwatermark is found for partition nazare.buoy.conditions-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:38,826] INFO [Partition nazare.buoy.conditions-0 broker=1] Log loaded for partition nazare.buoy.conditions-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:41,310] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.ride.events-0, nazare.ride.events-1) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:41,315] INFO [LogLoader partition=nazare.ride.events-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:41,317] INFO Created log for partition nazare.ride.events-0 in /bitnami/kafka/data/nazare.ride.events-0 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:41,318] INFO [Partition nazare.ride.events-0 broker=1] No checkpointed highwatermark is found for partition nazare.ride.events-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:41,318] INFO [Partition nazare.ride.events-0 broker=1] Log loaded for partition nazare.ride.events-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:41,805] INFO [LogLoader partition=nazare.ride.events-1, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:41,806] INFO Created log for partition nazare.ride.events-1 in /bitnami/kafka/data/nazare.ride.events-1 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:41,806] INFO [Partition nazare.ride.events-1 broker=1] No checkpointed highwatermark is found for partition nazare.ride.events-1 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:41,807] INFO [Partition nazare.ride.events-1 broker=1] Log loaded for partition nazare.ride.events-1 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:42,924] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.heat.control-0) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:42,927] INFO [LogLoader partition=nazare.heat.control-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:42,928] INFO Created log for partition nazare.heat.control-0 in /bitnami/kafka/data/nazare.heat.control-0 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:42,929] INFO [Partition nazare.heat.control-0 broker=1] No checkpointed highwatermark is found for partition nazare.heat.control-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:42,929] INFO [Partition nazare.heat.control-0 broker=1] Log loaded for partition nazare.heat.control-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:44,514] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.platform.metrics-0) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:44,527] INFO [LogLoader partition=nazare.platform.metrics-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:44,532] INFO Created log for partition nazare.platform.metrics-0 in /bitnami/kafka/data/nazare.platform.metrics-0 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:44,533] INFO [Partition nazare.platform.metrics-0 broker=1] No checkpointed highwatermark is found for partition nazare.platform.metrics-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:44,533] INFO [Partition nazare.platform.metrics-0 broker=1] Log loaded for partition nazare.platform.metrics-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:49,921] INFO Sent auto-creation request for Set(__consumer_offsets) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:49,927] INFO Sent auto-creation request for Set(nazare.metrics.window) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:49,930] INFO Sent auto-creation request for Set(nazare.telemetry.late) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:49,934] INFO Sent auto-creation request for Set(nazare.leaderboard) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:49,971] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.metrics.window-3, nazare.metrics.window-2, nazare.metrics.window-1, nazare.metrics.window-0) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:49,975] INFO [LogLoader partition=nazare.metrics.window-3, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:49,976] INFO Created log for partition nazare.metrics.window-3 in /bitnami/kafka/data/nazare.metrics.window-3 with properties {cleanup.policy=compact, min.cleanable.dirty.ratio=0.01, segment.ms=60000} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,001] INFO [Partition nazare.metrics.window-3 broker=1] No checkpointed highwatermark is found for partition nazare.metrics.window-3 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,005] INFO [Partition nazare.metrics.window-3 broker=1] Log loaded for partition nazare.metrics.window-3 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,174] INFO Sent auto-creation request for Set(__consumer_offsets) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,182] INFO Sent auto-creation request for Set(nazare.telemetry.late) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,186] INFO [LogLoader partition=nazare.metrics.window-2, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,187] INFO Created log for partition nazare.metrics.window-2 in /bitnami/kafka/data/nazare.metrics.window-2 with properties {cleanup.policy=compact, min.cleanable.dirty.ratio=0.01, segment.ms=60000} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,187] INFO [Partition nazare.metrics.window-2 broker=1] No checkpointed highwatermark is found for partition nazare.metrics.window-2 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,187] INFO [Partition nazare.metrics.window-2 broker=1] Log loaded for partition nazare.metrics.window-2 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,365] INFO [LogLoader partition=nazare.metrics.window-1, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,367] INFO Created log for partition nazare.metrics.window-1 in /bitnami/kafka/data/nazare.metrics.window-1 with properties {cleanup.policy=compact, min.cleanable.dirty.ratio=0.01, segment.ms=60000} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,367] INFO [Partition nazare.metrics.window-1 broker=1] No checkpointed highwatermark is found for partition nazare.metrics.window-1 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,367] INFO [Partition nazare.metrics.window-1 broker=1] Log loaded for partition nazare.metrics.window-1 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,427] INFO Sent auto-creation request for Set(__consumer_offsets) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,435] INFO Sent auto-creation request for Set(nazare.telemetry.late) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,436] INFO Sent auto-creation request for Set(__consumer_offsets) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,439] INFO Sent auto-creation request for Set(nazare.leaderboard) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,440] INFO [LogLoader partition=nazare.metrics.window-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,442] INFO Created log for partition nazare.metrics.window-0 in /bitnami/kafka/data/nazare.metrics.window-0 with properties {cleanup.policy=compact, min.cleanable.dirty.ratio=0.01, segment.ms=60000} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,442] INFO [Partition nazare.metrics.window-0 broker=1] No checkpointed highwatermark is found for partition nazare.metrics.window-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,442] INFO [Partition nazare.metrics.window-0 broker=1] Log loaded for partition nazare.metrics.window-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,445] INFO Sent auto-creation request for Set(__consumer_offsets) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,458] INFO [DynamicConfigPublisher broker id=1] Updating topic nazare.metrics.window with new configuration : cleanup.policy -> compact,segment.ms -> 60000,min.cleanable.dirty.ratio -> 0.01 (kafka.server.metadata.DynamicConfigPublisher)
+nazare-kafka  | [2026-12-05 14:23:50,467] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(__consumer_offsets-13, __consumer_offsets-46, __consumer_offsets-9, __consumer_offsets-42, __consumer_offsets-21, __consumer_offsets-17, __consumer_offsets-30, __consumer_offsets-26, __consumer_offsets-5, __consumer_offsets-38, __consumer_offsets-1, __consumer_offsets-34, __consumer_offsets-16, __consumer_offsets-45, __consumer_offsets-12, __consumer_offsets-41, __consumer_offsets-24, __consumer_offsets-20, __consumer_offsets-49, __consumer_offsets-0, __consumer_offsets-29, __consumer_offsets-25, __consumer_offsets-8, __consumer_offsets-37, __consumer_offsets-4, __consumer_offsets-33, __consumer_offsets-15, __consumer_offsets-48, __consumer_offsets-11, __consumer_offsets-44, __consumer_offsets-23, __consumer_offsets-19, __consumer_offsets-32, __consumer_offsets-28, __consumer_offsets-7, __consumer_offsets-40, __consumer_offsets-3, __consumer_offsets-36, __consumer_offsets-47, __consumer_offsets-14, __consumer_offsets-43, __consumer_offsets-10, __consumer_offsets-22, __consumer_offsets-18, __consumer_offsets-31, __consumer_offsets-27, __consumer_offsets-39, __consumer_offsets-6, __consumer_offsets-35, __consumer_offsets-2) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:50,472] INFO [LogLoader partition=__consumer_offsets-13, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,474] INFO Created log for partition __consumer_offsets-13 in /bitnami/kafka/data/__consumer_offsets-13 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,475] INFO [Partition __consumer_offsets-13 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-13 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,475] INFO [Partition __consumer_offsets-13 broker=1] Log loaded for partition __consumer_offsets-13 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,496] INFO [LogLoader partition=__consumer_offsets-46, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,498] INFO Created log for partition __consumer_offsets-46 in /bitnami/kafka/data/__consumer_offsets-46 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,499] INFO [Partition __consumer_offsets-46 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-46 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,499] INFO [Partition __consumer_offsets-46 broker=1] Log loaded for partition __consumer_offsets-46 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,508] INFO [LogLoader partition=__consumer_offsets-9, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,509] INFO Created log for partition __consumer_offsets-9 in /bitnami/kafka/data/__consumer_offsets-9 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,509] INFO [Partition __consumer_offsets-9 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-9 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,509] INFO [Partition __consumer_offsets-9 broker=1] Log loaded for partition __consumer_offsets-9 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,517] INFO [LogLoader partition=__consumer_offsets-42, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,518] INFO Created log for partition __consumer_offsets-42 in /bitnami/kafka/data/__consumer_offsets-42 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,518] INFO [Partition __consumer_offsets-42 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-42 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,518] INFO [Partition __consumer_offsets-42 broker=1] Log loaded for partition __consumer_offsets-42 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,538] INFO [LogLoader partition=__consumer_offsets-21, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,539] INFO Created log for partition __consumer_offsets-21 in /bitnami/kafka/data/__consumer_offsets-21 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,539] INFO [Partition __consumer_offsets-21 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-21 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,540] INFO [Partition __consumer_offsets-21 broker=1] Log loaded for partition __consumer_offsets-21 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,553] INFO [LogLoader partition=__consumer_offsets-17, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,555] INFO Created log for partition __consumer_offsets-17 in /bitnami/kafka/data/__consumer_offsets-17 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,555] INFO [Partition __consumer_offsets-17 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-17 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,555] INFO [Partition __consumer_offsets-17 broker=1] Log loaded for partition __consumer_offsets-17 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,565] INFO [LogLoader partition=__consumer_offsets-30, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,566] INFO Created log for partition __consumer_offsets-30 in /bitnami/kafka/data/__consumer_offsets-30 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,566] INFO [Partition __consumer_offsets-30 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-30 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,567] INFO [Partition __consumer_offsets-30 broker=1] Log loaded for partition __consumer_offsets-30 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,581] INFO [LogLoader partition=__consumer_offsets-26, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,582] INFO Created log for partition __consumer_offsets-26 in /bitnami/kafka/data/__consumer_offsets-26 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,582] INFO [Partition __consumer_offsets-26 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-26 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,582] INFO [Partition __consumer_offsets-26 broker=1] Log loaded for partition __consumer_offsets-26 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,591] INFO [LogLoader partition=__consumer_offsets-5, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,592] INFO Created log for partition __consumer_offsets-5 in /bitnami/kafka/data/__consumer_offsets-5 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,592] INFO [Partition __consumer_offsets-5 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-5 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,592] INFO [Partition __consumer_offsets-5 broker=1] Log loaded for partition __consumer_offsets-5 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,612] INFO [LogLoader partition=__consumer_offsets-38, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,614] INFO Created log for partition __consumer_offsets-38 in /bitnami/kafka/data/__consumer_offsets-38 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,614] INFO [Partition __consumer_offsets-38 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-38 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,614] INFO [Partition __consumer_offsets-38 broker=1] Log loaded for partition __consumer_offsets-38 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,624] INFO [LogLoader partition=__consumer_offsets-1, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,625] INFO Created log for partition __consumer_offsets-1 in /bitnami/kafka/data/__consumer_offsets-1 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,625] INFO [Partition __consumer_offsets-1 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-1 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,625] INFO [Partition __consumer_offsets-1 broker=1] Log loaded for partition __consumer_offsets-1 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,641] INFO [LogLoader partition=__consumer_offsets-34, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,642] INFO Created log for partition __consumer_offsets-34 in /bitnami/kafka/data/__consumer_offsets-34 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,643] INFO [Partition __consumer_offsets-34 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-34 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,643] INFO [Partition __consumer_offsets-34 broker=1] Log loaded for partition __consumer_offsets-34 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,661] INFO [LogLoader partition=__consumer_offsets-16, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,662] INFO Created log for partition __consumer_offsets-16 in /bitnami/kafka/data/__consumer_offsets-16 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,662] INFO [Partition __consumer_offsets-16 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-16 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,663] INFO [Partition __consumer_offsets-16 broker=1] Log loaded for partition __consumer_offsets-16 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,676] INFO [LogLoader partition=__consumer_offsets-45, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,677] INFO Created log for partition __consumer_offsets-45 in /bitnami/kafka/data/__consumer_offsets-45 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,677] INFO [Partition __consumer_offsets-45 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-45 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,677] INFO [Partition __consumer_offsets-45 broker=1] Log loaded for partition __consumer_offsets-45 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,689] INFO Sent auto-creation request for Set(nazare.telemetry.late) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,692] INFO Sent auto-creation request for Set(nazare.leaderboard) to the active controller. (kafka.server.DefaultAutoTopicCreationManager)
+nazare-kafka  | [2026-12-05 14:23:50,693] INFO [LogLoader partition=__consumer_offsets-12, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,694] INFO Created log for partition __consumer_offsets-12 in /bitnami/kafka/data/__consumer_offsets-12 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,695] INFO [Partition __consumer_offsets-12 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-12 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,696] INFO [Partition __consumer_offsets-12 broker=1] Log loaded for partition __consumer_offsets-12 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,710] INFO [LogLoader partition=__consumer_offsets-41, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,711] INFO Created log for partition __consumer_offsets-41 in /bitnami/kafka/data/__consumer_offsets-41 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,713] INFO [Partition __consumer_offsets-41 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-41 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,713] INFO [Partition __consumer_offsets-41 broker=1] Log loaded for partition __consumer_offsets-41 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,727] INFO [LogLoader partition=__consumer_offsets-24, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,728] INFO Created log for partition __consumer_offsets-24 in /bitnami/kafka/data/__consumer_offsets-24 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,728] INFO [Partition __consumer_offsets-24 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-24 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,728] INFO [Partition __consumer_offsets-24 broker=1] Log loaded for partition __consumer_offsets-24 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,746] INFO [LogLoader partition=__consumer_offsets-20, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,747] INFO Created log for partition __consumer_offsets-20 in /bitnami/kafka/data/__consumer_offsets-20 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,747] INFO [Partition __consumer_offsets-20 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-20 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,747] INFO [Partition __consumer_offsets-20 broker=1] Log loaded for partition __consumer_offsets-20 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,763] INFO [LogLoader partition=__consumer_offsets-49, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,764] INFO Created log for partition __consumer_offsets-49 in /bitnami/kafka/data/__consumer_offsets-49 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,764] INFO [Partition __consumer_offsets-49 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-49 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,765] INFO [Partition __consumer_offsets-49 broker=1] Log loaded for partition __consumer_offsets-49 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,782] INFO [LogLoader partition=__consumer_offsets-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,783] INFO Created log for partition __consumer_offsets-0 in /bitnami/kafka/data/__consumer_offsets-0 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,783] INFO [Partition __consumer_offsets-0 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,783] INFO [Partition __consumer_offsets-0 broker=1] Log loaded for partition __consumer_offsets-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,793] INFO [LogLoader partition=__consumer_offsets-29, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,794] INFO Created log for partition __consumer_offsets-29 in /bitnami/kafka/data/__consumer_offsets-29 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,795] INFO [Partition __consumer_offsets-29 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-29 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,796] INFO [Partition __consumer_offsets-29 broker=1] Log loaded for partition __consumer_offsets-29 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,807] INFO [LogLoader partition=__consumer_offsets-25, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,808] INFO Created log for partition __consumer_offsets-25 in /bitnami/kafka/data/__consumer_offsets-25 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,808] INFO [Partition __consumer_offsets-25 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-25 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,808] INFO [Partition __consumer_offsets-25 broker=1] Log loaded for partition __consumer_offsets-25 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,822] INFO [LogLoader partition=__consumer_offsets-8, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,823] INFO Created log for partition __consumer_offsets-8 in /bitnami/kafka/data/__consumer_offsets-8 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,823] INFO [Partition __consumer_offsets-8 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-8 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,823] INFO [Partition __consumer_offsets-8 broker=1] Log loaded for partition __consumer_offsets-8 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,833] INFO [LogLoader partition=__consumer_offsets-37, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,834] INFO Created log for partition __consumer_offsets-37 in /bitnami/kafka/data/__consumer_offsets-37 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,834] INFO [Partition __consumer_offsets-37 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-37 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,834] INFO [Partition __consumer_offsets-37 broker=1] Log loaded for partition __consumer_offsets-37 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,846] INFO [LogLoader partition=__consumer_offsets-4, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,847] INFO Created log for partition __consumer_offsets-4 in /bitnami/kafka/data/__consumer_offsets-4 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,847] INFO [Partition __consumer_offsets-4 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-4 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,848] INFO [Partition __consumer_offsets-4 broker=1] Log loaded for partition __consumer_offsets-4 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,861] INFO [LogLoader partition=__consumer_offsets-33, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,862] INFO Created log for partition __consumer_offsets-33 in /bitnami/kafka/data/__consumer_offsets-33 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,862] INFO [Partition __consumer_offsets-33 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-33 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,863] INFO [Partition __consumer_offsets-33 broker=1] Log loaded for partition __consumer_offsets-33 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,882] INFO [LogLoader partition=__consumer_offsets-15, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,883] INFO Created log for partition __consumer_offsets-15 in /bitnami/kafka/data/__consumer_offsets-15 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,883] INFO [Partition __consumer_offsets-15 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-15 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,883] INFO [Partition __consumer_offsets-15 broker=1] Log loaded for partition __consumer_offsets-15 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,934] INFO [LogLoader partition=__consumer_offsets-48, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,937] INFO Created log for partition __consumer_offsets-48 in /bitnami/kafka/data/__consumer_offsets-48 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,937] INFO [Partition __consumer_offsets-48 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-48 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,937] INFO [Partition __consumer_offsets-48 broker=1] Log loaded for partition __consumer_offsets-48 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,975] INFO [LogLoader partition=__consumer_offsets-11, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:50,976] INFO Created log for partition __consumer_offsets-11 in /bitnami/kafka/data/__consumer_offsets-11 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:50,977] INFO [Partition __consumer_offsets-11 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-11 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:50,977] INFO [Partition __consumer_offsets-11 broker=1] Log loaded for partition __consumer_offsets-11 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,039] INFO [LogLoader partition=__consumer_offsets-44, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,039] INFO Created log for partition __consumer_offsets-44 in /bitnami/kafka/data/__consumer_offsets-44 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,040] INFO [Partition __consumer_offsets-44 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-44 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,040] INFO [Partition __consumer_offsets-44 broker=1] Log loaded for partition __consumer_offsets-44 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,069] INFO [LogLoader partition=__consumer_offsets-23, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,070] INFO Created log for partition __consumer_offsets-23 in /bitnami/kafka/data/__consumer_offsets-23 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,070] INFO [Partition __consumer_offsets-23 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-23 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,071] INFO [Partition __consumer_offsets-23 broker=1] Log loaded for partition __consumer_offsets-23 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,113] INFO [LogLoader partition=__consumer_offsets-19, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,114] INFO Created log for partition __consumer_offsets-19 in /bitnami/kafka/data/__consumer_offsets-19 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,114] INFO [Partition __consumer_offsets-19 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-19 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,114] INFO [Partition __consumer_offsets-19 broker=1] Log loaded for partition __consumer_offsets-19 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,199] INFO [LogLoader partition=__consumer_offsets-32, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,200] INFO Created log for partition __consumer_offsets-32 in /bitnami/kafka/data/__consumer_offsets-32 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,200] INFO [Partition __consumer_offsets-32 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-32 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,200] INFO [Partition __consumer_offsets-32 broker=1] Log loaded for partition __consumer_offsets-32 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,226] INFO [LogLoader partition=__consumer_offsets-28, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,227] INFO Created log for partition __consumer_offsets-28 in /bitnami/kafka/data/__consumer_offsets-28 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,228] INFO [Partition __consumer_offsets-28 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-28 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,228] INFO [Partition __consumer_offsets-28 broker=1] Log loaded for partition __consumer_offsets-28 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,239] INFO [LogLoader partition=__consumer_offsets-7, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,240] INFO Created log for partition __consumer_offsets-7 in /bitnami/kafka/data/__consumer_offsets-7 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,240] INFO [Partition __consumer_offsets-7 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-7 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,240] INFO [Partition __consumer_offsets-7 broker=1] Log loaded for partition __consumer_offsets-7 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,269] INFO [LogLoader partition=__consumer_offsets-40, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,270] INFO Created log for partition __consumer_offsets-40 in /bitnami/kafka/data/__consumer_offsets-40 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,271] INFO [Partition __consumer_offsets-40 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-40 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,271] INFO [Partition __consumer_offsets-40 broker=1] Log loaded for partition __consumer_offsets-40 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,299] INFO [LogLoader partition=__consumer_offsets-3, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,301] INFO Created log for partition __consumer_offsets-3 in /bitnami/kafka/data/__consumer_offsets-3 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,301] INFO [Partition __consumer_offsets-3 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-3 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,302] INFO [Partition __consumer_offsets-3 broker=1] Log loaded for partition __consumer_offsets-3 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,343] INFO [LogLoader partition=__consumer_offsets-36, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,344] INFO Created log for partition __consumer_offsets-36 in /bitnami/kafka/data/__consumer_offsets-36 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,344] INFO [Partition __consumer_offsets-36 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-36 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,344] INFO [Partition __consumer_offsets-36 broker=1] Log loaded for partition __consumer_offsets-36 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,389] INFO [LogLoader partition=__consumer_offsets-47, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,390] INFO Created log for partition __consumer_offsets-47 in /bitnami/kafka/data/__consumer_offsets-47 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,390] INFO [Partition __consumer_offsets-47 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-47 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,390] INFO [Partition __consumer_offsets-47 broker=1] Log loaded for partition __consumer_offsets-47 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,417] INFO [LogLoader partition=__consumer_offsets-14, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,418] INFO Created log for partition __consumer_offsets-14 in /bitnami/kafka/data/__consumer_offsets-14 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,418] INFO [Partition __consumer_offsets-14 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-14 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,419] INFO [Partition __consumer_offsets-14 broker=1] Log loaded for partition __consumer_offsets-14 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,428] INFO [LogLoader partition=__consumer_offsets-43, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,429] INFO Created log for partition __consumer_offsets-43 in /bitnami/kafka/data/__consumer_offsets-43 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,429] INFO [Partition __consumer_offsets-43 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-43 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,429] INFO [Partition __consumer_offsets-43 broker=1] Log loaded for partition __consumer_offsets-43 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,455] INFO [LogLoader partition=__consumer_offsets-10, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,455] INFO Created log for partition __consumer_offsets-10 in /bitnami/kafka/data/__consumer_offsets-10 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,456] INFO [Partition __consumer_offsets-10 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-10 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,456] INFO [Partition __consumer_offsets-10 broker=1] Log loaded for partition __consumer_offsets-10 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,465] INFO [LogLoader partition=__consumer_offsets-22, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,466] INFO Created log for partition __consumer_offsets-22 in /bitnami/kafka/data/__consumer_offsets-22 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,466] INFO [Partition __consumer_offsets-22 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-22 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,466] INFO [Partition __consumer_offsets-22 broker=1] Log loaded for partition __consumer_offsets-22 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,492] INFO [LogLoader partition=__consumer_offsets-18, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,492] INFO Created log for partition __consumer_offsets-18 in /bitnami/kafka/data/__consumer_offsets-18 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,492] INFO [Partition __consumer_offsets-18 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-18 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,493] INFO [Partition __consumer_offsets-18 broker=1] Log loaded for partition __consumer_offsets-18 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,523] INFO [LogLoader partition=__consumer_offsets-31, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,524] INFO Created log for partition __consumer_offsets-31 in /bitnami/kafka/data/__consumer_offsets-31 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,524] INFO [Partition __consumer_offsets-31 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-31 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,524] INFO [Partition __consumer_offsets-31 broker=1] Log loaded for partition __consumer_offsets-31 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,549] INFO [LogLoader partition=__consumer_offsets-27, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,550] INFO Created log for partition __consumer_offsets-27 in /bitnami/kafka/data/__consumer_offsets-27 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,550] INFO [Partition __consumer_offsets-27 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-27 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,550] INFO [Partition __consumer_offsets-27 broker=1] Log loaded for partition __consumer_offsets-27 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,582] INFO [LogLoader partition=__consumer_offsets-39, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,583] INFO Created log for partition __consumer_offsets-39 in /bitnami/kafka/data/__consumer_offsets-39 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,583] INFO [Partition __consumer_offsets-39 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-39 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,583] INFO [Partition __consumer_offsets-39 broker=1] Log loaded for partition __consumer_offsets-39 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,596] INFO [LogLoader partition=__consumer_offsets-6, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,596] INFO Created log for partition __consumer_offsets-6 in /bitnami/kafka/data/__consumer_offsets-6 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,596] INFO [Partition __consumer_offsets-6 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-6 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,596] INFO [Partition __consumer_offsets-6 broker=1] Log loaded for partition __consumer_offsets-6 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,623] INFO [LogLoader partition=__consumer_offsets-35, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,624] INFO Created log for partition __consumer_offsets-35 in /bitnami/kafka/data/__consumer_offsets-35 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,624] INFO [Partition __consumer_offsets-35 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-35 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,625] INFO [Partition __consumer_offsets-35 broker=1] Log loaded for partition __consumer_offsets-35 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,660] INFO [LogLoader partition=__consumer_offsets-2, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,660] INFO Created log for partition __consumer_offsets-2 in /bitnami/kafka/data/__consumer_offsets-2 with properties {cleanup.policy=compact, compression.type="producer", segment.bytes=104857600} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,660] INFO [Partition __consumer_offsets-2 broker=1] No checkpointed highwatermark is found for partition __consumer_offsets-2 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,661] INFO [Partition __consumer_offsets-2 broker=1] Log loaded for partition __consumer_offsets-2 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,684] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-13 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,688] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-46 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-9 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-42 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-21 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-17 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-30 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-26 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-5 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,689] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-38 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-1 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-34 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-16 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-45 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-12 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-41 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-24 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-20 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-49 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,690] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-0 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-29 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-25 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-8 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-37 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-4 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-33 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-15 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-48 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-11 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-44 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-23 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-19 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,691] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-32 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-28 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-7 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-40 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-3 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-36 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-47 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-14 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-43 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-10 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,692] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-22 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-18 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-31 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-27 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-39 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-6 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-35 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [GroupCoordinator id=1] Scheduling loading of metadata from __consumer_offsets-2 with epoch 0 (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,693] INFO [DynamicConfigPublisher broker id=1] Updating topic __consumer_offsets with new configuration : compression.type -> producer,cleanup.policy -> compact,segment.bytes -> 104857600 (kafka.server.metadata.DynamicConfigPublisher)
+nazare-kafka  | [2026-12-05 14:23:51,697] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.telemetry.late-0) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:51,700] INFO [LogLoader partition=nazare.telemetry.late-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,700] INFO Created log for partition nazare.telemetry.late-0 in /bitnami/kafka/data/nazare.telemetry.late-0 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,700] INFO [Partition nazare.telemetry.late-0 broker=1] No checkpointed highwatermark is found for partition nazare.telemetry.late-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,701] INFO [Partition nazare.telemetry.late-0 broker=1] Log loaded for partition nazare.telemetry.late-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,715] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-40 with epoch 0 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,715] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-9 with epoch 0 in 3ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,715] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-46 with epoch 0 in 4ms where 4ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,715] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-10 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-11 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-32 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-17 with epoch 0 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-42 with epoch 0 in 4ms where 4ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-29 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-8 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-37 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-45 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-7 with epoch 0 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,716] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-15 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-28 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-44 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-31 with epoch 0 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-0 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-13 with epoch 0 in 4ms where 4ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-6 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-1 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-41 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-47 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-24 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-2 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-43 with epoch 0 in 2ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-18 with epoch 0 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-27 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-3 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-12 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-21 with epoch 0 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-36 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-16 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-34 with epoch 0 in 2ms where 2ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-5 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-33 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,717] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-19 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-14 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-20 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-38 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-4 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-25 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-26 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-30 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-22 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-39 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-23 with epoch 0 in 1ms where 1ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-35 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,718] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-49 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,719] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-48 with epoch 0 in 0ms where 0ms was spent in the scheduler. Loaded 0 records which total to 0 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+nazare-kafka  | [2026-12-05 14:23:51,734] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(nazare.leaderboard-0) (kafka.server.ReplicaFetcherManager)
+nazare-kafka  | [2026-12-05 14:23:51,737] INFO [LogLoader partition=nazare.leaderboard-0, dir=/bitnami/kafka/data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)
+nazare-kafka  | [2026-12-05 14:23:51,738] INFO Created log for partition nazare.leaderboard-0 in /bitnami/kafka/data/nazare.leaderboard-0 with properties {} (kafka.log.LogManager)
+nazare-kafka  | [2026-12-05 14:23:51,738] INFO [Partition nazare.leaderboard-0 broker=1] No checkpointed highwatermark is found for partition nazare.leaderboard-0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:51,738] INFO [Partition nazare.leaderboard-0 broker=1] Log loaded for partition nazare.leaderboard-0 with initial high watermark 0 (kafka.cluster.Partition)
+nazare-kafka  | [2026-12-05 14:23:52,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Dynamic member with unknown member id joins group nazare-ingest-platform-metrics in Empty state. Created a new member id Telegraf-aa1d1281-6102-4cbe-8fa6-f360a5d4d92a and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Dynamic member with unknown member id joins group nazare-ingest-telemetry in Empty state. Created a new member id Telegraf-8b9cadd0-9624-4569-ad54-ccbc4416ad17 and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Dynamic member with unknown member id joins group nazare-ingest-buoy in Empty state. Created a new member id Telegraf-73b883b8-39f2-4b46-a2aa-6ad85d12276e and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,964] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Dynamic member with unknown member id joins group nazare-ingest-ride-score in Empty state. Created a new member id Telegraf-717512bf-4c9b-4381-8163-e0232ead337b and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,974] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Pending dynamic member with id Telegraf-aa1d1281-6102-4cbe-8fa6-f360a5d4d92a joins group nazare-ingest-platform-metrics in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,974] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Pending dynamic member with id Telegraf-717512bf-4c9b-4381-8163-e0232ead337b joins group nazare-ingest-ride-score in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,974] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Pending dynamic member with id Telegraf-73b883b8-39f2-4b46-a2aa-6ad85d12276e joins group nazare-ingest-buoy in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,975] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Dynamic member with unknown member id joins group nazare-ingest-athlete-window in Empty state. Created a new member id Telegraf-66e85c83-150b-42d6-8188-cadd1a15abb3 and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,976] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Pending dynamic member with id Telegraf-8b9cadd0-9624-4569-ad54-ccbc4416ad17 joins group nazare-ingest-telemetry in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,976] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Preparing to rebalance group nazare-ingest-buoy in state PreparingRebalance with old generation 0 (reason: Adding new member Telegraf-73b883b8-39f2-4b46-a2aa-6ad85d12276e with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,976] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Preparing to rebalance group nazare-ingest-telemetry in state PreparingRebalance with old generation 0 (reason: Adding new member Telegraf-8b9cadd0-9624-4569-ad54-ccbc4416ad17 with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,976] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Preparing to rebalance group nazare-ingest-ride-score in state PreparingRebalance with old generation 0 (reason: Adding new member Telegraf-717512bf-4c9b-4381-8163-e0232ead337b with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,976] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Preparing to rebalance group nazare-ingest-platform-metrics in state PreparingRebalance with old generation 0 (reason: Adding new member Telegraf-aa1d1281-6102-4cbe-8fa6-f360a5d4d92a with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,977] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Pending dynamic member with id Telegraf-66e85c83-150b-42d6-8188-cadd1a15abb3 joins group nazare-ingest-athlete-window in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,977] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Preparing to rebalance group nazare-ingest-athlete-window in state PreparingRebalance with old generation 0 (reason: Adding new member Telegraf-66e85c83-150b-42d6-8188-cadd1a15abb3 with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,990] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Stabilized group nazare-ingest-telemetry generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,990] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Stabilized group nazare-ingest-ride-score generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,990] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Stabilized group nazare-ingest-buoy generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:52,990] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Stabilized group nazare-ingest-platform-metrics generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:53,007] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=36] Assignment received from leader Telegraf-8b9cadd0-9624-4569-ad54-ccbc4416ad17 for group nazare-ingest-telemetry for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:53,007] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=34] Assignment received from leader Telegraf-73b883b8-39f2-4b46-a2aa-6ad85d12276e for group nazare-ingest-buoy for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:53,007] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=44] Assignment received from leader Telegraf-aa1d1281-6102-4cbe-8fa6-f360a5d4d92a for group nazare-ingest-platform-metrics for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:53,007] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Assignment received from leader Telegraf-717512bf-4c9b-4381-8163-e0232ead337b for group nazare-ingest-ride-score for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:53,008] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Stabilized group nazare-ingest-athlete-window generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:53,010] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=25] Assignment received from leader Telegraf-66e85c83-150b-42d6-8188-cadd1a15abb3 for group nazare-ingest-athlete-window for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,695] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Dynamic member with unknown member id joins group nazare-ingest-late-event in Empty state. Created a new member id Telegraf-42018e39-e908-4e84-a9ed-85fcb5dcc624 and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,697] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Pending dynamic member with id Telegraf-42018e39-e908-4e84-a9ed-85fcb5dcc624 joins group nazare-ingest-late-event in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,697] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Preparing to rebalance group nazare-ingest-late-event in state PreparingRebalance with old generation 0 (reason: Adding new member Telegraf-42018e39-e908-4e84-a9ed-85fcb5dcc624 with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,697] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Stabilized group nazare-ingest-late-event generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,698] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Dynamic member with unknown member id joins group nazare-ingest-leaderboard in Empty state. Created a new member id Telegraf-4ce7adf1-9c60-4f2d-9c76-ef9ce360397d and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,699] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Pending dynamic member with id Telegraf-4ce7adf1-9c60-4f2d-9c76-ef9ce360397d joins group nazare-ingest-leaderboard in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,699] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Preparing to rebalance group nazare-ingest-leaderboard in state PreparingRebalance with old generation 0 (reason: Adding new member Telegraf-4ce7adf1-9c60-4f2d-9c76-ef9ce360397d with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,700] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=30] Assignment received from leader Telegraf-42018e39-e908-4e84-a9ed-85fcb5dcc624 for group nazare-ingest-late-event for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,700] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Stabilized group nazare-ingest-leaderboard generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:55,702] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=14] Assignment received from leader Telegraf-4ce7adf1-9c60-4f2d-9c76-ef9ce360397d for group nazare-ingest-leaderboard for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)
+nazare-kafka  | [2026-12-05 14:23:57,641] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=4] [GroupId scoring-engine] Creating a simple consumer group via manual offset commit. (org.apache.kafka.coordinator.group.OffsetMetadataManager)
+nazare-kafka  | [2026-12-05 17:48:31,247] INFO [LocalLog partition=nazare.metrics.window-3, dir=/bitnami/kafka/data/nazare.metrics.window-3] Rolled new log segment at offset 1 in 162 ms. (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:48:31,708] INFO [ProducerStateManager partition=nazare.metrics.window-3] Wrote producer snapshot at offset 1 with 0 producer ids in 124 ms. (org.apache.kafka.storage.internals.log.ProducerStateManager)
+nazare-kafka  | [2026-12-05 17:48:31,726] INFO [LocalLog partition=nazare.metrics.window-1, dir=/bitnami/kafka/data/nazare.metrics.window-1] Rolled new log segment at offset 3 in 10 ms. (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:48:31,727] INFO [ProducerStateManager partition=nazare.metrics.window-1] Wrote producer snapshot at offset 3 with 0 producer ids in 1 ms. (org.apache.kafka.storage.internals.log.ProducerStateManager)
+nazare-kafka  | [2026-12-05 17:48:31,857] INFO [LocalLog partition=nazare.metrics.window-2, dir=/bitnami/kafka/data/nazare.metrics.window-2] Rolled new log segment at offset 2 in 11 ms. (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:48:31,860] INFO [ProducerStateManager partition=nazare.metrics.window-2] Wrote producer snapshot at offset 2 with 0 producer ids in 3 ms. (org.apache.kafka.storage.internals.log.ProducerStateManager)
+nazare-kafka  | [2026-12-05 17:48:32,041] INFO [LocalLog partition=nazare.metrics.window-0, dir=/bitnami/kafka/data/nazare.metrics.window-0] Rolled new log segment at offset 2 in 8 ms. (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:48:32,042] INFO [ProducerStateManager partition=nazare.metrics.window-0] Wrote producer snapshot at offset 2 with 0 producer ids in 1 ms. (org.apache.kafka.storage.internals.log.ProducerStateManager)
+nazare-kafka  | [2026-12-05 17:49:33,831] INFO [UnifiedLog partition=nazare.metrics.window-3, dir=/bitnami/kafka/data] Deleting segment files LogSegment(baseOffset=0, size=322, lastModifiedTime=1796480887796, largestRecordTimestamp=1796480887796) (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:49:33,843] INFO Deleted log /bitnami/kafka/data/nazare.metrics.window-3/00000000000000000000.log.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:33,866] INFO Deleted offset index /bitnami/kafka/data/nazare.metrics.window-3/00000000000000000000.index.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:33,867] INFO Deleted time index /bitnami/kafka/data/nazare.metrics.window-3/00000000000000000000.timeindex.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,190] INFO [UnifiedLog partition=nazare.metrics.window-0, dir=/bitnami/kafka/data] Deleting segment files LogSegment(baseOffset=0, size=560, lastModifiedTime=1796480887796, largestRecordTimestamp=1796480887796) (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:49:34,192] INFO Deleted log /bitnami/kafka/data/nazare.metrics.window-0/00000000000000000000.log.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,192] INFO Deleted offset index /bitnami/kafka/data/nazare.metrics.window-0/00000000000000000000.index.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,192] INFO Deleted time index /bitnami/kafka/data/nazare.metrics.window-0/00000000000000000000.timeindex.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,382] INFO [UnifiedLog partition=nazare.metrics.window-1, dir=/bitnami/kafka/data] Deleting segment files LogSegment(baseOffset=0, size=808, lastModifiedTime=1796480887796, largestRecordTimestamp=1796480887796) (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:49:34,383] INFO Deleted log /bitnami/kafka/data/nazare.metrics.window-1/00000000000000000000.log.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,384] INFO Deleted offset index /bitnami/kafka/data/nazare.metrics.window-1/00000000000000000000.index.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,384] INFO Deleted time index /bitnami/kafka/data/nazare.metrics.window-1/00000000000000000000.timeindex.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,520] INFO [UnifiedLog partition=nazare.metrics.window-2, dir=/bitnami/kafka/data] Deleting segment files LogSegment(baseOffset=0, size=548, lastModifiedTime=1796480887796, largestRecordTimestamp=1796480887796) (org.apache.kafka.storage.internals.log.LocalLog)
+nazare-kafka  | [2026-12-05 17:49:34,521] INFO Deleted log /bitnami/kafka/data/nazare.metrics.window-2/00000000000000000000.log.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,521] INFO Deleted offset index /bitnami/kafka/data/nazare.metrics.window-2/00000000000000000000.index.deleted. (org.apache.kafka.storage.internals.log.LogSegment)
+nazare-kafka  | [2026-12-05 17:49:34,522] INFO Deleted time index /bitnami/kafka/data/nazare.metrics.window-2/00000000000000000000.timeindex.deleted. (org.apache.kafka.storage.internals.log.LogSegment)

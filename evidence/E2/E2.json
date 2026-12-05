@@ -1,7 +1,38 @@
 {
-  "experimento": "E2",
-  "titulo": "Parar o influxdb3-core durante ~60 s, depois reatar",
-  "hipotese": "Parar o InfluxDB por cerca de 60 s durante um heat não causa perda de dados no InfluxDB. Enquanto o InfluxDB estiver abaixo, o Telegraf bufferiza as métricas em memória e tenta entregar novamente quando o serviço voltar; os ACKs de Kafka não são afetados.",
-  "observacao": "Durante o heat, o container influxdb3-core foi parado por aproximadamente 60 segundos. O Telegraf reportou erros de conexão ('dial tcp: lookup influxdb3-core... no such host') nos logs, indicando bufferização e tentativas de entrega. Após reiniciar o serviço, o Telegraf reconectou. No entanto, o 'verify' resultou em falhas nos checks K2-K4 e I1-I2, indicando uma divergência no número de janelas e leituras contadas (17154 linhas no DB vs 9510 esperadas).",
-  "conclusao": "Hipótese refutada. Embora o Kafka tenha funcionado corretamente, a paragem do InfluxDB causou inconsistências, sugerindo que o Telegraf pode ter reenviado métricas duplicadas ao recuperar, ou que a configuração de bufferização do Telegraf (ou a forma como o InfluxDB processa re-entregas) não é perfeitamente idempotente para este cenário, causando contagens infladas."
+  "experiment": "E2",
+  "title": "Parar o InfluxDB durante 60 segundos durante o heat",
+  "hypothesis": "Parar o InfluxDB durante 60 s não perde métricas: o Telegraf retém entregas não confirmadas, tenta novamente após a recuperação e os pontos com identidade estável são sobrescritos; os ACKs do engine para Kafka são independentes.",
+  "steady_state": "Volumes removidos com docker compose down -v; stack recriada; heat seed=2026, 10 min, speedup=4.",
+  "disturbance": "stop influxdb3-core por 60 s, iniciado cerca de 75 s após o início do heat; start e espera por healthy.",
+  "simulator_exit_code": 0,
+  "checks": {
+    "K1": true,
+    "K2": true,
+    "K3": true,
+    "K4": true,
+    "I1": true,
+    "I2": true,
+    "I3": true,
+    "A1": true,
+    "A2": true,
+    "A3": true,
+    "G1": true
+  },
+  "details": {
+    "K1": "8 rows on the leaderboard topic, expected 8",
+    "K2": "159 counted windows, 0 differ from the reference",
+    "K3": "52 late readings, reference 52, symmetric difference 0",
+    "K4": "counted 9458 + late 52 = 9510, sent 9510",
+    "I1": "9510 rows, expected 9510",
+    "I2": "window sum 9458 + late 52 = 9510, sent 9510",
+    "I3": "latest leaderboard row per athlete",
+    "A1": "alert for ['a04']",
+    "A2": "alert for ['a01']",
+    "A3": "sea-state alert",
+    "G1": "dashboard found: True, 5 panels, 5 with a query"
+  },
+  "baseline_hard_checks": null,
+  "replay_hard_checks_equal_baseline": null,
+  "observation": "Verify: K1=PASS, K2=PASS, K3=PASS, K4=PASS, I1=PASS, I2=PASS, I3=PASS, A1=PASS, A2=PASS, A3=PASS, G1=PASS. ",
+  "conclusion": "Confirmada: todos os checks duros passaram."
 }

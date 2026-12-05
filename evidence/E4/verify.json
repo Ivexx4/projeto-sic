@@ -1,5 +1,3 @@
- Container nazare-verify-run-918635185d46 Creating 
- Container nazare-verify-run-918635185d46 Created 
 [
   {
     "id": "K1",
@@ -9,32 +7,32 @@
   },
   {
     "id": "K2",
-    "ok": false,
-    "detail": "294 counted windows, 165 differ from the reference",
+    "ok": true,
+    "detail": "159 counted windows, 0 differ from the reference",
     "soft": false
   },
   {
     "id": "K3",
-    "ok": false,
-    "detail": "58 late readings, reference 52, symmetric difference 80",
+    "ok": true,
+    "detail": "52 late readings, reference 52, symmetric difference 0",
     "soft": false
   },
   {
     "id": "K4",
-    "ok": false,
-    "detail": "counted 17522 + late 58 = 17580, sent 9510",
+    "ok": true,
+    "detail": "counted 9458 + late 52 = 9510, sent 9510",
     "soft": false
   },
   {
     "id": "I1",
-    "ok": false,
-    "detail": "18017 rows, expected 9510",
+    "ok": true,
+    "detail": "9510 rows, expected 9510",
     "soft": false
   },
   {
     "id": "I2",
-    "ok": false,
-    "detail": "window sum 17522 + late 58 = 17580, sent 9510",
+    "ok": true,
+    "detail": "window sum 9458 + late 52 = 9510, sent 9510",
     "soft": false
   },
   {
@@ -45,7 +43,7 @@
   },
   {
     "id": "A1",
-    "ok": false,
+    "ok": true,
     "detail": "alert for ['a04']",
     "soft": true
   },
@@ -57,15 +55,14 @@
   },
   {
     "id": "A3",
-    "ok": false,
+    "ok": true,
     "detail": "sea-state alert",
     "soft": true
   },
   {
     "id": "G1",
     "ok": true,
-    "detail": "dashboard found: True, 4 panels, 4 with a query",
+    "detail": "dashboard found: True, 5 panels, 5 with a query",
     "soft": true
   }
 ]
-

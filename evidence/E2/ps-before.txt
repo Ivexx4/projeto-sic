@@ -1,0 +1,13 @@
+NAME                       IMAGE                                     COMMAND                  SERVICE              CREATED          STATUS                              PORTS
+nazare-alarms-init-1       influxdb:3.12-core                        "bash /setup/setup.sâ€¦"   alarms-init          43 seconds ago   Exited (0) 17 seconds ago           
+nazare-explorer            influxdata/influxdb3-ui:1.11.0            "/app-root/entrypoinâ€¦"   influxdb3-explorer   43 seconds ago   Up 31 seconds                       127.0.0.1:8888->8080/tcp
+nazare-grafana             grafana/grafana-oss:12.4.3                "/run.sh"                grafana              43 seconds ago   Up 31 seconds                       127.0.0.1:3000->3000/tcp
+nazare-influxdb3           influxdb:3.12-core                        "/usr/bin/entrypointâ€¦"   influxdb3-core       43 seconds ago   Up 42 seconds (healthy)             127.0.0.1:8181->8181/tcp
+nazare-influxdb3-init-1    influxdb:3.12-core                        "bash /setup/setup.sâ€¦"   influxdb3-init       43 seconds ago   Exited (0) 29 seconds ago           
+nazare-kafka               bitnamilegacy/kafka:4.0.0-debian-12-r10   "/opt/bitnami/scriptâ€¦"   kafka                43 seconds ago   Up 42 seconds (healthy)             127.0.0.1:9094->9094/tcp
+nazare-kafka-init-1        bitnamilegacy/kafka:4.0.0-debian-12-r10   "/bin/bash -c 'set -â€¦"   kafka-init           43 seconds ago   Exited (0) Less than a second ago   
+nazare-scoring-engine-1    nazare-scoring-engine:1.0                 "python -u main.py"      scoring-engine       43 seconds ago   Up Less than a second               
+nazare-simulator-1         nazare-simulator:1.0                      "python -u simulatorâ€¦"   simulator            2 days ago       Exited (0) 2 days ago               
+nazare-telegraf-edge-1     telegraf:1.40                             "/usr/bin/tini -- /eâ€¦"   telegraf-edge        43 seconds ago   Up 17 seconds                       8092/udp, 8125/udp, 8094/tcp
+nazare-telegraf-ingest-1   telegraf:1.40                             "/usr/bin/tini -- /eâ€¦"   telegraf-ingest      43 seconds ago   Up 15 seconds                       8092/udp, 8125/udp, 8094/tcp
+nazare-webhook             nazare-webhook:1.0                        "python -u webhook_râ€¦"   webhook              43 seconds ago   Up 42 seconds                       

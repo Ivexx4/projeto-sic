@@ -1,0 +1,2 @@
+ Container nazare-kafka Stopping 
+ Container nazare-kafka Stopped 

@@ -1,0 +1,16 @@
+ Container nazare-kafka Running 
+ Container nazare-kafka Waiting 
+ Container nazare-kafka Healthy 
+ Container nazare-kafka-init-1 Starting 
+ Container nazare-kafka-init-1 Started 
+ Container nazare-kafka-init-1 Waiting 
+ Container nazare-kafka-init-1 Exited 
+ Container nazare-simulator-run-2a03946c5245 Creating 
+ Container nazare-simulator-run-2a03946c5245 Created 
+heat H1: seed=2026 t0=1796496660000 duration=10.0 min speedup=4.0
+will send 9700 messages; unique telemetry readings = 9510 (+17 duplicates)
+2000/9700 sent
+4000/9700 sent
+6000/9700 sent
+8000/9700 sent
+done: 9700 messages sent

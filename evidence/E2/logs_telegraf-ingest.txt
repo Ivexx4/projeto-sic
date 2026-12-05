@@ -1,46 +1,62 @@
-telegraf-ingest-1  | 2026-11-25T22:59:45Z W! Strict environment variable handling is the new default starting with v1.38.0! If your configuration does not work with strict handling please explicitly add the --non-strict-env-handling flag to switch to the previous behavior!
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Loading config: /etc/telegraf/telegraf.conf
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Starting Telegraf 1.40.3 brought to you by InfluxData the makers of InfluxDB
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Available plugins: 244 inputs, 9 aggregators, 35 processors, 26 parsers, 68 outputs, 8 secret stores
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Loaded inputs: kafka_consumer (7x)
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Loaded aggregators:
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Loaded processors:
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Loaded secretstores:
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Loaded outputs: influxdb_v3
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! Tags enabled:
-telegraf-ingest-1  | 2026-11-25T22:59:45Z I! [agent] Config: Interval:10s, Quiet:false, Hostname:"", Flush Interval:2s
-telegraf-ingest-1  | 2026-11-25T22:59:45Z W! [agent] The default value of 'skip_processors_after_aggregators' will change to 'true' with Telegraf v1.41.0! If you need the current default behavior, please explicitly set the option to 'false'!
-telegraf-ingest-1  | 2026-11-25T23:37:34Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:37:35Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:35Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:38Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:37:38Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:38Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:42Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:37:42Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:42Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:46Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:37:46Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:46Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:50Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:37:50Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:50Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:54Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:37:54Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:54Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:58Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:37:58Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:37:58Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:02Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:38:02Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:02Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:06Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:38:06Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:06Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:10Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:38:10Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:10Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:14Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
-telegraf-ingest-1  | 2026-11-25T23:38:14Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:14Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
-telegraf-ingest-1  | 2026-11-25T23:38:18Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:50:03Z W! Strict environment variable handling is the new default starting with v1.38.0! If your configuration does not work with strict handling please explicitly add the --non-strict-env-handling flag to switch to the previous behavior!
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Loading config: /etc/telegraf/telegraf.conf
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Starting Telegraf 1.40.3 brought to you by InfluxData the makers of InfluxDB
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Available plugins: 244 inputs, 9 aggregators, 35 processors, 26 parsers, 68 outputs, 8 secret stores
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Loaded inputs: kafka_consumer (7x)
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Loaded aggregators:
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Loaded processors:
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Loaded secretstores:
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Loaded outputs: influxdb_v3
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! Tags enabled:
+telegraf-ingest-1  | 2026-12-05T18:50:03Z I! [agent] Config: Interval:10s, Quiet:false, Hostname:"", Flush Interval:2s
+telegraf-ingest-1  | 2026-12-05T18:50:03Z W! [agent] The default value of 'skip_processors_after_aggregators' will change to 'true' with Telegraf v1.41.0! If you need the current default behavior, please explicitly set the option to 'false'!
+telegraf-ingest-1  | 2026-12-05T18:50:04Z E! [inputs.kafka_consumer::leaderboard] Error in plugin: consume: nazare.leaderboard: kafka server: Request was for a topic or partition that does not exist on this broker
+telegraf-ingest-1  | 2026-12-05T18:51:27Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:28Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:28Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:31Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:31Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:31Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:35Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:35Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:35Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:39Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:39Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:39Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:43Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:44Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:44Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:47Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:47Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:47Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:51Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:52Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:52Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:55Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:55Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:55Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:59Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:51:59Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:51:59Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:03Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:52:03Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:03Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:07Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:52:09Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:09Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:11Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:52:11Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:11Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:15Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:52:15Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:15Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:19Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:52:19Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:19Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:23Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:52:24Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:24Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:27Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval
+telegraf-ingest-1  | 2026-12-05T18:52:27Z E! [outputs.influxdb_v3::influxdb3] Writing to "http://influxdb3-core:8181" failed: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:27Z E! [agent] Error writing to outputs.influxdb_v3::influxdb3: Post "http://influxdb3-core:8181/api/v3/write_lp?db=nazare": dial tcp: lookup influxdb3-core on 127.0.0.11:53: no such host
+telegraf-ingest-1  | 2026-12-05T18:52:31Z W! [agent] ["outputs.influxdb_v3::influxdb3"] did not complete within its flush interval

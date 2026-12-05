@@ -58,13 +58,13 @@ do_alarms() {
   # count=0 window for a silent athlete (section 4.3), so count<20 on athlete_window catches it.
   run influxdb3 create trigger --database "$DB" --path "$PLUGINS/threshold_deadman_checks/threshold_deadman_checks_plugin.py" \
       --trigger-spec "table:athlete_window" \
-      --trigger-arguments "measurement=athlete_window,field_conditions=count<20-WARNING,senders=http,trigger_count=1,http_webhook_url=$WEBHOOK" \
+      --trigger-arguments "measurement=athlete_window,field_conditions=count<20-WARN,senders=http,trigger_count=1,http_webhook_url=$WEBHOOK" \
       signal_lost || return 1
 
   # hs_advisory: hs_m > 8 m for 3 consecutive buoy readings (WARNING — sea-state advisory)
   run influxdb3 create trigger --database "$DB" --path "$PLUGINS/threshold_deadman_checks/threshold_deadman_checks_plugin.py" \
       --trigger-spec "table:buoy_conditions" \
-      --trigger-arguments "measurement=buoy_conditions,field_conditions=hs_m>8-WARNING,senders=http,trigger_count=3,http_webhook_url=$WEBHOOK" \
+      --trigger-arguments "measurement=buoy_conditions,field_conditions=hs_m>8-WARN,senders=http,trigger_count=3,http_webhook_url=$WEBHOOK" \
       hs_advisory || return 1
 
   echo "alarms are ready"
