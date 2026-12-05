@@ -122,6 +122,57 @@ class WindowTests(unittest.TestCase):
         self.assertEqual(self.add(w, "a01", t), "dup")        # counted before the window closed
         self.assertEqual(self.add(w, "a01", t + 1000), "late")  # never counted
 
+    def test_late_verdict_uses_watermark_not_record_age(self):
+        w = WindowAggregator(30_000, 20_000)
+        t = 1_800_000_000_000
+        self.add(w, "a01", t)
+        w.advance_watermark(t + 49_999)
+        self.assertEqual(self.add(w, "a02", t), "ok")
+        w.advance_watermark(t + 50_000)
+        self.assertEqual(self.add(w, "a03", t), "late")
+
+    def test_restored_closed_mask_distinguishes_replay_from_new_late_data(self):
+        original = WindowAggregator(30_000, 20_000)
+        t = 1_800_000_000_000
+        self.assertEqual(original.add("a01", t, 40, 120, 1), "ok")
+        original.advance_watermark(t + 50_000)
+        (row,) = original.pop_closed()
+
+        restarted = WindowAggregator(30_000, 20_000)
+        restarted.restore_closed(row["athlete_id"], row["window_start"], row["mask"])
+        self.assertEqual(restarted.add("a01", t, 40, 120, 1), "dup")
+        self.assertEqual(restarted.add("a01", t + 500, 40, 120, 1), "late")
+
+    def test_duplicate_offset_does_not_hold_low_water_back(self):
+        w = WindowAggregator(30_000, 20_000)
+        t = 1_800_000_000_000
+        self.assertEqual(w.add("a01", t, 1, 1, 1, src=(0, 100)), "ok")
+        self.assertEqual(w.add("a01", t, 1, 1, 1, src=(0, 50)), "dup")
+        self.assertEqual(w.low_water({0: 130}), {0: 100})
+
+    def test_negative_timestamps_align_to_epoch_windows(self):
+        w = WindowAggregator(30_000, 20_000)
+        self.assertEqual(w.add("a01", -30_001, 10, 100, 1), "ok")
+        self.assertEqual(w.add("a01", -30_000, 15, 105, 1.5), "ok")
+        self.assertEqual(w.add("a01", -1, 20, 110, 2), "ok")
+        rows = w.pop_closed(flush=True)
+        self.assertEqual([row["window_start"] for row in rows], [-60_000, -30_000])
+        self.assertEqual(rows[0]["mask"], hex(1 << 59)[2:])
+        self.assertEqual(rows[1]["mask"], hex((1 << 59) | 1)[2:])
+
+    def test_fixed_point_window_statistics_are_arrival_order_independent(self):
+        t = 1_800_000_000_000
+        readings = [(12.34, 100.1, 1.01), (12.35, 100.2, 1.02), (12.36, 100.3, 1.03)]
+        results = []
+        for ordered in (readings, list(reversed(readings))):
+            w = WindowAggregator(30_000, 20_000)
+            for i, (speed, hr, accel) in enumerate(ordered):
+                w.add("a01", t + i * 500, speed, hr, accel)
+            results.append(w.pop_closed(flush=True)[0])
+        self.assertEqual(results[0], results[1])
+        self.assertEqual(results[0]["speed_mean"], 12.35)
+        self.assertEqual(results[0]["hr_mean"], 100.2)
+
     def test_low_water_holds_back_open_windows(self):
         w = WindowAggregator(30_000, 20_000)
         t = 1_800_000_000_000
@@ -131,6 +182,34 @@ class WindowTests(unittest.TestCase):
         w.advance_watermark(t + 50_000)
         w.pop_closed()
         self.assertEqual(w.low_water({0: 130, 1: 90}), {0: 130, 1: 90})
+
+
+class EngineClockTests(unittest.TestCase):
+    def test_source_registration_and_idle_reactivation_preserve_progress(self):
+        engine = Engine(H.OUT)
+        t = 1_800_000_000_000
+        engine.add_source("telemetry", 0)
+        engine.add_source("buoy", 0)
+        engine.handle("telemetry", 0, 0, "a01", {"ts": t, "speed_kmh": 10, "hr_bpm": 100, "accel_g": 1})
+        engine.handle("buoy", 0, 0, "b01", {"ts": t})
+        engine.handle("buoy", 0, 1, "b01", {"ts": t + 50_000})
+        engine.set_idle("telemetry", 0, True)
+        self.assertEqual(engine.win.watermark, t + 50_000)
+
+        engine.add_source("telemetry", 0)
+        self.assertEqual(engine.sources[("telemetry", 0)], t)
+        engine.set_idle("telemetry", 0, False)
+        engine.handle("telemetry", 0, 1, "a01", {"ts": t + 500, "speed_kmh": 10, "hr_bpm": 100, "accel_g": 1})
+        self.assertEqual(engine.win.watermark, t + 50_000)
+
+    def test_uninitialized_active_source_blocks_watermark_until_idle_or_progress(self):
+        engine = Engine(H.OUT)
+        engine.add_source("telemetry", 0)
+        engine.add_source("buoy", 0)
+        engine.handle("telemetry", 0, 0, "a01", {"ts": 1_800_000_000_000})
+        self.assertIsNone(engine.win.watermark)
+        engine.set_idle("buoy", 0, True)
+        self.assertEqual(engine.win.watermark, 1_800_000_000_000)
 
 
 class EndToEndTests(unittest.TestCase):

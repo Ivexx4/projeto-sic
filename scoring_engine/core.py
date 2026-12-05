@@ -101,15 +101,15 @@ class WindowAggregator:
         self.allowed_lateness = allowed_lateness_ms
         self.expected = set(expected)
         self.empty_until = empty_until
-        self.watermark = -1
+        self.watermark: int | None = None
         self.closed = {} # (aid, ws) -> mask_int
-        self.open = {} # (aid, ws) -> {"count", "sum_speed", "max_speed", "sum_hr", "max_hr", "max_acc", "mask", "sources"}
+        self.open = {} # (aid, ws) -> integer sums, maxima, mask and source offsets
 
     def add(self, athlete_id, ts_ms, speed_kmh, hr_bpm, accel_g, src=None) -> str:
         """src = (partition, offset) of the Kafka record; used by low_water(). Return 'ok' | 'late' | 'dup'."""
         ws = ts_ms - (ts_ms % self.size_ms)
         window_end = ws + self.size_ms
-        slot = (ts_ms // self.SLOT_MS) % (self.size_ms // self.SLOT_MS)
+        slot = (ts_ms - ws) // self.SLOT_MS
 
         # Check if the window for this record is already closed
         if (athlete_id, ws) in self.closed:
@@ -117,31 +117,34 @@ class WindowAggregator:
                 return 'dup'
             return 'late'
 
-        window_closed = (self.watermark != -1 and self.watermark >= window_end + self.allowed_lateness)
+        window_closed = (self.watermark is not None and self.watermark >= window_end + self.allowed_lateness)
         if window_closed:
             return 'late'
 
         # Window is still open
         if (athlete_id, ws) not in self.open:
             self.open[(athlete_id, ws)] = {
-                "count": 0, "sum_speed": 0, "max_speed": -1.0, "sum_hr": 0, "max_hr": -1.0, "max_acc": -1.0,
+                "count": 0, "sum_speed": 0, "max_speed": None, "sum_hr": 0, "max_hr": None, "max_acc": None,
                 "mask": 0, "sources": []
             }
 
         w = self.open[(athlete_id, ws)]
-        if src is not None:
-            w["sources"].append(src)
-
         if (w["mask"] >> slot) & 1:
             return 'dup'
 
+        if src is not None:
+            w["sources"].append(src)
+
+        speed = int(round(speed_kmh * SPEED_SCALE))
+        heart_rate = int(round(hr_bpm * HR_SCALE))
+        acceleration = int(round(accel_g * ACC_SCALE))
         w["mask"] |= (1 << slot)
         w["count"] += 1
-        w["sum_speed"] += speed_kmh
-        w["max_speed"] = max(w["max_speed"], speed_kmh)
-        w["sum_hr"] += hr_bpm
-        w["max_hr"] = max(w["max_hr"], hr_bpm)
-        w["max_acc"] = max(w["max_acc"], accel_g)
+        w["sum_speed"] += speed
+        w["max_speed"] = speed if w["max_speed"] is None else max(w["max_speed"], speed)
+        w["sum_hr"] += heart_rate
+        w["max_hr"] = heart_rate if w["max_hr"] is None else max(w["max_hr"], heart_rate)
+        w["max_acc"] = acceleration if w["max_acc"] is None else max(w["max_acc"], acceleration)
 
         if athlete_id not in self.expected:
             self.expected.add(athlete_id)
@@ -149,24 +152,25 @@ class WindowAggregator:
         return 'ok'
 
     def advance_watermark(self, ts_ms: int) -> None:
-        self.watermark = max(self.watermark, ts_ms)
+        if self.watermark is None or ts_ms > self.watermark:
+            self.watermark = ts_ms
 
     def pop_closed(self, flush: bool = False) -> list[dict]:
         closed_wins = []
         to_delete = []
         for (aid, ws), w in self.open.items():
-            if flush or (self.watermark != -1 and self.watermark >= ws + self.size_ms + self.allowed_lateness):
+            if flush or (self.watermark is not None and self.watermark >= ws + self.size_ms + self.allowed_lateness):
                 mask_hex = hex(w["mask"])[2:]
                 closed_wins.append({
                     "athlete_id": aid,
                     "window_start": ws,
                     "window_end": ws + self.size_ms,
                     "count": w["count"],
-                    "speed_mean": w["sum_speed"] / w["count"] if w["count"] > 0 else 0,
-                    "speed_max": w["max_speed"] if w["max_speed"] != -1.0 else 0,
-                    "hr_mean": w["sum_hr"] / w["count"] if w["count"] > 0 else 0,
-                    "hr_max": w["max_hr"] if w["max_hr"] != -1.0 else 0,
-                    "accel_max": w["max_acc"] if w["max_acc"] != -1.0 else 0,
+                    "speed_mean": w["sum_speed"] / (w["count"] * SPEED_SCALE) if w["count"] > 0 else 0,
+                    "speed_max": w["max_speed"] / SPEED_SCALE if w["max_speed"] is not None else 0,
+                    "hr_mean": w["sum_hr"] / (w["count"] * HR_SCALE) if w["count"] > 0 else 0,
+                    "hr_max": w["max_hr"] / HR_SCALE if w["max_hr"] is not None else 0,
+                    "accel_max": w["max_acc"] / ACC_SCALE if w["max_acc"] is not None else 0,
                     "mask": mask_hex
                 })
                 self.closed[(aid, ws)] = w["mask"]

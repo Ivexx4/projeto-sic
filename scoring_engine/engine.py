@@ -17,7 +17,7 @@ class Engine:
         self.stats = {"ok": 0, "late": 0, "dup": 0, "ride_applied": 0, "ride_ignored": 0}
         self.lb = Leaderboard(best_n=best_n)
         self.win = WindowAggregator(size_ms=window_ms, allowed_lateness_ms=lateness_ms)
-        self.sources = {}          # (kind, partition) -> max_event_time
+        self.sources: dict[tuple[str, int], int | None] = {}  # (kind, partition) -> max_event_time
         self.idle_sources = set()  # (kind, partition)
         self._last_standings: list[dict] = []
         self._heat_id: str | None = None
@@ -27,12 +27,13 @@ class Engine:
         """Register an input partition that contributes to the watermark (called by main.py /
         the harness for every telemetry and buoy partition before the first record is handled)."""
         if kind in ("telemetry", "buoy"):
-            self.sources[(kind, partition)] = -1
+            self.sources.setdefault((kind, partition), None)
 
     def set_idle(self, kind: str, partition: int, idle: bool) -> list[tuple]:
         """Mark a partition idle (caught up with the log and silent) or active again. An idle
         partition does not hold the watermark back. Returns the windows that closed because the
         clock moved (same tuples as handle)."""
+        self.add_source(kind, partition)
         if idle:
             self.idle_sources.add((kind, partition))
         else:
@@ -64,8 +65,12 @@ class Engine:
 
         # --- update per-partition max event time (for watermark) -------------------------
         if kind == "telemetry":
-            if (kind, partition) in self.sources:
-                self.sources[(kind, partition)] = max(self.sources[(kind, partition)], ts)
+            self.add_source(kind, partition)
+            source = (kind, partition)
+            previous = self.sources[source]
+            self.sources[source] = ts if previous is None else max(previous, ts)
+            self.idle_sources.discard(source)
+            out.extend(self._update_watermark())
             aid = key
             res = self.win.add(aid, ts, v.get("speed_kmh", 0), v.get("hr_bpm", 0),
                                v.get("accel_g", 0), src=(partition, offset))
@@ -83,11 +88,13 @@ class Engine:
                     "reason": "late"
                 }
                 out.append((self.out["late"], late_key, late_val))
-            out.extend(self._update_watermark())
 
         elif kind == "buoy":
-            if (kind, partition) in self.sources:
-                self.sources[(kind, partition)] = max(self.sources[(kind, partition)], ts)
+            self.add_source(kind, partition)
+            source = (kind, partition)
+            previous = self.sources[source]
+            self.sources[source] = ts if previous is None else max(previous, ts)
+            self.idle_sources.discard(source)
             out.extend(self._update_watermark())
 
         # --- control events -------------------------------------------------------------
@@ -140,9 +147,9 @@ class Engine:
         any windows that have just become old enough to close."""
         active_times = [t for kp, t in self.sources.items() if kp not in self.idle_sources]
         out: list[tuple] = []
-        if active_times:
+        if active_times and all(t is not None for t in active_times):
             wm = min(active_times)
-            if wm > self.win.watermark:
+            if self.win.watermark is None or wm > self.win.watermark:
                 self.win.advance_watermark(wm)
                 closed = self.win.pop_closed()
                 for cw in closed:

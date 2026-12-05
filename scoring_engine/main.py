@@ -147,20 +147,30 @@ def main():
             for r in recs:
                 for topic, key, value in engine.handle(kind, tp.partition, r.offset, r.key, r.value):
                     producer.send(topic, key=key, value=value).add_errback(errors.append)
-        # Idle detection: a partition is idle if it has caught up to the end of the log (no backlog).
-        # A partition with a backlog is never idle, whatever its timestamps say.
-        # This matches the harness behavior where caught-up partitions are immediately idle,
-        # allowing the watermark to advance without a 2-second wall-clock delay.
-        ends = consumer.end_offsets(clock)
+        # A caught-up partition must also have been silent for IDLE_S before it stops holding back time.
+        try:
+            ends = consumer.end_offsets(clock)
+            positions = {tp: consumer.position(tp) for tp in clock}
+        except KeyError as exc:
+            # kafka-python can lack an offset entry briefly while broker metadata is recovering.
+            # Outputs are flushed, but skipping this commit makes the next poll safely replay input.
+            log.warning("Kafka offset metadata incomplete; deferring idle update and commit: %s", exc)
+            producer.flush()
+            if errors:
+                raise RuntimeError(f"produce failed: {errors[0]!r}")
+            continue
         for tp in clock:
-            caught_up = consumer.position(tp) >= ends[tp]
-            idle = caught_up
+            caught_up = positions[tp] >= ends[tp]
+            idle = caught_up and now - last_seen[tp] >= IDLE_S
             for topic, key, value in engine.set_idle(KIND[tp.topic], tp.partition, idle):
                 producer.send(topic, key=key, value=value).add_errback(errors.append)
         producer.flush()
         if errors:
             raise RuntimeError(f"produce failed: {errors[0]!r}")   # crash: the supervisor restarts us, nothing was committed
-        commit(consumer, engine, tel, buoy)
+        try:
+            commit(consumer, engine, tel, buoy)
+        except KeyError as exc:
+            log.warning("Kafka offset metadata incomplete; outputs flushed, input will be replayed: %s", exc)
         if time.time() - last_log > 30:
             log.info("stats %s watermark=%s open_windows=%d", engine.stats, engine.win.watermark, len(engine.win.open))
             last_log = time.time()
