@@ -140,8 +140,10 @@ class WindowTests(unittest.TestCase):
 
         restarted = WindowAggregator(30_000, 20_000)
         restarted.restore_closed(row["athlete_id"], row["window_start"], row["mask"])
+        self.assertEqual(restarted.watermark, t + 50_000)
         self.assertEqual(restarted.add("a01", t, 40, 120, 1), "dup")
         self.assertEqual(restarted.add("a01", t + 500, 40, 120, 1), "late")
+        self.assertEqual(restarted.add("a02", t, 40, 120, 1), "late")
 
     def test_duplicate_offset_does_not_hold_low_water_back(self):
         w = WindowAggregator(30_000, 20_000)

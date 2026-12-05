@@ -201,6 +201,7 @@ class WindowAggregator:
 
     def restore_closed(self, athlete_id: str, window_start: int, mask_hex: str) -> None:
         self.closed[(athlete_id, window_start)] = int(mask_hex, 16)
+        self.advance_watermark(window_start + self.size_ms + self.allowed_lateness)
         if athlete_id not in self.expected:
             self.expected.add(athlete_id)
 

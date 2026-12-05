@@ -88,11 +88,11 @@ def load_closed_windows(engine):
     log.info("restored %d closed windows from %s", n, OUT["windows"])
 
 
-def commit(consumer, engine, tel_tps, buoy_tps):
-    nxt = {tp.partition: consumer.position(tp) for tp in tel_tps}
+def commit(consumer, engine, tel_tps, buoy_tps, processed_next):
+    nxt = {tp.partition: processed_next[tp] for tp in tel_tps}
     offsets = {TopicPartition(TOPICS[T_TELEMETRY], p): o for p, o in engine.commit_offsets(nxt).items()}
     for tp in buoy_tps:
-        offsets[tp] = consumer.position(tp)
+        offsets[tp] = processed_next[tp]
     try:
         meta = {tp: OffsetAndMetadata(o, "", -1) for tp, o in offsets.items()}
     except TypeError:                       # older kafka-python: two-field tuple
@@ -133,24 +133,25 @@ def main():
     log.info("started: telemetry=%d buoy=%d ride=%d control=%d partitions", len(tel), len(buoy), len(ride), len(ctrl))
 
     clock = tel + buoy                              # the partitions that drive the watermark
+    inputs = tel + buoy + ride + ctrl
     for tp in clock:
         engine.add_source(KIND[tp.topic], tp.partition)
     last_seen = {tp: time.time() for tp in clock}
+    last_seen_event = {tp: None for tp in clock}
+    replay_idle = set()
+    stream_start_ms = None
+    processed_next = {tp: consumer.position(tp) for tp in inputs}
+    pending = {tp: [] for tp in inputs}
     last_log = time.time()
     while running:
         batches = consumer.poll(timeout_ms=500)
         now = time.time()
         for tp, recs in batches.items():
-            kind = KIND[tp.topic]
-            if tp in last_seen and recs:
-                last_seen[tp] = now
-            for r in recs:
-                for topic, key, value in engine.handle(kind, tp.partition, r.offset, r.key, r.value):
-                    producer.send(topic, key=key, value=value).add_errback(errors.append)
+            pending[tp].extend(recs)
         # A caught-up partition must also have been silent for IDLE_S before it stops holding back time.
         try:
-            ends = consumer.end_offsets(clock)
-            positions = {tp: consumer.position(tp) for tp in clock}
+            ends = consumer.end_offsets(inputs)
+            positions = {tp: consumer.position(tp) for tp in inputs}
         except KeyError as exc:
             # kafka-python can lack an offset entry briefly while broker metadata is recovering.
             # Outputs are flushed, but skipping this commit makes the next poll safely replay input.
@@ -159,20 +160,52 @@ def main():
             if errors:
                 raise RuntimeError(f"produce failed: {errors[0]!r}")
             continue
+        # Merge partition batches by Kafka create time; replaying each partition in isolation can
+        # change which records were late when the consumer catches up after a restart.
+        if any(positions[tp] < ends[tp] for tp in inputs):
+            continue
+        records = []
+        for tp, recs in pending.items():
+            records.extend((r.timestamp, tp.topic, tp.partition, r.offset, tp, r) for r in recs)
+            recs.clear()
+        if any(row[0] is None for row in records):
+            raise RuntimeError("Kafka input record is missing its create timestamp")
+        for record_ts, _, _, _, tp, r in sorted(records):
+            if stream_start_ms is None:
+                stream_start_ms = record_ts
+            for source in clock:
+                previous_ts = last_seen_event[source]
+                if previous_ts is None:
+                    previous_ts = stream_start_ms
+                if (source not in replay_idle and positions[source] >= ends[source]
+                        and record_ts - previous_ts >= IDLE_S * 1000):
+                    for topic, key, value in engine.set_idle(KIND[source.topic], source.partition, True):
+                        producer.send(topic, key=key, value=value).add_errback(errors.append)
+                    replay_idle.add(source)
+            kind = KIND[tp.topic]
+            if tp in last_seen:
+                last_seen[tp] = now
+                last_seen_event[tp] = record_ts
+                replay_idle.discard(tp)
+            for topic, key, value in engine.handle(kind, tp.partition, r.offset, r.key, r.value):
+                producer.send(topic, key=key, value=value).add_errback(errors.append)
+            processed_next[tp] = r.offset + 1
         for tp in clock:
             caught_up = positions[tp] >= ends[tp]
-            idle = caught_up and now - last_seen[tp] >= IDLE_S
+            idle = caught_up and (now - last_seen[tp] >= IDLE_S or tp in replay_idle)
             for topic, key, value in engine.set_idle(KIND[tp.topic], tp.partition, idle):
                 producer.send(topic, key=key, value=value).add_errback(errors.append)
         producer.flush()
         if errors:
             raise RuntimeError(f"produce failed: {errors[0]!r}")   # crash: the supervisor restarts us, nothing was committed
         try:
-            commit(consumer, engine, tel, buoy)
+            commit(consumer, engine, tel, buoy, processed_next)
         except KeyError as exc:
             log.warning("Kafka offset metadata incomplete; outputs flushed, input will be replayed: %s", exc)
         if time.time() - last_log > 30:
-            log.info("stats %s watermark=%s open_windows=%d", engine.stats, engine.win.watermark, len(engine.win.open))
+            log.info("stats %s watermark=%s open_windows=%d sources=%s idle_sources=%s",
+                     engine.stats, engine.win.watermark, len(engine.win.open),
+                     engine.sources, sorted(engine.idle_sources))
             last_log = time.time()
     log.info("stopping; stats %s", engine.stats)
     consumer.close()
