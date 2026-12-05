@@ -84,7 +84,7 @@ services:
   scoring-engine:
     build: ./scoring_engine
     image: nazare-scoring-engine:1.0
-    profiles: ["run"]
+    restart: unless-stopped
     environment:
       KAFKA_BOOTSTRAP: kafka:9092
     networks: [stream]
@@ -95,7 +95,7 @@ services:
   # TODO 3: telegraf-ingest (consumes the eight topics, writes to InfluxDB) and telegraf-edge (platform metrics -> Kafka)
   telegraf-ingest:
     image: telegraf:1.40
-    profiles: ["run"]
+    restart: unless-stopped
     volumes:
       - ./telegraf/ingest.conf:/etc/telegraf/telegraf.conf:ro
     env_file:
@@ -112,7 +112,6 @@ services:
 
   telegraf-edge:
     image: telegraf:1.40
-    profiles: ["run"]
     volumes:
       - ./telegraf/edge.conf:/etc/telegraf/telegraf.conf:ro
     networks: [stream]
