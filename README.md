@@ -4,7 +4,7 @@ Trabalho prático da disciplina Sistemas de Informação e Comunicação — Pla
 
 ## O que é
 
-Uma plataforma de streaming que recebe telemetria de atletas de surf de grandes ondas (Praia do Norte, Nazaré), condições de uma boia de ondas e notas de juízes, produz um *leaderboard* ao vivo, janelas de estatística por atleta, eventos atrasados e alarmes, e armazena tudo no InfluxDB 3 com dashboard no Grafana.
+Uma plataforma de streaming que recebe telemetria de atletas de surf de grandes ondas (Praia do Norte, Nazaré), condições de uma boia de ondas e notas de juízes, produz um _leaderboard_ ao vivo, janelas de estatística por atleta, eventos atrasados e alarmes, e armazena tudo no InfluxDB 3 com dashboard no Grafana.
 
 Stack: Kafka 4.0 (KRaft), InfluxDB 3 Core 3.12, Telegraf 1.40, Grafana 12.4.3, Python 3.11 + kafka-python 2.3.1.
 
@@ -34,7 +34,7 @@ Isso levanta:
 
 - `kafka`, `kafka-init` (tópicos)
 - `influxdb3-core`, `influxdb3-init` (base de dados `nazare` e tabelas), `influxdb3-explorer`
-- `alarms-init` (plugins e *triggers* de alarme)
+- `alarms-init` (plugins e _triggers_ de alarme)
 - `telegraf-ingest`, `telegraf-edge`
 - `scoring-engine`
 - `grafana` (fonte de dados + dashboard provisionados por ficheiro)
@@ -76,7 +76,7 @@ docker compose --profile tools run --rm verify --seed 2026
 
 Esperado: K1–K4 e I1–I3 passam (checks duros). A1–A3 avisam (checks suaves).
 
-### Checkpoint D — alarmes e *dashboard*
+### Checkpoint D — alarmes e _dashboard_
 
 ```bash
 docker compose run --rm alarms-init
@@ -94,17 +94,17 @@ docker compose --profile run run --rm simulator --heat-minutes 10 --speedup 4
 docker compose --profile tools run --rm verify --seed 2026
 ```
 
-Os alarmes devem disparar e o *dashboard* deve mostrar os quatro painéis com dados, sem qualquer outra ação manual. Guardar `docker compose ps -a` e capturas de ecrã em `evidence/`.
+Os alarmes devem disparar e o _dashboard_ deve mostrar os quatro painéis com dados, sem qualquer outra ação manual. Guardar `docker compose ps -a` e capturas de ecrã em `evidence/`.
 
 ## Plataformas suportadas
 
-| Plataforma | Comando de arranque | Notas |
-|---|---|---|
-| Linux | `docker compose up -d --build` | Usar caminhos estilo Linux |
-| macOS | `docker compose up -d --build` | Docker Desktop; montagem de volumes nativa |
+| Plataforma           | Comando de arranque            | Notas                                                            |
+| -------------------- | ------------------------------ | ---------------------------------------------------------------- |
+| Linux                | `docker compose up -d --build` | Usar caminhos estilo Linux                                       |
+| macOS                | `docker compose up -d --build` | Docker Desktop; montagem de volumes nativa                       |
 | Windows (PowerShell) | `docker compose up -d --build` | Manter ficheiros `.sh` com finais de linha LF (`.gitattributes`) |
 
-Em Windows, não usar finais de linha CRLF em scripts de shell: um `setup.sh` com CRLF falha dentro do *container* com um erro enganoso.
+Em Windows, não usar finais de linha CRLF em scripts de shell: um `setup.sh` com CRLF falha dentro do _container_ com um erro enganoso.
 
 ## Entregáveis (ficheiro zip)
 
@@ -126,6 +126,6 @@ README.md
 ## Notas de execução
 
 - `docker compose down -v` apaga todos os volumes, incluindo o token adotado pelo InfluxDB. Depois dele, criar sempre um novo token (Passo 0) antes de voltar a levantar a stack.
-- Os *jobs* de arranque (`kafka-init`, `influxdb3-init`, `alarms-init`) correm a cada `docker compose up`; devem ser idempotentes (não falhar se executados duas vezes).
+- Os _jobs_ de arranque (`kafka-init`, `influxdb3-init`, `alarms-init`) correm a cada `docker compose up`; devem ser idempotentes (não falhar se executados duas vezes).
 - Só `alarms-init` precisa de internet (baixar os plugins do Processing Engine). O resto da plataforma arranca sem rede.
-- O ficheiro `dashboard/nazare.json` é a fonte de verdade do *dashboard*; alterações feitas na interface do Grafana não são guardadas automaticamente. Exportar novamente antes de entregar.
+- O ficheiro `dashboard/nazare.json` é a fonte de verdade do _dashboard_; alterações feitas na interface do Grafana não são guardadas automaticamente. Exportar novamente antes de entregar.
