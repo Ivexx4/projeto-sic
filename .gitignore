@@ -4,4 +4,13 @@ evidence/*.tmp
 __pycache__/
 *.pyc
 .venv/
+Assignment_Nazare_Student.md
+Validation_Guide_Student.md
+debug_verify.py
+report_main.pdf
+report_main.aux
+report_main.log
+report_main.out
+report_D11.md
+**/desktop.ini
 
