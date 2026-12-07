@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Chave de mensagem = \texttt{athlete\_id} para telemetria e ride events; \texttt{buoy\_id} para condições da boia; \texttt{heat\_id} para eventos de controlo. Partições: 4 para telemetria, 2 para ride events, 1 para boia e controlo.
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item Chave aleatória (round-robin) em todas as partições.
-  \item Chave = \texttt{heat\_id} para todos os tópicos.
-  \item 1 partição ou 32 partições para todos os tópicos.
-\end{enumerate}
-
-\subsection*{Justificação}
-A chave \texttt{athlete\_id} garante que todas as leituras de um mesmo atleta vão para a mesma partição, preservando a ordem de chegada desse atleta — essencial para janelas event-time e para detetar duplicados. No entanto, não garante ordem global entre atletas diferentes (não é um total order). Com 4 partições de telemetria, o paralelismo de consumo é razoável sem fragmentar excessivamente o estado; 1 partição seria um gargalo e 32 criariam partições vazias com overbook de estado. A boia tem 1 partição porque produz uma única série de dados; ride events tem 2 porque o volume é baixo.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, as janelas por atleta somam corretamente (K2: 159 janelas, 0 diferenças face à referência), provando que a ordenação por partição preservou a integridade das janelas event-time.
+\textbf{Escolha —} \texttt{athlete\char`_id} para telemetria (4 partições) e para \texttt{nazare.ride.events} (2 partições).\\
+\textbf{Alternativas —} round-robin; chave \texttt{heat\char`_id}; 1 ou 32 partições.\\
+\textbf{Justificação —} A chave conserva ordem por atleta dentro da respetiva partição, mas não ordem global \cite{lamport,kafka}. Uma partição é gargalo; 32 fragmenta estado e cria desperdício. Em \texttt{scenario.py}, todas as revisões de rides são publicadas com \texttt{key=ev.athlete\char`_id}; assim, revisões do mesmo atleta entram na mesma partição nessa ordem de entrega, mas o motor recebe a sequência das duas partições por interleaving e não pode assumir uma ordem global por \texttt{rev}. A ordem por rev é resolvida pelo merge, não por Kafka.\\
+\textbf{Evidência —} Semente 2026: 159 janelas e 52 late em K2/K3; a chave não altera a conservação K4.

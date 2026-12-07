@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Entrega \emph{at-least-once} com estado idempotente, em vez de \emph{exactly-once} transacional.
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item Transações Kafka exatamente-once (idempotent producer + transacional consumer).
-  \item Entrega at-most-once (aceitar perda de mensagens).
-  \item Duplicação explícita de estado para detetar e remover duplicados.
-\end{enumerate}
-
-\subsection*{Justificação}
-Após uma falha, um offset pode ser commitado antes do output ser enviado, ou vice-versa, criando uma duplicação potencial. A idempotência neutraliza a duplicação em cada estágio: (a) o leaderboard é um merge idempotente sobre \texttt{(ride\_id, rev)}; (b) janelas fechadas são lembradas com a máscara de slots, impedindo recontagem; (c) cada chave de saída é determinista, pelo menos uma reentrega sobrescreve o próprio valor nos tópicos compactados e no InfluxDB. O exactly-once transacional adiciona complexidade e latência desproporcionais para este cenário.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, K4 confirma que as 9510 leituras enviadas resultam em exatamente 9458 contadas + 52 atrasadas = 9510, sem leituras perdidas nem duplicadas.
+\textbf{Escolha —} At-least-once com estado idempotente; não exatamente-once transacional.\\
+\textbf{Alternativas —} transações Kafka; at-most-once; remoção central de duplicados.\\
+\textbf{Justificação —} Em main.py, o motor processa, producer.flush torna os outputs duráveis (acks=all) e só depois confirma offsets. Um crash entre flush e commit reprocessa entrada: a duplicada nasce nesse intervalo. O leaderboard usa merge (ride\char`_id,rev); janelas fechadas usam máscara/restauro; tópicos compactados têm chave determinística; no InfluxDB, ponto idêntico sobrescreve \cite{millwheel}.\\
+\textbf{Evidência —} Replay/restauro em E1: 2404 duplicadas reconhecidas sem recontagem; K4 mantém 9458+52=9510.

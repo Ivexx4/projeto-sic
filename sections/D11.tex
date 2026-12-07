@@ -1,0 +1,4 @@
+\textbf{Escolha —} Alarmes por escrita em tabelas, incluindo janela vazia count=0 para silêncio.\\
+\textbf{Alternativas —} polling externo; alerta só por regra temporal; descartar silêncio.\\
+\textbf{Justificação —} Em webhook\char`_alarm\char`_evidence.log, o payload real usa message com a condição e a linha que disparou. hr\char`_critical aparece duas vezes com 193.0 e 191.3, pois novas escritas podem repetir a regra; não é deduplicação por atleta. Uma regra por escrita não dispara com silêncio. A linha vazia resolve o teste count<20 \cite{millwheel}.\\
+\textbf{Evidência —} Custo: uma mensagem por ocorrência; deteção pelo menos no fim da janela + 20 s de lateness, não 30 s.

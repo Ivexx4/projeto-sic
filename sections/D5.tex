@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Leaderboard como merge insensível à ordem de chegada sobre a chave \texttt{(ride\_id, rev)}.
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item Aplicar pontuações estritamente na ordem de chegada no tópico.
-  \item Manter apenas a última revisão recebida, ignorando revisões antigas.
-  \item Recalcular o leaderboard completo a cada nova pontuação.
-\end{enumerate}
-
-\subsection*{Justificação}
-Revisões de uma mesma corrida podem ultrapassar-se no rede (a revisão 2 pode chegar antes da revisão 1). O merge precisa de três propriedades algébricas: \emph{comutatividade} (a ordem não altera o resultado), \emph{associatividade} (agrupamento não altera o resultado) e \emph{idempotência} (aplicar a mesma revisão duas vezes tem o mesmo efeito que aplicar uma vez). Assim, independentemente da ordem de chegada, o estado final do leaderboard é determinista e correto.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, I3 confirma que o leaderboard no InfluxDB mostra a última linha por atleta, correta face às revisões e corridas anuladas (status \emph{void} conta como zero).
+\textbf{Escolha —} Merge do leaderboard sobre (ride\char`_id, rev), com saída por diferenças de estado.\\
+\textbf{Alternativas —} assumir chegada ordenada; substituir todos os rides; publicar tabela completa por mensagem.\\
+\textbf{Justificação —} O resultado é comutativo, associativo e idempotente: apply\char`_score ignora rev inferior/igual e recalcula o máximo dos válidos; diff envia apenas linhas alteradas. Esta decisão está em scoring\char`_engine/core.py. Corrigimos o diff contra o estado anterior à aplicação e inicializámo-lo no heat\char`_start.\\
+\textbf{Evidência —} K1 espera 8 linhas no tópico; a implementação preservou esse resultado; test\char`_merge\char`_is\char`_order\char`_insensitive passa \cite{shapiro}.

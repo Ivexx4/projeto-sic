@@ -1,15 +1,17 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
 % ---------- Codificação e idioma ----------
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[brazil]{babel}
+\usepackage[portuguese]{babel}
 \usepackage{textcomp}
 
 % ---------- Margens e layout ----------
-\usepackage[margin=1.3cm,top=1.1cm,bottom=1.1cm]{geometry}
-\usepackage{setspace}
-\setstretch{0.85}
+\usepackage[margin=1.5cm,top=1.3cm,bottom=1.3cm]{geometry}
+\usepackage{enumitem}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{2em}
 
 % ---------- Tipografia ----------
 \usepackage{lmodern}
@@ -29,37 +31,25 @@
 
 % ---------- Títulos ----------
 \usepackage{titlesec}
-\titleformat{\section}{\Large\bfseries}{\thesection}{0.8em}{}
-\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.8em}{}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{4pt}{2pt}
+\titlespacing*{\subsection}{0pt}{3pt}{1pt}
+\setlist[itemize]{leftmargin=3mm,itemsep=0pt,topsep=1pt}
+\setlist[enumerate]{leftmargin=4mm,itemsep=0pt,topsep=1pt}
 
 \begin{document}
-
-% ========================================================================
-% CAPA
-% ========================================================================
-\begin{titlepage}
-  \centering
-  {\scshape\large Universidade de Coimbra \\ Faculdade de Ciências e Tecnologia \\ Departamento de Engenharia Informática\par}
-  \vspace{0.8cm}
-  {\huge\bfseries Registro de Decisões de Design\par}
-  \vspace{0.3cm}
-  {\Large Plataforma de Telemetria em Tempo Real — Nazaré\par}
-  \vspace{0.8cm}
-  {\normalsize Respostas às perguntas D1--D13\par}
-  \vspace{1cm}
-  {\normalsize Disciplina: Sistemas de Informação e Comunicação — Plataformas (PL)\par}
-  {\normalsize Ano letivo: 2026/2027\par}
-  \vfill
-  {\normalsize Data: \today\par}
-\end{titlepage}
+\begin{flushleft}
+\textbf{IPLeiria — Sistemas de Informação e Comunicação — Plataformas (2026/2027)}\\
+Registo de Decisões de Design — Nazaré\\
+Alunos e números: \textit{preencher nomes e números dos autores}
+\end{flushleft}
+\vspace{-3pt}
 
 % ========================================================================
 % DDR — RESPOSTAS D1 A D13
 % ========================================================================
-\section{Registro de Decisões de Design (DDR)}
-\label{sec:ddr}
-
-Cada resposta segue a estrutura: \textbf{Escolha} – \textbf{Alternativas consideradas} – \textbf{Justificação} – \textbf{Evidência de que funciona}.
+\section*{Registo de Decisões de Design (DDR)}
 
 \subsection{D1 — Um log (Kafka) entre produtores e consumidores}
 \input{sections/D1.tex}
@@ -95,12 +85,22 @@ Cada resposta segue a estrutura: \textbf{Escolha} – \textbf{Alternativas consi
 \clearpage
 
 \subsection{D11 — Alarmes, em particular o atleta silencioso}
-\input{../sections/D11_alarms_silent_athlete.tex}
+\input{sections/D11.tex}
 
 \subsection{D12 — Aritmética inteira para estatísticas de janela}
 \input{sections/D12.tex}
 
 \subsection{D13 — Containers, imagens fixas, segredos e plataforma como código}
 \input{sections/D13.tex}
+
+\begin{thebibliography}{13}\itemsep=0pt
+\bibitem{dataflow} Akidau \emph{et al.}, ``The Dataflow Model,'' \emph{Proc. VLDB Endowment}, 2015. DOI: 10.14778/2824032.2824076.
+\bibitem{millwheel} Akidau \emph{et al.}, ``MillWheel,'' \emph{Proc. VLDB Endowment}, 2013. DOI: 10.14778/2536222.2536229.
+\bibitem{kafka} Kreps, Narkhede e Rao, ``Kafka: A Distributed Messaging System for Log Processing,'' NetDB, 2011.
+\bibitem{lamport} Lamport, ``Time, Clocks, and the Ordering of Events in a Distributed System,'' \emph{CACM}, 1978. DOI: 10.1145/359545.359563.
+\bibitem{shapiro} Shapiro \emph{et al.}, ``Conflict-free Replicated Data Types,'' SSS, 2011. DOI: 10.1007/978-3-642-24550-3\_29.
+\bibitem{goldberg} Goldberg, ``What Every Computer Scientist Should Know about Floating-point Arithmetic,'' \emph{ACM Computing Surveys}, 1991. DOI: 10.1145/1037.1038.
+\bibitem{docker} Boettiger, ``An introduction to Docker for reproducible research,'' \emph{SIGOPS Oper. Syst. Rev.}, 2015. DOI: 10.1145/2723872.2723882.
+\end{thebibliography}
 
 \end{document}

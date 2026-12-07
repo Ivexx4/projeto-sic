@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Marca d'água (\emph{watermark}) = mínimo, sobre todas as partições ativas (telemetria e boia), do maior tempo de evento visto em cada partição. Uma partição que apanhou o fim do log e está silenciosa há 2 s é marcada como ociosa e não retarda o relógio. A boia participa como fonte de relógio adicional.
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item Marca d'água = máximo sobre as partições.
-  \item Marca d'água baseada apenas nas partições de telemetria (ignorar a boia).
-  \item Marca d'água em tempo de processamento.
-\end{enumerate}
-
-\subsection*{Justificação}
-O mínimo garante que nenhuma janela feche enquanto ainda possam chegar leituras de qualquer partição ativa. O máximo fecharia janelas prematuramente se uma partição corrida à frente das outras. Se apenas a telemetria avançasse o relógio, as últimas janelas de um calor não fechariam após os atletas pararem de enviar (porque a telemetria pára, mas a boia continua). A boia como fonte extra de relógio permite fechar as últimas janelas depois do fim da atividade dos atletas. Uma partição que fica silenciosa (atleta sem sinal) não retarda o relógio global, graças à deteção de ociosidade.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, K2 confirma que todas as 159 janelas foram fechadas corretamente, incluindo as de atletas silenciosos, provando que a marca d'água avança adequadamente mesmo com partições ociosas.
+\textbf{Escolha —} Marca d'água = mínimo dos máximos event-time das partições ativas, sem retroceder.\\
+\textbf{Alternativas —} máximo global; relógio de chegada; relógio apenas telemétrico.\\
+\textbf{Justificação —} O mínimo evita fechar uma janela enquanto uma partição ainda pode atrasar dados; um máximo fecharia cedo. Catch-up: uma partição à frente não adianta além do mínimo das outras; se reiniciar, o progresso real é reconstruído. Só telemetria avançar pode fechar com base nela, mas a boia não é usada como telemetria, logo o carro se mantém. Uma partição 45 s silenciosa deixa de bloquear após a ociosidade/idle \cite{lamport,dataflow}.\\
+\textbf{Evidência —} O \texttt{engine.py} implementa \texttt{sources}, \texttt{set\char`_idle()} e mínimo ativo; testes incluem reativação e ociosidade.

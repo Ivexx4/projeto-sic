@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Limites de janela: 30 s de duração, 20 s de allowed lateness, 5 slots de janela retidos em estado, máscara de slots por janela fechada para impedir recontagem.
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item Janelas de 60 s (menos janelas, menos granularidade).
-  \item Janelas de 10 s (mais janelas, mais estado e mais overhead de fecho).
-  \item Sem allowed lateness (descartar tudo o que chega após o fecho).
-\end{enumerate}
-
-\subsection*{Justificação}
-30 s equilibra granularidade e volume de estado: janelas suficientes para distinguir momentos da corrida sem fragmentar excessivamente. 20 s de lateness absorvem atrasos de rede razoáveis sem reter janelas fechadas por tempo indeterminado. 5 slots retidos cobrem janelas ainda em fecho enquanto permitem limpeza de estado antigo. A máscara de slots garante que, mesmo com entrega at-least-once, uma janela fechada não é recontada se o mesmo lote for reprocessado.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, K2 confirma 159 janelas fechadas com diferença zero face à referência, e K4 confirma ausência de duplicados apesar da entrega at-least-once.
+\textbf{Escolha —} Inteiros com SPEED\char`_SCALE=100, HR\char`_SCALE=10, ACC\char`_SCALE=100.\\
+\textbf{Alternativas —} float acumulado; float por leitura.\\
+\textbf{Justificação —} Soma em ponto flutuante não é associativa, logo médias podem depender da ordem \cite{goldberg}. Inteiros tornam replay e chave compactada determinísticos.\\
+\textbf{Evidência —} core.py aplica escalas antes da soma; test\char`_fixed\char`_point\char`_window\char`_statistics\char`_are\char`_arrival\char`_order\char`_independent passa.

@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Utilizar um log distribuído (Apache Kafka) como espinha dorsal entre os produtores (simulador) e os consumidores (motor de pontuação, Telegraf).
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item O simulador escrever diretamente no motor de pontuação (ligação direta producer $\rightarrow$ consumer).
-  \item O simulador escrever diretamente no InfluxDB (ligação direta producer $\rightarrow$ storage).
-  \item Utilizar uma fila de mensagens simples (sem partições, sem retenção configurável).
-\end{enumerate}
-
-\subsection*{Justificação}
-Se o simulador escrevesse diretamente no motor de pontuação, qualquer falha do motor faria perder mensagens, não haveria buffer contra picos de produção e não seria possível reprocessar históricos. Se escrevesse diretamente no InfluxDB, não haveria camada de processamento stream (janelas, marca d'água, side output para late data) e o líderboard não poderia ser calculado de forma incremental e ordenada. O Kafka desacopla produtores de consumidores, garante durabilidade das mensagens, permite replay após falhas e suporta múltiplos consumidores a ler os mesmos tópicos independentemente.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, as métricas K1--K4 confirmam que todas as 9510 leituras de telemetria foram contabilizadas (9458 em janelas + 52 atrasadas), sem perda nem duplicação, graças ao buffer e à garantia de entrega do Kafka.
+\textbf{Escolha —} Kafka entre simulador e motor/Telegraf.\\
+\textbf{Alternativas —} ligação direta ao motor; ligação direta ao InfluxDB; fila sem retenção.\\
+\textbf{Justificação —} Ligação direta ao motor perde mensagens e acoplamento/falhas; direta ao InfluxDB elimina buffer, replay, janelas e \emph{late side output}. Kafka dá retenção e desacoplamento \cite{dataflow,millwheel}.\\
+\textbf{Evidência —} Semente 2026: 9458 contadas + 52 late = 9510; K1--K4 passam.

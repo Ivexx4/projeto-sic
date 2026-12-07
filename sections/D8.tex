@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Alarme de batimento cardíaco crítico (\texttt{hr\_critical}) no tópico \texttt{nazare.alerts.hr}; alarme de perda de sinal (\texttt{signal\_lost}) no \texttt{nazare.alerts.signal}; alarme de altura de onda (\texttt{hs\_advisory}) no \texttt{nazare.alerts.wave}. Disparo de acionamento (\emph{trigger}) via motor de processamento do InfluxDB 3, encaminhado para um webhook HTTP.
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item Alarmes computados na aplicação do simulador ou do motor de pontuação.
-  \item Alarmes computados com consultas periódicas (polling) do Grafana.
-  \item Alarmes via motor de processamento do InfluxDB 3 (\texttt{influxdb3 create trigger}).
-\end{enumerate}
-
-\subsection*{Justificação}
-Alarmes na aplicação acoplam a lógica de alerta ao pipeline de dados e exigem redeploy da aplicação para mudar um limiar. O polling do Grafana deteta condições apenas no intervalo de atualização do painel, com latência variável e carga desnecessária na base de dados. O motor de processamento do InfluxDB 3 executa a regra continuamente sobre os dados à medida que entram, com baixa latência e notificação imediata através de webhook HTTP para o serviço de alertas.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, A1--A3 confirmam que os três acionadores estão definidos (\texttt{hr\_critical}, \texttt{signal\_lost}, \texttt{hs\_advisory}) com campos e severidades corretas, e o trigger de batimento cardíaco foi disparado com sucesso (\texttt{trigger\_count} atingido).
+\textbf{Escolha —} Zonas field, stream e storage, com redes Docker separadas e mínimos privilégios.\\
+\textbf{Alternativas —} uma rede única; exposição pública; firewall apenas no host.\\
+\textbf{Justificação —} Simulator/probe estão em field; Kafka, motor e Telegraf em stream; Influx/Grafana/webhook em storage. O desenho separa ataque/ingestão de armazenamento \cite{docker}.\\
+\textbf{Evidência —} A\char`_probe.json: de field, kafka:9092 resolve/conecta; os outros nomes resolvem com name-not-resolved. Isto prova DNS/redes; não prova firewall por IP nem que Kafka plaintext não esteja exposto na zona field.

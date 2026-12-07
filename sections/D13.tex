@@ -1,15 +1,4 @@
-\subsection*{Escolha}
-Pipeline de teste: \texttt{docker compose down -v} (limpeza completa de volumes), novo token do InfluxDB adotado pelo Telegraf, \texttt{docker compose up}, arranque do simulador, execução do \texttt{verify.py}.
-
-\subsection*{Alternativas consideradas}
-\begin{enumerate}
-  \item Reutilizar volumes existentes entre execuções de teste.
-  \item Não renovar o token do InfluxDB após \texttt{down -v}.
-  \item Testar com \texttt{debug=False} (sem logs detalhados do ambiente).
-\end{enumerate}
-
-\subsection*{Justificação}
-\texttt{down -v} remove volumes, incluindo o token adotado do InfluxDB; sem nova adoção do token, o Telegraf falha ao escrever. Reutilizar volumes entre execuções contamina o estado (janelas, offsets, leaderboard antigos). O modo \texttt{debug=True} expõe logs do ambiente necessários para diagnosticar falhas nos acionadores e no dashboard.
-
-\subsection*{Evidência de que funciona}
-No \texttt{verify}, K1--K4, I1--I3 passam; A1--A3 warn/pass; G1 passa (4 painéis com consulta). O ciclo completo de limpeza, arranque, simulação e verificação foi executado com sucesso.
+\textbf{Escolha —} Imagens com digest fixo onde disponível, segredos fora do Git, jobs de init idempotentes e Grafana/alarmes provisionados como código.\\
+\textbf{Alternativas —} tags mutáveis; tokens no repositório; arranque manual; configuração pela interface.\\
+\textbf{Justificação —} Digests reduzem deriva de dependência; o token permanece em \texttt{token.env}/secret; jobs idempotentes permitem \texttt{docker compose up} repetido; provisionamento é auditável. Passar o token ao Grafana por variável de ambiente é aceitável no laboratório; em produção usa-se gestor de segredo/identidade. Containers dão ambientes repetíveis \cite{docker}.\\
+\textbf{Evidência —} Custo de não reproduzir: versões, resultados e alarmes podem diferir na defesa. \texttt{evidence/versions.txt} destina-se a guardar digests, imagens e plugins.
