@@ -103,6 +103,7 @@ class Engine:
                 athletes = v.get("athletes", [])
                 self._heat_id = v.get("heat_id", "H1")
                 self.lb.register(athletes)
+                self._last_standings = self.lb.standings()
                 for a in athletes:
                     self.win.expected.add(a)
 
@@ -113,6 +114,7 @@ class Engine:
             rev = v.get("rev", 1)
             score_x10 = v.get("score_x10", 0)
             valid = v.get("status", "valid") == "valid"
+            previous = self.lb.standings()
             changed = self.lb.apply_score(ride_id, aid, rev, score_x10, ts, valid=valid)
             if changed:
                 self.stats["ride_applied"] += 1
@@ -120,7 +122,7 @@ class Engine:
                 self.stats["ride_ignored"] += 1
 
             current = self.lb.standings()
-            diffs = Leaderboard.diff(current, self._last_standings)
+            diffs = Leaderboard.diff(current, previous)
             self._last_standings = current
             for r in diffs:
                 lb_val = {
@@ -163,6 +165,7 @@ class Engine:
         out: list[tuple] = []
         closed = self.win.pop_closed(flush=True)
         for cw in closed:
+            cw["heat_id"] = self._heat_id or ""
             w_key = f"{cw['athlete_id']}|{cw['window_start']}"
             out.append((self.out["windows"], w_key, cw))
         return out

@@ -18,6 +18,12 @@ import signal
 import sys
 import time
 
+# Desvios face ao main.py original:
+# - ordenacao por timestamp do Kafka antes do processamento, evitando drift entre particoes;
+# - gating que processa apenas quando todas as particoes de input estao apanhadas;
+# - seek_to_beginning no arranque para reconstruir estado e replay seguro;
+# - tratamento de KeyError em metadados temporariamente incompletos, deferindo commit e replay.
+
 from kafka import KafkaConsumer, KafkaProducer
 from kafka.errors import NoBrokersAvailable
 from kafka.structs import OffsetAndMetadata, TopicPartition
@@ -129,7 +135,6 @@ def main():
     # output topics are compacted (last value per key), and every output key is deterministic.
     consumer.seek_to_beginning(*(tel + buoy))
     consumer.seek_to_beginning(*(ride + ctrl))      # derived state is rebuilt from the full history
-    log.info("started: telemetry=%d buoy=%d ride=%d control=%d partitions", len(tel), len(buoy), len(ride), len(ctrl))
     log.info("started: telemetry=%d buoy=%d ride=%d control=%d partitions", len(tel), len(buoy), len(ride), len(ctrl))
 
     clock = tel + buoy                              # the partitions that drive the watermark
