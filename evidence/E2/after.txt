@@ -1,0 +1,35 @@
+
+GROUP                        TOPIC                 PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-athlete-window nazare.metrics.window 3          88              88              0               Telegraf-342e7836-da59-4711-89a9-b0f8e2bbdf0a /172.20.0.4     Telegraf
+nazare-ingest-athlete-window nazare.metrics.window 2          66              66              0               Telegraf-342e7836-da59-4711-89a9-b0f8e2bbdf0a /172.20.0.4     Telegraf
+nazare-ingest-athlete-window nazare.metrics.window 1          97              97              0               Telegraf-342e7836-da59-4711-89a9-b0f8e2bbdf0a /172.20.0.4     Telegraf
+nazare-ingest-athlete-window nazare.metrics.window 0          69              69              0               Telegraf-342e7836-da59-4711-89a9-b0f8e2bbdf0a /172.20.0.4     Telegraf
+
+GROUP              TOPIC                  PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-buoy nazare.buoy.conditions 0          282             282             0               Telegraf-2f69d3ae-c3df-42de-bcc3-d2dfa697a7b0 /172.20.0.4     Telegraf
+
+GROUP                    TOPIC                 PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-late-event nazare.telemetry.late 0          104             104             0               Telegraf-5ae7feda-2c55-4aa9-8017-9e858bfc3132 /172.20.0.4     Telegraf
+
+GROUP                     TOPIC              PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-leaderboard nazare.leaderboard 0          70              70              0               Telegraf-cbba77d6-997a-4c7f-b2b1-89c532073693 /172.20.0.4     Telegraf
+
+GROUP                          TOPIC                   PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-platform-metrics nazare.platform.metrics 0          475             475             0               Telegraf-3346e00b-72de-4d68-902a-ccd4e009a634 /172.20.0.4     Telegraf
+
+GROUP                    TOPIC              PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-ride-score nazare.ride.events 0          18              18              0               Telegraf-3118f97f-2320-44df-8d2b-ddefb96be7d4 /172.20.0.4     Telegraf
+nazare-ingest-ride-score nazare.ride.events 1          42              42              0               Telegraf-3118f97f-2320-44df-8d2b-ddefb96be7d4 /172.20.0.4     Telegraf
+
+GROUP                   TOPIC                    PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                   HOST            CLIENT-ID
+nazare-ingest-telemetry nazare.athlete.telemetry 3          7214            7214            0               Telegraf-3a17b4f9-5f40-4d86-ae3b-b76756218f6f /172.20.0.4     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 1          4804            4804            0               Telegraf-3a17b4f9-5f40-4d86-ae3b-b76756218f6f /172.20.0.4     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 2          2404            2404            0               Telegraf-3a17b4f9-5f40-4d86-ae3b-b76756218f6f /172.20.0.4     Telegraf
+nazare-ingest-telemetry nazare.athlete.telemetry 0          4632            4632            0               Telegraf-3a17b4f9-5f40-4d86-ae3b-b76756218f6f /172.20.0.4     Telegraf
+
+GROUP           TOPIC                    PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+scoring-engine  nazare.buoy.conditions   0          282             282             0               -               -               -
+scoring-engine  nazare.athlete.telemetry 3          7214            7214            0               -               -               -
+scoring-engine  nazare.athlete.telemetry 1          4804            4804            0               -               -               -
+scoring-engine  nazare.athlete.telemetry 2          2404            2404            0               -               -               -
+scoring-engine  nazare.athlete.telemetry 0          4632            4632            0               -               -               -
