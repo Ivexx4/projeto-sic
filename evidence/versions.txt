@@ -1,0 +1,56 @@
+# Docker image digests
+REPOSITORY                             TAG                            DIGEST                                                                    IMAGE ID       CREATED          SIZE
+nazare-scoring-engine                  1.0                            sha256:3524543aae0cc78526030080d9f50a82e78da035cca9b19cbf1f62bae5f33e1b   3524543aae0c   49 minutes ago   208MB
+gestoclubes-app                        latest                         sha256:dfb58d20074891943ea9c155d7aa6291c960be23bb3fb89605dfa0ffbd384329   dfb58d200748   9 days ago       429MB
+nazare-simulator                       1.0                            sha256:8c77f729192d4e182713f5ebc2460d909cdbe390d6abb295d7748bc9f5bd1941   8c77f729192d   13 days ago      208MB
+nazare-webhook                         1.0                            sha256:7e2a1fd5286b2a489a25ae781fa9c684943167fd966624a4e27fd1f8114165d6   7e2a1fd5286b   13 days ago      187MB
+nazare-verify                          1.0                            sha256:299c94cb73d7c27382b1e28dbee761b811cb77567737110e15798ddb0d7e4933   299c94cb73d7   13 days ago      208MB
+nazare-probe                           1.0                            sha256:670347e51dd8573b830bea877df11adb6151b9af9ab8c9281ba0936012934103   670347e51dd8   13 days ago      187MB
+python                                 3.11-slim                      sha256:788c5fb8a33aa5416623c540a8b4fa5c6f1b5cd805726d47a86cb24d1524e569   788c5fb8a33a   13 days ago      189MB
+nginx                                  alpine                         sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae   7fc0fb4af7bf   13 days ago      103MB
+ghcr.io/tashfeenahmed/freellmapi       latest                         sha256:66df25f2306f3a07c5e918932f02a046634e40dcefbc17de24025b67cf94053c   66df25f2306f   2 weeks ago      877MB
+influxdb                               3.12-core                      sha256:9eb55d1873ea629e497179cc465d1d345a78f4bce5c5bc318d3d3ac0b8647022   9eb55d1873ea   2 weeks ago      644MB
+telegraf                               1.40                           sha256:3b9fce7c353dc6deba774ee2b2d85619536c6263f43106e7b39b20d47b37ca6c   3b9fce7c353d   2 weeks ago      772MB
+gestao-clubes                          local                          sha256:eaf21cd5268330c393a11d6640489a47c316667bb101da29dc12b3d5cbdf9dbf   eaf21cd52683   3 weeks ago      420MB
+sports-platform-organization-service   latest                         sha256:025852606d2d72de29b0671aec9a47eaa33552cdad3b6243bf7fcf724325b2db   025852606d2d   3 weeks ago      591MB
+mikefarah/yq                           4                              sha256:7834187596ad56fd5a81436114e0b0b9dd54c91bb43946d1f7145b2be5f9c3d2   7834187596ad   4 weeks ago      35MB
+axllent/mailpit                        latest                         sha256:aef2aacc11f075ec0fb6874275ee4a421e688e11a96ebb296134d1735c7761ce   aef2aacc11f0   4 weeks ago      53MB
+postgres                               16-alpine                      sha256:aa6cb33cf4c19c765cefcf48d96176258800870a9a1e930ad126200f9d825139   aa6cb33cf4c1   4 weeks ago      420MB
+postgres                               18-alpine                      sha256:123b17998ccaf47e53b502e8c6a1e79afd8f579c6f3eec83c563da026f957395   123b17998cca   4 weeks ago      433MB
+python                                 3.12-slim                      sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b   5e2bdb1b0d54   4 weeks ago      180MB
+postgres                               17                             sha256:ff87138949ad9a46f32ff23bd6852b52ce024a13dffe9b4087be98292cdd3b4f   ff87138949ad   4 weeks ago      646MB
+rabbitmq                               4-management                   sha256:af6f50d38098d8bd52fef7f3fa85015dd8b2bf6def58e995bf584ae9ba0f6407   af6f50d38098   5 weeks ago      448MB
+ivoro-app                              latest                         sha256:084b910494809824664e52d8bcedb13f4b77872c81339df59882400b1cb431d6   084b91049480   6 weeks ago      1.63GB
+meu-python-app                         latest                         sha256:24ade7d9ee8649a9653a77ba77ffdfb83e7d97a6ea198610099fcb5ff46c849a   24ade7d9ee86   6 weeks ago      1.63GB
+mariadb                                latest                         sha256:0e4bb0f339feba125d1154fbacd36c16ec8518f52e44e1f82ecec7d6771caf39   0e4bb0f339fe   7 weeks ago      516MB
+python                                 3                              sha256:e748956ccf3f50c9555f236753bbcd5f430d3937e665d3bd6922dd0e6e591a24   e748956ccf3f   7 weeks ago      1.64GB
+influxdata/influxdb3-ui                1.11.0                         sha256:6e98060f6a758524fdf18522c78732aed9d73836b2f1d2ffa3d7d03ee5edc503   6e98060f6a75   2 months ago     186MB
+pgsty/minio                            RELEASE.2026-08-04T00-00-00Z   sha256:b6bfe7239bfc83fb90d31612d9704d86039dd714f7904b3f1ad68f211e602372   b6bfe7239bfc   4 months ago     216MB
+pgsty/minio                            latest                         sha256:b6bfe7239bfc83fb90d31612d9704d86039dd714f7904b3f1ad68f211e602372   b6bfe7239bfc   4 months ago     216MB
+grafana/grafana-oss                    12.4.3                         sha256:2e986801428cd689c2358605289c90ab37d2b39e24808874971f54c99bcdc412   2e986801428c   7 months ago     1.15GB
+rhysd/actionlint                       latest                         sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667   b1934ee5f1c5   8 months ago     102MB
+quay.io/keycloak/keycloak              26.4.2                         sha256:3617b09bb4b7510a8d8d9b9fc5707399e2d70688dbcc2f8fb013a144829be1b9   3617b09bb4b7   13 months ago    720MB
+testcontainers/ryuk                    0.14.0                         sha256:7c1a8a9a47c780ed0f983770a662f80deb115d95cce3e2daa3d12115b8cd28f0   7c1a8a9a47c7   14 months ago    4.83MB
+bitnamilegacy/kafka                    4.0.0-debian-12-r10            sha256:aa0b2aee8c5610dd1d18d48b4f1df0dbe3267b5d4c338d36c9af9cbf0529c0b0   aa0b2aee8c56   16 months ago    713MB
+koalaman/shellcheck                    stable                         sha256:bb596a0d169b85ddd81d8b6d3a2ff6d5baf5fca10b97f575ebc647c3dff62b3d   bb596a0d169b   16 months ago    20MB
+
+# Docker Compose images
+CONTAINER                  REPOSITORY                TAG                   PLATFORM            IMAGE ID            SIZE                CREATED
+nazare-alarms-init-1       influxdb                  3.12-core             linux/amd64         9eb55d1873ea        642MB               2 weeks ago
+nazare-explorer            influxdata/influxdb3-ui   1.11.0                linux/amd64         6e98060f6a75        186MB               2 months ago
+nazare-grafana             grafana/grafana-oss       12.4.3                linux/amd64         2e986801428c        1.15GB              7 months ago
+nazare-influxdb3           influxdb                  3.12-core             linux/amd64         9eb55d1873ea        642MB               2 weeks ago
+nazare-influxdb3-init-1    influxdb                  3.12-core             linux/amd64         9eb55d1873ea        642MB               2 weeks ago
+nazare-kafka               bitnamilegacy/kafka       4.0.0-debian-12-r10   linux/amd64         aa0b2aee8c56        713MB               16 months ago
+nazare-kafka-init-1        bitnamilegacy/kafka       4.0.0-debian-12-r10   linux/amd64         aa0b2aee8c56        713MB               16 months ago
+nazare-scoring-engine-1    nazare-scoring-engine     1.0                   linux/amd64         3524543aae0c        208MB               49 minutes ago
+nazare-simulator-1         nazare-simulator          1.0                   linux/amd64         8c77f729192d        208MB               13 days ago
+nazare-telegraf-edge-1     telegraf                  1.40                  linux/amd64         3b9fce7c353d        765MB               2 weeks ago
+nazare-telegraf-ingest-1   telegraf                  1.40                  linux/amd64         3b9fce7c353d        765MB               2 weeks ago
+nazare-webhook             nazare-webhook            1.0                   linux/amd64         7e2a1fd5286b        187MB               13 days ago
+
+# Alarm-init packages/plugins from logs
+alarms-init-1  | ok       influxdb3 install package influxdata-plugin-utils>=0.3.0 requests httpx twilio
+alarms-init-1  | FAILED   (1) influxdb3 create trigger --database nazare --path gh:influxdata/notifier/notifier_plugin.py --trigger-spec request:notify notifier
+alarms-init-1  |          Failed to create trigger: server responded with error [500 Internal Server Error]: Plugin error: error getting plugin from repository
+alarms-init-1  |          Create command failed: server responded with error [500 Internal Server Error]: Plugin error: error getting plugin from repository

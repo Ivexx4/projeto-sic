@@ -16,7 +16,6 @@ PLUGINS="gh:influxdata"
 # Run a command and report the outcome. "already exists" counts as success, so that the script can be repeated.
 run() {
   local out rc
-  echo "DEBUG: Running: $*" >&2
   out="$("$@" --token "$INFLUXDB3_AUTH_TOKEN" 2>&1)"; rc=$?
   if [ "$rc" -eq 0 ]; then echo "ok       $*"; [ -n "$out" ] && echo "$out" | sed "s/^/         /"; return 0; fi
   if echo "$out" | grep -qi "already exist"; then echo "exists   $*"; return 0; fi

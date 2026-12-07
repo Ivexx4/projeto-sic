@@ -18,8 +18,14 @@ Stack: Kafka 4.0 (KRaft), InfluxDB 3 Core 3.12, Telegraf 1.40, Grafana 12.4.3, P
 
 O token **não é enviado para o repositório** e é gerado em cada máquina:
 
+Linux/macOS:
 ```bash
-python scripts/make_token.py
+docker run --rm -v "$PWD:/work" -w /work python:3.12-slim python scripts/make_token.py
+```
+
+Windows PowerShell:
+```powershell
+docker run --rm -v "${PWD}:/work" -w /work python:3.12-slim python scripts/make_token.py
 ```
 
 Isto cria `token.env` com `INFLUX3_TOKEN` e `INFLUXDB3_AUTH_TOKEN`. O ficheiro fica fora do controlo de versão (ver `.gitignore`).
@@ -88,7 +94,7 @@ Provocar cada alarme com a semente pública e consultar `docker compose logs web
 
 ```bash
 docker compose down -v
-python scripts/make_token.py          # novo token; o antigo foi removido com os volumes
+docker run --rm -v "$PWD:/work" -w /work python:3.12-slim python scripts/make_token.py
 docker compose up -d --build
 docker compose --profile run run --rm simulator --heat-minutes 10 --speedup 4
 docker compose --profile tools run --rm verify --seed 2026
@@ -128,4 +134,18 @@ README.md
 - `docker compose down -v` apaga todos os volumes, incluindo o token adotado pelo InfluxDB. Depois dele, criar sempre um novo token (Passo 0) antes de voltar a levantar a stack.
 - Os _jobs_ de arranque (`kafka-init`, `influxdb3-init`, `alarms-init`) correm a cada `docker compose up`; devem ser idempotentes (não falhar se executados duas vezes).
 - Só `alarms-init` precisa de internet (baixar os plugins do Processing Engine). O resto da plataforma arranca sem rede.
+  Sem conectividade, `docker compose up` continua: registe `alarms-init` como não concluído e execute-o mais tarde com
+  `docker compose up alarms-init` quando houver rede. Os alarmes e o webhook só ficam disponíveis depois desse job.
 - O ficheiro `dashboard/nazare.json` é a fonte de verdade do _dashboard_; alterações feitas na interface do Grafana não são guardadas automaticamente. Exportar novamente antes de entregar.
+
+## Registo de versões
+
+Linux/macOS:
+```bash
+bash scripts/evidence/record_versions.sh
+```
+
+Windows PowerShell:
+```powershell
+bash scripts/evidence/record_versions.sh
+```
