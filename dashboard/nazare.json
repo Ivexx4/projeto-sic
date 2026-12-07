@@ -51,7 +51,7 @@
     {
       "id": 2,
       "title": "Heart rate",
-      "description": "30-reading moving average of heart rate for each selected athlete.",
+      "description": "Raw heart rate and 30-second hr_max from athlete_window for the selected athlete.",
       "type": "timeseries",
       "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
       "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
@@ -63,7 +63,12 @@
         {
           "refId": "A",
           "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
-          "rawSql": "SELECT time, athlete_id, AVG(hr_bpm) OVER (PARTITION BY athlete_id ORDER BY time ROWS BETWEEN 29 PRECEDING AND CURRENT ROW) AS hr_avg_30 FROM athlete_telemetry WHERE time >= now() - interval '15 minutes' AND athlete_id IN (${athlete:sqlstring}) ORDER BY time"
+          "rawSql": "SELECT time, athlete_id, hr_bpm AS hr_raw FROM athlete_telemetry WHERE time >= now() - interval '6 hours' AND athlete_id IN (${athlete:sqlstring}) ORDER BY time"
+        },
+        {
+          "refId": "B",
+          "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
+          "rawSql": "SELECT window_start AS time, athlete_id, hr_max AS hr_max_30s FROM athlete_window WHERE window_start >= now() - interval '6 hours' AND athlete_id IN (${athlete:sqlstring}) ORDER BY window_start"
         }
       ]
     },
@@ -77,7 +82,7 @@
         {
           "refId": "A",
           "datasource": { "uid": "nazare-influxdb", "type": "influxdb" },
-          "rawSql": "SELECT time, hs_m FROM buoy_conditions WHERE buoy_id = 'b01' AND time >= now() - interval '15 minutes' ORDER BY time"
+          "rawSql": "SELECT time, hs_m FROM buoy_conditions WHERE buoy_id = 'b01' AND time >= now() - interval '6 hours' ORDER BY time"
         }
       ]
     },

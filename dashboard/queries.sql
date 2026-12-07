@@ -13,25 +13,27 @@ FROM (
 WHERE row_num = 1
 ORDER BY pos;
 
--- Panel 2: Moving average of the latest 30 heart-rate readings by selected athlete(s).
--- ${athlete:sqlstring} is one or more selected athletes; All is disabled.
-SELECT time,
-       athlete_id,
-       AVG(hr_bpm) OVER (
-           PARTITION BY athlete_id
-           ORDER BY time
-           ROWS BETWEEN 29 PRECEDING AND CURRENT ROW
-       ) AS hr_avg_30
+-- Panel 2: raw HR and 30-second hr_max for selected athlete(s).
+-- Grafana $__timeFilter could not be runtime-validated without Docker; use a 6-hour fallback.
+-- Ref A: raw heart rate.
+SELECT time, athlete_id, hr_bpm AS hr_raw
 FROM athlete_telemetry
-WHERE time >= now() - interval '15 minutes'
+WHERE time >= now() - interval '6 hours'
   AND athlete_id IN (${athlete:sqlstring})
 ORDER BY time;
+
+-- Ref B: 30-second window maximum.
+SELECT window_start AS time, athlete_id, hr_max AS hr_max_30s
+FROM athlete_window
+WHERE window_start >= now() - interval '6 hours'
+  AND athlete_id IN (${athlete:sqlstring})
+ORDER BY window_start;
 
 -- Panel 3: Significant wave height (buoy b01).
 SELECT time, hs_m
 FROM buoy_conditions
 WHERE buoy_id = 'b01'
-  AND time >= now() - interval '15 minutes'
+  AND time >= now() - interval '6 hours'
 ORDER BY time;
 
 -- Panel 4: Number of recent late events per athlete.
